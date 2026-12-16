@@ -27,9 +27,11 @@ for alg in ["bfs", "pr"]:
         c = best(alg, g, s.variant == "cuda")
         cs = seq / (c.time + c.h2d) if alg == "pr" else seq / (c.time + c.h2d / 8)
         ghost = "ghost" in m["name"] or "hybrid" in m["name"]  # hybrid runs use the ghost exchange
-        setup = f"{int(m.P)} $\\times$ {int(m['T'])}, {m.part}" + (", ghost" if ghost else "")
-        speedups = f"{o.speedup:.2f} & {m.speedup:.2f} & {setup} & {c.speedup:.1f} & {cs:.1f}"
-        print(f"{SHORT[g]} & {seq * 1e3:.1f} & {speedups} \\\\")
+        if ghost != (alg == "pr"):
+            print(f"% NOTE: best MPI run for {alg} {g} has ghost={ghost}")
+        speedups = f"{o.speedup:.1f} & {m.speedup:.1f} & {c.speedup:.1f} & {cs:.1f}"
+        config = f"{int(m.P)} $\\times$ {int(m['T'])} & {m.part}"
+        print(f"{SHORT[g]} & {seq * 1e3:.1f} & {speedups} & {config} \\\\")
 
 print("% PR communication at P=8, edge partition")
 for g in G + ["as-skitter_rand", "soc-LiveJournal1_rand"]:
