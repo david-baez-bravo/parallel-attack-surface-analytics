@@ -77,12 +77,12 @@ def scaling(s):
             h, lab, loc="lower center", bbox_to_anchor=(0.5, 0.97), ncol=len(lab), fontsize=9, frameon=False
         )
         fig.tight_layout()
-        fig.savefig(PLOTS / f"scaling_{alg}.png", dpi=200, bbox_inches="tight")
+        fig.savefig(PLOTS / f"scaling_{alg}.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
         plt.close(fig)
 
 
 def comm_breakdown(s):
-    fig, axs = plt.subplots(2, 1, figsize=(4.6, 3.0), sharex=True)
+    fig, axs = plt.subplots(2, 1, figsize=(4.6, 3.85), sharex=True)
     for ax, alg in zip(axs, ALGS, strict=True):
         labels, comp, comm = [], [], []
         for g in GRAPHS:
@@ -105,7 +105,7 @@ def comm_breakdown(s):
     h, lab = axs[0].get_legend_handles_labels()
     fig.legend(h, lab, loc="upper center", ncol=2, fontsize=8, frameon=False)
     fig.tight_layout(rect=(0, 0, 1, 0.95))
-    fig.savefig(PLOTS / "comm_breakdown.png", dpi=200)
+    fig.savefig(PLOTS / "comm_breakdown.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
@@ -142,13 +142,13 @@ def partition(s):
             ax.set_xlabel("MPI processes")
     axs[0].legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(PLOTS / "partition.png", dpi=200)
+    fig.savefig(PLOTS / "partition.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
 def cuda(s):
     """Best speedup over block sizes per mapping (block size changes time by only a few percent)."""
-    fig, axs = plt.subplots(2, 1, figsize=(4.6, 3.0), sharex=True)
+    fig, axs = plt.subplots(2, 1, figsize=(4.6, 3.85), sharex=True)
     w = 0.38
     for ax, alg in zip(axs, ALGS, strict=True):
         for i, mp in enumerate(["thread", "warp"]):
@@ -172,7 +172,7 @@ def cuda(s):
     h, lab = axs[0].get_legend_handles_labels()
     fig.legend(h, lab, loc="upper center", ncol=2, fontsize=8, frameon=False)
     fig.tight_layout(rect=(0, 0, 1, 0.95))
-    fig.savefig(PLOTS / "cuda_mapping.png", dpi=200)
+    fig.savefig(PLOTS / "cuda_mapping.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
@@ -189,7 +189,7 @@ def hybrid(s):
     ax.set_title("Hybrid PageRank (8 cores)")
     ax.legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(PLOTS / "hybrid_pr.png", dpi=200)
+    fig.savefig(PLOTS / "hybrid_pr.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
@@ -221,7 +221,7 @@ def domain():
         ax.set_title(f"Hardening: {g}")
         ax.legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(PLOTS / "domain.png", dpi=200)
+    fig.savefig(PLOTS / "domain.png", dpi=200, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
