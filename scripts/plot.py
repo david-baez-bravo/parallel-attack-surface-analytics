@@ -8,6 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.ticker import FuncFormatter
 
 ROOT = Path(__file__).resolve().parent.parent
 RES, PLOTS = ROOT / "results", ROOT / "plots"
@@ -66,8 +67,10 @@ def scaling(s):
             ax.plot([1, 16], [1, 16], c="k", lw=0.6, alpha=0.4)
             ax.set_xscale("log", base=2)
             ax.set_yscale("log", base=2)
+            ax.set_xticks([1, 2, 4, 8, 16], ["1", "2", "4", "8", "16"])
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
             ax.set_title(g)
-            ax.set_xlabel("threads / ranks")
+            ax.set_xlabel("threads or processes")
         axs[0].set_ylabel("speedup vs sequential")
         axs[0].legend(fontsize=7, loc="upper left")
         fig.suptitle(f"{title}: strong scaling", y=1.02)
