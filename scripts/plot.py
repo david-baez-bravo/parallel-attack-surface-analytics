@@ -48,7 +48,7 @@ def sel(s, **kw):
 
 def scaling(s):
     for alg, title in ALGS.items():
-        fig, axs = plt.subplots(1, len(GRAPHS), figsize=(13.5, 2.8), sharey=False)
+        fig, axs = plt.subplots(1, len(GRAPHS), figsize=(13.5, 2.05), sharey=False)
         for ax, g in zip(axs, GRAPHS, strict=True):
             o = sel(s, alg=alg, variant="omp", graph=g).sort_values("T")
             ax.plot(o["T"], o.speedup, "o-", c=C["omp"], label="OpenMP (T threads)")
@@ -71,16 +71,18 @@ def scaling(s):
             ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
             ax.set_title(g)
             ax.set_xlabel("threads or processes")
-        axs[0].set_ylabel("speedup vs sequential")
-        axs[0].legend(fontsize=7, loc="upper left")
-        fig.suptitle(f"{title}: strong scaling", y=1.02)
+        axs[0].set_ylabel(f"{title} speedup")
+        h, lab = axs[0].get_legend_handles_labels()
+        fig.legend(
+            h, lab, loc="lower center", bbox_to_anchor=(0.5, 0.97), ncol=len(lab), fontsize=9, frameon=False
+        )
         fig.tight_layout()
         fig.savefig(PLOTS / f"scaling_{alg}.png", dpi=200, bbox_inches="tight")
         plt.close(fig)
 
 
 def comm_breakdown(s):
-    fig, axs = plt.subplots(1, 2, figsize=(8, 2.8))
+    fig, axs = plt.subplots(2, 1, figsize=(4.6, 3.0), sharex=True)
     for ax, alg in zip(axs, ALGS, strict=True):
         labels, comp, comm = [], [], []
         for g in GRAPHS:
@@ -99,19 +101,20 @@ def comm_breakdown(s):
         ax.bar(x, comm / tot, bottom=comp / tot, color="#d62728", label="MPI (incl. waiting)")
         ax.set_xticks(x, labels, rotation=20)
         ax.set_title(f"{ALGS[alg]}, P = 8, edge partition" + (", ghost" if alg == "pr" else ""))
-        ax.set_ylabel("fraction of time")
-    axs[0].legend(fontsize=7)
-    fig.tight_layout()
+        ax.set_ylabel("time fraction")
+    h, lab = axs[0].get_legend_handles_labels()
+    fig.legend(h, lab, loc="upper center", ncol=2, fontsize=8, frameon=False)
+    fig.tight_layout(rect=(0, 0, 1, 0.95))
     fig.savefig(PLOTS / "comm_breakdown.png", dpi=200)
     plt.close(fig)
 
 
 def partition(s):
-    fig, axs = plt.subplots(2, 2, figsize=(8, 5))
+    fig, axs = plt.subplots(1, 4, figsize=(11, 1.95))
     for col, g in enumerate(["as-skitter", "soc-LiveJournal1"]):
-        metrics = [("bytes", "BFS bytes sent per source (MB)"), ("imb", "BFS compute imbalance (max/mean)")]
+        metrics = [("bytes", "MB sent per source"), ("imb", "imbalance (max/mean)")]
         for row, (metric, lab) in enumerate(metrics):
-            ax = axs[row, col]
+            ax = axs[2 * col + row]
             series = [
                 ("vertex", g, "vertex", False),
                 ("edge", g, "edge", False),
@@ -134,10 +137,10 @@ def partition(s):
                 ax.plot(r.P, y, "o-", c=C[key], label=names[key])
             ax.set_xscale("log", base=2)
             ax.set_xticks([2, 4, 8], ["2", "4", "8"])
-            ax.set_title(g, fontsize=9)
-            ax.set_ylabel(lab, fontsize=8)
-            ax.set_xlabel("MPI ranks")
-    axs[0, 0].legend(fontsize=7)
+            ax.set_title(g)
+            ax.set_ylabel(lab)
+            ax.set_xlabel("MPI processes")
+    axs[0].legend(fontsize=7)
     fig.tight_layout()
     fig.savefig(PLOTS / "partition.png", dpi=200)
     plt.close(fig)
@@ -145,7 +148,7 @@ def partition(s):
 
 def cuda(s):
     """Best speedup over block sizes per mapping (block size changes time by only a few percent)."""
-    fig, axs = plt.subplots(1, 2, figsize=(8, 2.6))
+    fig, axs = plt.subplots(2, 1, figsize=(4.6, 3.0), sharex=True)
     w = 0.38
     for ax, alg in zip(axs, ALGS, strict=True):
         for i, mp in enumerate(["thread", "warp"]):
@@ -157,13 +160,18 @@ def cuda(s):
                 label=f"{mp} per vertex",
                 color="#8c564b" if mp == "thread" else C["cuda"],
             )
-            ax.bar_label(bars, fmt="%.1f", fontsize=6)
+            ax.bar_label(bars, fmt="%.1f", fontsize=7)
         ax.set_xticks(range(len(GRAPHS)), GRAPHS, rotation=20)
         ax.set_yscale("log")
-        ax.set_ylabel("speedup vs sequential")
-        ax.set_title(f"CUDA {ALGS[alg]} (best block size, no transfer)")
-    axs[0].legend(fontsize=7)
-    fig.tight_layout()
+        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
+        ax.set_yticks([1, 3, 10, 30])
+        ax.yaxis.set_minor_formatter(FuncFormatter(lambda v, _: ""))
+        ax.set_ylabel("speedup")
+        ax.set_ylim(top=ax.get_ylim()[1] * 1.7)
+        ax.set_title(f"CUDA {ALGS[alg]}")
+    h, lab = axs[0].get_legend_handles_labels()
+    fig.legend(h, lab, loc="upper center", ncol=2, fontsize=8, frameon=False)
+    fig.tight_layout(rect=(0, 0, 1, 0.95))
     fig.savefig(PLOTS / "cuda_mapping.png", dpi=200)
     plt.close(fig)
 
@@ -190,7 +198,7 @@ def domain():
         return
     b, h = pd.read_csv(RES / "blast_radius.csv"), pd.read_csv(RES / "hardening.csv")
     gs = list(h.graph.unique())
-    fig, axs = plt.subplots(1, 1 + len(gs), figsize=(10, 2.8))
+    fig, axs = plt.subplots(1, 1 + len(gs), figsize=(10, 2.1))
     for g in gs:
         m = b[b.graph == g].groupby("hops").frac.mean()
         axs[0].plot(m.index, m.values * 100, "o-", ms=3, label=g)
