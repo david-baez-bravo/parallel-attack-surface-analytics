@@ -1,7 +1,9 @@
 """results/*.csv -> results/timings_summary.csv and plots/*.png"""
+
 from pathlib import Path
 
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
@@ -11,8 +13,14 @@ ROOT = Path(__file__).resolve().parent.parent
 RES, PLOTS = ROOT / "results", ROOT / "plots"
 GRAPHS = ["wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
 ALGS = {"bfs": "BFS", "pr": "PageRank"}
-C = {"omp": "#1f77b4", "vertex": "#d62728", "edge": "#ff7f0e", "rand": "#2ca02c", "cuda": "#9467bd",
-     "nofilter": "#7f7f7f"}
+C = {
+    "omp": "#1f77b4",
+    "vertex": "#d62728",
+    "edge": "#ff7f0e",
+    "rand": "#2ca02c",
+    "cuda": "#9467bd",
+    "nofilter": "#7f7f7f",
+}
 plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3})
 
 
@@ -23,7 +31,7 @@ def summarize():
     s = raw.groupby(keys, dropna=False)[num].median().reset_index()
     seq = s[s.variant == "seq"].set_index(["alg", "graph"])["time"]
     base = s.graph.str.replace("_rand", "", regex=False)
-    s["speedup"] = [seq.get((a, g), np.nan) / t for a, g, t in zip(s.alg, base, s.time)]
+    s["speedup"] = [seq.get((a, g), np.nan) / t for a, g, t in zip(s.alg, base, s.time, strict=True)]
     cores = np.where(s.variant == "cuda", 1, s["P"].fillna(1) * s["T"].fillna(1))
     s["efficiency"] = s.speedup / cores
     s.to_csv(RES / "timings_summary.csv", index=False)
@@ -40,7 +48,7 @@ def sel(s, **kw):
 def scaling(s):
     for alg, title in ALGS.items():
         fig, axs = plt.subplots(1, 4, figsize=(11, 2.8), sharey=False)
-        for ax, g in zip(axs, GRAPHS):
+        for ax, g in zip(axs, GRAPHS, strict=True):
             o = sel(s, alg=alg, variant="omp", graph=g).sort_values("T")
             ax.plot(o["T"], o.speedup, "o-", c=C["omp"], label="OpenMP (T threads)")
             for part in ["vertex", "edge"]:
@@ -70,7 +78,7 @@ def scaling(s):
 
 def comm_breakdown(s):
     fig, axs = plt.subplots(1, 2, figsize=(8, 2.8))
-    for ax, alg in zip(axs, ALGS):
+    for ax, alg in zip(axs, ALGS, strict=True):
         labels, comp, comm = [], [], []
         for g in GRAPHS:
             r = sel(s, alg=alg, variant="mpi", graph=g, P=8, part="edge")
@@ -98,12 +106,21 @@ def comm_breakdown(s):
 def partition(s):
     fig, axs = plt.subplots(2, 2, figsize=(8, 5))
     for col, g in enumerate(["as-skitter", "soc-LiveJournal1"]):
-        for row, (metric, lab) in enumerate([("bytes", "BFS bytes sent per source (MB)"), ("imb", "BFS compute imbalance (max/mean)")]):
+        metrics = [("bytes", "BFS bytes sent per source (MB)"), ("imb", "BFS compute imbalance (max/mean)")]
+        for row, (metric, lab) in enumerate(metrics):
             ax = axs[row, col]
-            series = [("vertex", g, "vertex", False), ("edge", g, "edge", False),
-                      ("rand", g + "_rand", "vertex", False), ("nofilter", g, "vertex", True)]
-            names = {"vertex": "vertex blocks", "edge": "edge blocks", "rand": "random relabel",
-                     "nofilter": "vertex, no send filter"}
+            series = [
+                ("vertex", g, "vertex", False),
+                ("edge", g, "edge", False),
+                ("rand", g + "_rand", "vertex", False),
+                ("nofilter", g, "vertex", True),
+            ]
+            names = {
+                "vertex": "vertex blocks",
+                "edge": "edge blocks",
+                "rand": "random relabel",
+                "nofilter": "vertex, no send filter",
+            }
             for key, gg, part, nof in series:
                 r = sel(s, alg="bfs", variant="mpi", graph=gg, part=part)
                 r = r[r.name.str.contains("nofilter") == nof]
@@ -127,11 +144,16 @@ def cuda(s):
     """Best speedup over block sizes per mapping (block size changes time by only a few percent)."""
     fig, axs = plt.subplots(1, 2, figsize=(8, 2.6))
     w = 0.38
-    for ax, alg in zip(axs, ALGS):
+    for ax, alg in zip(axs, ALGS, strict=True):
         for i, mp in enumerate(["thread", "warp"]):
             y = [sel(s, alg=alg, variant="cuda", graph=g, map=mp).speedup.max() for g in GRAPHS]
-            bars = ax.bar(np.arange(4) + (i - 0.5) * w, y, w, label=f"{mp} per vertex",
-                          color="#8c564b" if mp == "thread" else C["cuda"])
+            bars = ax.bar(
+                np.arange(4) + (i - 0.5) * w,
+                y,
+                w,
+                label=f"{mp} per vertex",
+                color="#8c564b" if mp == "thread" else C["cuda"],
+            )
             ax.bar_label(bars, fmt="%.1f", fontsize=6)
         ax.set_xticks(range(4), GRAPHS, rotation=12)
         ax.set_yscale("log")
@@ -173,9 +195,13 @@ def domain():
     axs[0].set_ylabel("vertices reached (%)")
     axs[0].set_title("Blast radius (mean of 50 seeds)")
     axs[0].legend(fontsize=7)
-    for ax, g in zip(axs[1:], gs):
-        for strat, c in [("pagerank", "#d62728"), ("reverse_pagerank", "#ff7f0e"), ("degree", "#1f77b4"),
-                         ("random", "#7f7f7f")]:
+    for ax, g in zip(axs[1:], gs, strict=True):
+        for strat, c in [
+            ("pagerank", "#d62728"),
+            ("reverse_pagerank", "#ff7f0e"),
+            ("degree", "#1f77b4"),
+            ("random", "#7f7f7f"),
+        ]:
             r = h[(h.graph == g) & (h.strategy == strat)]
             ax.plot(r.k.replace(0, 3), r.mean_frac * 100, "o-", ms=3, c=c, label=strat)
         ax.set_xscale("log")

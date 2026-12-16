@@ -9,3 +9,9 @@ report/*.out
 report/*.fls
 report/*.fdb_latexmk
 __pycache__/
+# course documents, planning notes and the report are kept out of the repository
+CONVENTIONS.md
+PROJECT_SCOPE.md
+Final Project Description.pdf
+Final Report Guidelines.docx
+report/

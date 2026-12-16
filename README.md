@@ -2,9 +2,7 @@
 
 CIIC 5019 High-Performance Computing, final project (#17 Distributed Graph Analytics).
 
-BFS (how far a compromise can spread from one host) and PageRank (which hosts matter most) on
-real network graphs, each in four versions: sequential C, OpenMP, MPI (C, also hybrid MPI+OpenMP
-for PageRank) and CUDA.
+BFS (how far a compromise can spread from one host) and PageRank (which hosts matter most) on real network graphs, each in four versions: sequential C, OpenMP, MPI (C, also hybrid MPI+OpenMP for PageRank) and CUDA.
 
 | Path | Contents |
 |------|----------|
@@ -15,8 +13,7 @@ for PageRank) and CUDA.
 | `scripts/run_experiments.py` | full benchmark matrix → `results/timings_raw.csv` (median of 3 used) |
 | `scripts/domain.py` | blast radius + hardening experiment → `results/blast_radius.csv`, `results/hardening.csv` |
 | `scripts/plot.py` | summary CSV + `plots/*.png` |
-| `CONVENTIONS.md` | command-line flags, algorithm definitions, output format |
-| `report/` | LaTeX report (IEEE conference format) |
+| `scripts/tables.py` | LaTeX table rows used in the report |
 
 ## Requirements
 
@@ -44,12 +41,3 @@ mpirun -np 8 --bind-to core bin/bfs_mpi data/as-skitter.bin -p edge
 OMP_NUM_THREADS=2 mpirun -np 4 --map-by slot:PE=2 --bind-to core bin/pr_mpi data/as-skitter.bin -p edge
 bin/pr_cuda data/as-skitter.bin -b 256 -m warp
 ```
-
-Each program prints one `RESULT key=value ...` line (format in `CONVENTIONS.md`).
-
-## Core binding
-
-Every run is pinned so the OS cannot migrate it: the sequential and CUDA programs with
-`taskset -c 0`; OpenMP threads with `OMP_PLACES=cores OMP_PROC_BIND=close` (`threads` for T = 16);
-MPI ranks with `--bind-to core`; hybrid ranks with `--map-by slot:PE=T --bind-to core`, one core per thread.
-Check with `mpirun --report-bindings` or `OMP_DISPLAY_AFFINITY=true`.

@@ -3,6 +3,7 @@
 Re-running skips (config, rep) pairs already in the CSV, so an interrupted run can continue.
 Usage: python scripts/run_experiments.py [--quick]
 """
+
 import csv
 import os
 import subprocess
@@ -36,7 +37,8 @@ def configs():
     for g in GRAPHS:
         gp = str(DATA / f"{g}.bin")
         for alg in ["bfs", "pr"]:
-            yield f"{alg} seq {g}", ["taskset", "-c", "0", BIN / f"{alg}_seq", gp], None  # pinned like MPI P=1
+            # sequential and CUDA runs are pinned with taskset, like the MPI P=1 runs
+            yield f"{alg} seq {g}", ["taskset", "-c", "0", BIN / f"{alg}_seq", gp], None
             for t in THREADS:
                 yield f"{alg} omp {g} T{t}", [BIN / f"{alg}_omp", gp], omp_env(t)
             for p in PROCS:
@@ -50,7 +52,8 @@ def configs():
                         yield f"pr mpi {g} P{p} {part} ghost", cmd, omp_env(1)
             for b in BLOCKS:
                 for mp in ["thread", "warp"]:
-                    yield f"{alg} cuda {g} b{b} {mp}", ["taskset", "-c", "0", BIN / f"{alg}_cuda", gp, "-b", b, "-m", mp], None
+                    cmd = ["taskset", "-c", "0", BIN / f"{alg}_cuda", gp, "-b", b, "-m", mp]
+                    yield f"{alg} cuda {g} b{b} {mp}", cmd, None
         # BFS communication filter off (only where it matters)
         if g in RAND:
             for p in PROCS[1:]:
@@ -66,13 +69,25 @@ def configs():
                         yield f"pr mpi {RAND[g]} P{p} vertex ghost", cmd + ["-g"], omp_env(1)
             # hybrid MPI+OpenMP PageRank, P x T = 8
             for p, t in HYBRID:
-                cmd = ["mpirun", "-np", p, "--map-by", f"slot:PE={t}", "--bind-to", "core",
-                       BIN / "pr_mpi", gp, "-p", "edge", "-g"]
+                cmd = [
+                    "mpirun",
+                    "-np",
+                    p,
+                    "--map-by",
+                    f"slot:PE={t}",
+                    "--bind-to",
+                    "core",
+                    BIN / "pr_mpi",
+                    gp,
+                    "-p",
+                    "edge",
+                    "-g",
+                ]
                 yield f"pr hybrid {g} {p}x{t}", cmd, omp_env(t)
 
 
 def parse(out):
-    line = next(l for l in out.splitlines() if l.startswith("RESULT"))
+    line = next(ln for ln in out.splitlines() if ln.startswith("RESULT"))
     row = dict(kv.split("=", 1) for kv in line.split()[1:])
     row["graph"] = row["graph"].removesuffix(".bin")
     return row
@@ -84,8 +99,31 @@ def main():
     if RAW.exists():
         with open(RAW) as f:
             done = {(r["name"], r["rep"]) for r in csv.DictReader(f)}
-    fields = ["name", "rep", "alg", "variant", "graph", "P", "T", "part", "time", "teps", "iters",
-              "time_iter", "comm", "bytes", "imb", "reached", "depth", "h2d", "block", "map", "filter", "ghost", "setup"]
+    fields = [
+        "name",
+        "rep",
+        "alg",
+        "variant",
+        "graph",
+        "P",
+        "T",
+        "part",
+        "time",
+        "teps",
+        "iters",
+        "time_iter",
+        "comm",
+        "bytes",
+        "imb",
+        "reached",
+        "depth",
+        "h2d",
+        "block",
+        "map",
+        "filter",
+        "ghost",
+        "setup",
+    ]
     new = not RAW.exists()
     with open(RAW, "a", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
