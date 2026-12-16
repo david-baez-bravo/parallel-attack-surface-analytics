@@ -1,0 +1,11 @@
+.venv/
+data/
+bin/
+tools/snap_to_csr
+results/pr_*.bin
+report/*.aux
+report/*.log
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+__pycache__/

@@ -1,0 +1,196 @@
+"""results/*.csv -> results/timings_summary.csv and plots/*.png"""
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+RES, PLOTS = ROOT / "results", ROOT / "plots"
+GRAPHS = ["wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
+ALGS = {"bfs": "BFS", "pr": "PageRank"}
+C = {"omp": "#1f77b4", "vertex": "#d62728", "edge": "#ff7f0e", "rand": "#2ca02c", "cuda": "#9467bd",
+     "nofilter": "#7f7f7f"}
+plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3})
+
+
+def summarize():
+    raw = pd.read_csv(RES / "timings_raw.csv")
+    num = ["time", "teps", "iters", "time_iter", "comm", "bytes", "imb", "h2d"]
+    keys = ["name", "alg", "variant", "graph", "P", "T", "part", "block", "map", "filter"]
+    s = raw.groupby(keys, dropna=False)[num].median().reset_index()
+    seq = s[s.variant == "seq"].set_index(["alg", "graph"])["time"]
+    base = s.graph.str.replace("_rand", "", regex=False)
+    s["speedup"] = [seq.get((a, g), np.nan) / t for a, g, t in zip(s.alg, base, s.time)]
+    cores = np.where(s.variant == "cuda", 1, s.P.fillna(1) * s.T.fillna(1))
+    s["efficiency"] = s.speedup / cores
+    s.to_csv(RES / "timings_summary.csv", index=False)
+    return s
+
+
+def sel(s, **kw):
+    m = np.ones(len(s), bool)
+    for k, v in kw.items():
+        m &= (s[k] == v).values
+    return s[m]
+
+
+def scaling(s):
+    for alg, title in ALGS.items():
+        fig, axs = plt.subplots(1, 4, figsize=(11, 2.8), sharey=False)
+        for ax, g in zip(axs, GRAPHS):
+            o = sel(s, alg=alg, variant="omp", graph=g).sort_values("T")
+            ax.plot(o["T"], o.speedup, "o-", c=C["omp"], label="OpenMP (T threads)")
+            for part in ["vertex", "edge"]:
+                mm = sel(s, alg=alg, variant="mpi", graph=g, part=part, T=1)
+                mm = mm[mm.name.str.contains("nofilter") == False].sort_values("P")  # noqa: E712
+                ax.plot(mm.P, mm.speedup, "s--", c=C[part], label=f"MPI, {part} partition (P ranks)")
+            cu = sel(s, alg=alg, variant="cuda", graph=g)
+            if len(cu):
+                ax.axhline(cu.speedup.max(), c=C["cuda"], ls=":", label="CUDA best (kernel only)")
+            ax.plot([1, 16], [1, 16], c="k", lw=0.6, alpha=0.4)
+            ax.set_xscale("log", base=2)
+            ax.set_yscale("log", base=2)
+            ax.set_title(g)
+            ax.set_xlabel("threads / ranks")
+        axs[0].set_ylabel("speedup vs sequential")
+        axs[0].legend(fontsize=7, loc="upper left")
+        fig.suptitle(f"{title}: strong scaling", y=1.02)
+        fig.tight_layout()
+        fig.savefig(PLOTS / f"scaling_{alg}.png", dpi=200, bbox_inches="tight")
+        plt.close(fig)
+
+
+def comm_breakdown(s):
+    fig, axs = plt.subplots(1, 2, figsize=(8, 2.8))
+    for ax, alg in zip(axs, ALGS):
+        labels, comp, comm = [], [], []
+        for g in GRAPHS:
+            r = sel(s, alg=alg, variant="mpi", graph=g, P=8, part="edge")
+            r = r[~r.name.str.contains("nofilter")]
+            if len(r):
+                labels.append(g)
+                comm.append(r.comm.iloc[0])
+                comp.append(r.time.iloc[0] - r.comm.iloc[0])
+        x = np.arange(len(labels))
+        comp, comm = np.array(comp), np.array(comm)
+        tot = comp + comm
+        ax.bar(x, comp / tot, color="#1f77b4", label="compute")
+        ax.bar(x, comm / tot, bottom=comp / tot, color="#d62728", label="MPI (incl. waiting)")
+        ax.set_xticks(x, labels, rotation=15)
+        ax.set_title(f"{ALGS[alg]}, P = 8, edge partition")
+        ax.set_ylabel("fraction of time")
+    axs[0].legend(fontsize=7)
+    fig.tight_layout()
+    fig.savefig(PLOTS / "comm_breakdown.png", dpi=200)
+    plt.close(fig)
+
+
+def partition(s):
+    fig, axs = plt.subplots(2, 2, figsize=(8, 5))
+    for col, g in enumerate(["as-skitter", "soc-LiveJournal1"]):
+        for row, (metric, lab) in enumerate([("bytes", "BFS bytes sent per source (MB)"), ("imb", "BFS compute imbalance (max/mean)")]):
+            ax = axs[row, col]
+            series = [("vertex", g, "vertex", False), ("edge", g, "edge", False),
+                      ("rand", g + "_rand", "vertex", False), ("nofilter", g, "vertex", True)]
+            names = {"vertex": "vertex blocks", "edge": "edge blocks", "rand": "random relabel",
+                     "nofilter": "vertex, no send filter"}
+            for key, gg, part, nof in series:
+                r = sel(s, alg="bfs", variant="mpi", graph=gg, part=part)
+                r = r[r.name.str.contains("nofilter") == nof]
+                r = r[r.P > 1].sort_values("P")
+                if metric == "imb" and nof:
+                    continue
+                y = r[metric] / (1e6 if metric == "bytes" else 1)
+                ax.plot(r.P, y, "o-", c=C[key], label=names[key])
+            ax.set_xscale("log", base=2)
+            ax.set_xticks([2, 4, 8], ["2", "4", "8"])
+            ax.set_title(g, fontsize=9)
+            ax.set_ylabel(lab, fontsize=8)
+            ax.set_xlabel("MPI ranks")
+    axs[0, 0].legend(fontsize=7)
+    fig.tight_layout()
+    fig.savefig(PLOTS / "partition.png", dpi=200)
+    plt.close(fig)
+
+
+def cuda(s):
+    fig, axs = plt.subplots(1, 2, figsize=(8, 2.8))
+    for ax, alg in zip(axs, ALGS):
+        for g, ls in zip(GRAPHS, ["-", "--", ":", "-."]):
+            for mp, mk in [("thread", "o"), ("warp", "s")]:
+                r = sel(s, alg=alg, variant="cuda", graph=g, map=mp).sort_values("block")
+                if len(r):
+                    ax.plot(r.block, r.time * 1e3, ls=ls, marker=mk, ms=3,
+                            c=C["cuda"] if mp == "warp" else "#8c564b", label=f"{g}, {mp}")
+        ax.set_xscale("log", base=2)
+        ax.set_yscale("log")
+        ax.set_xlabel("threads per block")
+        ax.set_ylabel("time (ms)")
+        ax.set_title(ALGS[alg] + (" (per source)" if alg == "bfs" else " (full solve)"))
+    axs[1].legend(fontsize=6, ncol=2)
+    fig.tight_layout()
+    fig.savefig(PLOTS / "cuda_blocks.png", dpi=200)
+    plt.close(fig)
+
+
+def hybrid(s):
+    fig, ax = plt.subplots(figsize=(4.5, 2.6))
+    splits = ["8x1", "4x2", "2x4", "1x8"]
+    w = 0.38
+    for i, g in enumerate(["as-skitter", "soc-LiveJournal1"]):
+        y = [sel(s, name=f"pr hybrid {g} {sp}").speedup.max() for sp in splits]
+        ax.bar(np.arange(4) + (i - 0.5) * w, y, w, label=g)
+    ax.set_xticks(range(4), [f"{sp.replace('x', ' x ')}" for sp in splits])
+    ax.set_xlabel("MPI ranks x OpenMP threads")
+    ax.set_ylabel("speedup")
+    ax.set_title("Hybrid PageRank (8 cores)")
+    ax.legend(fontsize=7)
+    fig.tight_layout()
+    fig.savefig(PLOTS / "hybrid_pr.png", dpi=200)
+    plt.close(fig)
+
+
+def domain():
+    if not (RES / "hardening.csv").exists():
+        return
+    b, h = pd.read_csv(RES / "blast_radius.csv"), pd.read_csv(RES / "hardening.csv")
+    gs = list(h.graph.unique())
+    fig, axs = plt.subplots(1, 1 + len(gs), figsize=(10, 2.8))
+    for g in gs:
+        m = b[b.graph == g].groupby("hops").frac.mean()
+        axs[0].plot(m.index, m.values * 100, "o-", ms=3, label=g)
+    axs[0].set_xlabel("hops from compromised seed")
+    axs[0].set_ylabel("vertices reached (%)")
+    axs[0].set_title("Blast radius (mean of 50 seeds)")
+    axs[0].legend(fontsize=7)
+    for ax, g in zip(axs[1:], gs):
+        for strat, c in [("pagerank", "#d62728"), ("degree", "#1f77b4"), ("random", "#7f7f7f")]:
+            r = h[(h.graph == g) & (h.strategy == strat)]
+            ax.plot(r.k.replace(0, 3), r.mean_frac * 100, "o-", ms=3, c=c, label=strat)
+        ax.set_xscale("log")
+        ax.set_xlabel("hardened vertices k (k=0 drawn at 3)")
+        ax.set_ylabel("mean reach (%)")
+        ax.set_title(f"Hardening: {g}")
+        ax.legend(fontsize=7)
+    fig.tight_layout()
+    fig.savefig(PLOTS / "domain.png", dpi=200)
+    plt.close(fig)
+
+
+def main():
+    PLOTS.mkdir(exist_ok=True)
+    domain()
+    if (RES / "timings_raw.csv").exists():
+        s = summarize()
+        scaling(s)
+        comm_breakdown(s)
+        partition(s)
+        cuda(s)
+        hybrid(s)
+
+
+if __name__ == "__main__":
+    main()
