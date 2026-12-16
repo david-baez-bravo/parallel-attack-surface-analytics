@@ -69,6 +69,7 @@ def bfs(off, adj, s, blocked):
 
 
 def main():
+    (ROOT / "results").mkdir(exist_ok=True)
     blast, hard = [], []
     for g in GRAPHS:
         path = ROOT / "data" / f"{g}.bin"
