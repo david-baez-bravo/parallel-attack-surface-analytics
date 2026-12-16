@@ -24,7 +24,7 @@ def summarize():
     seq = s[s.variant == "seq"].set_index(["alg", "graph"])["time"]
     base = s.graph.str.replace("_rand", "", regex=False)
     s["speedup"] = [seq.get((a, g), np.nan) / t for a, g, t in zip(s.alg, base, s.time)]
-    cores = np.where(s.variant == "cuda", 1, s.P.fillna(1) * s.T.fillna(1))
+    cores = np.where(s.variant == "cuda", 1, s["P"].fillna(1) * s["T"].fillna(1))
     s["efficiency"] = s.speedup / cores
     s.to_csv(RES / "timings_summary.csv", index=False)
     return s
@@ -45,8 +45,13 @@ def scaling(s):
             ax.plot(o["T"], o.speedup, "o-", c=C["omp"], label="OpenMP (T threads)")
             for part in ["vertex", "edge"]:
                 mm = sel(s, alg=alg, variant="mpi", graph=g, part=part, T=1)
-                mm = mm[mm.name.str.contains("nofilter") == False].sort_values("P")  # noqa: E712
-                ax.plot(mm.P, mm.speedup, "s--", c=C[part], label=f"MPI, {part} partition (P ranks)")
+                mm = mm[~mm.name.str.contains("nofilter|ghost|hybrid")].sort_values("P")
+                lab = f"MPI, {part} part." + (" (allgather)" if alg == "pr" else "")
+                ax.plot(mm.P, mm.speedup, "s--", c=C[part], label=lab)
+            if alg == "pr":
+                mm = sel(s, alg=alg, variant="mpi", graph=g, part="edge", T=1)
+                mm = mm[mm.name.str.contains("ghost")].sort_values("P")
+                ax.plot(mm.P, mm.speedup, "^-", c=C["rand"], label="MPI, edge part., ghost exchange")
             cu = sel(s, alg=alg, variant="cuda", graph=g)
             if len(cu):
                 ax.axhline(cu.speedup.max(), c=C["cuda"], ls=":", label="CUDA best (kernel only)")
@@ -70,6 +75,8 @@ def comm_breakdown(s):
         for g in GRAPHS:
             r = sel(s, alg=alg, variant="mpi", graph=g, P=8, part="edge")
             r = r[~r.name.str.contains("nofilter")]
+            if alg == "pr":
+                r = r[r.name.str.contains("ghost")]
             if len(r):
                 labels.append(g)
                 comm.append(r.comm.iloc[0])
@@ -80,7 +87,7 @@ def comm_breakdown(s):
         ax.bar(x, comp / tot, color="#1f77b4", label="compute")
         ax.bar(x, comm / tot, bottom=comp / tot, color="#d62728", label="MPI (incl. waiting)")
         ax.set_xticks(x, labels, rotation=15)
-        ax.set_title(f"{ALGS[alg]}, P = 8, edge partition")
+        ax.set_title(f"{ALGS[alg]}, P = 8, edge partition" + (", ghost" if alg == "pr" else ""))
         ax.set_ylabel("fraction of time")
     axs[0].legend(fontsize=7)
     fig.tight_layout()
@@ -117,22 +124,22 @@ def partition(s):
 
 
 def cuda(s):
-    fig, axs = plt.subplots(1, 2, figsize=(8, 2.8))
+    """Best speedup over block sizes per mapping (block size changes time by only a few percent)."""
+    fig, axs = plt.subplots(1, 2, figsize=(8, 2.6))
+    w = 0.38
     for ax, alg in zip(axs, ALGS):
-        for g, ls in zip(GRAPHS, ["-", "--", ":", "-."]):
-            for mp, mk in [("thread", "o"), ("warp", "s")]:
-                r = sel(s, alg=alg, variant="cuda", graph=g, map=mp).sort_values("block")
-                if len(r):
-                    ax.plot(r.block, r.time * 1e3, ls=ls, marker=mk, ms=3,
-                            c=C["cuda"] if mp == "warp" else "#8c564b", label=f"{g}, {mp}")
-        ax.set_xscale("log", base=2)
+        for i, mp in enumerate(["thread", "warp"]):
+            y = [sel(s, alg=alg, variant="cuda", graph=g, map=mp).speedup.max() for g in GRAPHS]
+            bars = ax.bar(np.arange(4) + (i - 0.5) * w, y, w, label=f"{mp} per vertex",
+                          color="#8c564b" if mp == "thread" else C["cuda"])
+            ax.bar_label(bars, fmt="%.1f", fontsize=6)
+        ax.set_xticks(range(4), GRAPHS, rotation=12)
         ax.set_yscale("log")
-        ax.set_xlabel("threads per block")
-        ax.set_ylabel("time (ms)")
-        ax.set_title(ALGS[alg] + (" (per source)" if alg == "bfs" else " (full solve)"))
-    axs[1].legend(fontsize=6, ncol=2)
+        ax.set_ylabel("speedup vs sequential")
+        ax.set_title(f"CUDA {ALGS[alg]} (best block size, no transfer)")
+    axs[0].legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(PLOTS / "cuda_blocks.png", dpi=200)
+    fig.savefig(PLOTS / "cuda_mapping.png", dpi=200)
     plt.close(fig)
 
 

@@ -36,7 +36,7 @@ def configs():
     for g in GRAPHS:
         gp = str(DATA / f"{g}.bin")
         for alg in ["bfs", "pr"]:
-            yield f"{alg} seq {g}", [BIN / f"{alg}_seq", gp], None
+            yield f"{alg} seq {g}", ["taskset", "-c", "0", BIN / f"{alg}_seq", gp], None  # pinned like MPI P=1
             for t in THREADS:
                 yield f"{alg} omp {g} T{t}", [BIN / f"{alg}_omp", gp], omp_env(t)
             for p in PROCS:
@@ -50,7 +50,7 @@ def configs():
                         yield f"pr mpi {g} P{p} {part} ghost", cmd, omp_env(1)
             for b in BLOCKS:
                 for mp in ["thread", "warp"]:
-                    yield f"{alg} cuda {g} b{b} {mp}", [BIN / f"{alg}_cuda", gp, "-b", b, "-m", mp], None
+                    yield f"{alg} cuda {g} b{b} {mp}", ["taskset", "-c", "0", BIN / f"{alg}_cuda", gp, "-b", b, "-m", mp], None
         # BFS communication filter off (only where it matters)
         if g in RAND:
             for p in PROCS[1:]:

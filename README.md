@@ -46,3 +46,10 @@ bin/pr_cuda data/as-skitter.bin -b 256 -m warp
 ```
 
 Each program prints one `RESULT key=value ...` line (format in `CONVENTIONS.md`).
+
+## Core binding
+
+Every run is pinned so the OS cannot migrate it: the sequential and CUDA programs with
+`taskset -c 0`; OpenMP threads with `OMP_PLACES=cores OMP_PROC_BIND=close` (`threads` for T = 16);
+MPI ranks with `--bind-to core`; hybrid ranks with `--map-by slot:PE=T --bind-to core`, one core per thread.
+Check with `mpirun --report-bindings` or `OMP_DISPLAY_AFFINITY=true`.

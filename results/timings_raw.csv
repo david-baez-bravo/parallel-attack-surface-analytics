@@ -1,0 +1,745 @@
+name,rep,alg,variant,graph,P,T,part,time,teps,iters,time_iter,comm,bytes,imb,reached,depth,h2d,block,map,filter,ghost,setup
+bfs omp wiki-Talk T1,0,bfs,omp,wiki-Talk,1,1,-,0.038443,112650000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T1,1,bfs,omp,wiki-Talk,1,1,-,0.039301,110190000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T1,2,bfs,omp,wiki-Talk,1,1,-,0.037411,115760000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T2,0,bfs,omp,wiki-Talk,1,2,-,0.022526,192250000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T2,1,bfs,omp,wiki-Talk,1,2,-,0.022284,194340000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T2,2,bfs,omp,wiki-Talk,1,2,-,0.022079,196150000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T4,0,bfs,omp,wiki-Talk,1,4,-,0.013832,313080000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T4,1,bfs,omp,wiki-Talk,1,4,-,0.014652,295580000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T4,2,bfs,omp,wiki-Talk,1,4,-,0.014212,304710000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T8,0,bfs,omp,wiki-Talk,1,8,-,0.009523,454770000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T8,1,bfs,omp,wiki-Talk,1,8,-,0.010129,427540000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T8,2,bfs,omp,wiki-Talk,1,8,-,0.009622,450060000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T16,0,bfs,omp,wiki-Talk,1,16,-,0.009161,472740000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T16,1,bfs,omp,wiki-Talk,1,16,-,0.008984,482010000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs omp wiki-Talk T16,2,bfs,omp,wiki-Talk,1,16,-,0.008803,491940000.0,,,0.0,0,1.0,2354316.0,7.0,,,,,,
+bfs mpi wiki-Talk P1 vertex,0,bfs,mpi,wiki-Talk,1,1,vertex,0.033178,130530000.0,,,6e-06,29,1.0,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P1 vertex,1,bfs,mpi,wiki-Talk,1,1,vertex,0.033452,129460000.0,,,6e-06,29,1.0,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P1 vertex,2,bfs,mpi,wiki-Talk,1,1,vertex,0.033571,129000000.0,,,5e-06,29,1.0,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P1 edge,0,bfs,mpi,wiki-Talk,1,1,edge,0.033492,129300000.0,,,5e-06,29,1.0,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P1 edge,1,bfs,mpi,wiki-Talk,1,1,edge,0.033364,129800000.0,,,5e-06,29,1.0,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P1 edge,2,bfs,mpi,wiki-Talk,1,1,edge,0.033837,127990000.0,,,6e-06,29,1.0,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P2 vertex,0,bfs,mpi,wiki-Talk,2,1,vertex,0.031232,138660000.0,,,0.021572,4135359,1.4787,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P2 vertex,1,bfs,mpi,wiki-Talk,2,1,vertex,0.031369,138060000.0,,,0.021644,4135359,1.478,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P2 vertex,2,bfs,mpi,wiki-Talk,2,1,vertex,0.032731,132310000.0,,,0.023349,4135359,1.5103,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P2 edge,0,bfs,mpi,wiki-Talk,2,1,edge,0.033476,129360000.0,,,0.024913,4719884,1.578,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P2 edge,1,bfs,mpi,wiki-Talk,2,1,edge,0.034877,124170000.0,,,0.02609,4719884,1.5862,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P2 edge,2,bfs,mpi,wiki-Talk,2,1,edge,0.034772,124540000.0,,,0.026145,4719884,1.5897,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P4 vertex,0,bfs,mpi,wiki-Talk,4,1,vertex,0.031026,139580000.0,,,0.02446,6224910,2.2533,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P4 vertex,1,bfs,mpi,wiki-Talk,4,1,vertex,0.029884,144910000.0,,,0.023604,6224910,2.2688,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P4 vertex,2,bfs,mpi,wiki-Talk,4,1,vertex,0.02897,149490000.0,,,0.022755,6224910,2.2415,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P4 edge,0,bfs,mpi,wiki-Talk,4,1,edge,0.033064,130980000.0,,,0.02817,8173352,2.6369,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P4 edge,1,bfs,mpi,wiki-Talk,4,1,edge,0.033594,128910000.0,,,0.028613,8173352,2.6476,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P4 edge,2,bfs,mpi,wiki-Talk,4,1,edge,0.033802,128120000.0,,,0.028882,8173352,2.6452,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P8 vertex,0,bfs,mpi,wiki-Talk,8,1,vertex,0.029573,146440000.0,,,0.024535,7310070,3.2607,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P8 vertex,1,bfs,mpi,wiki-Talk,8,1,vertex,0.030236,143230000.0,,,0.025317,7310070,3.3703,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P8 vertex,2,bfs,mpi,wiki-Talk,8,1,vertex,0.029262,148000000.0,,,0.024207,7310070,3.2756,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P8 edge,0,bfs,mpi,wiki-Talk,8,1,edge,0.033989,127410000.0,,,0.030771,10546918,4.4373,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P8 edge,1,bfs,mpi,wiki-Talk,8,1,edge,0.033992,127400000.0,,,0.030814,10546918,4.4458,2354316.0,7.0,,,,1.0,,
+bfs mpi wiki-Talk P8 edge,2,bfs,mpi,wiki-Talk,8,1,edge,0.033057,131000000.0,,,0.029884,10546918,4.3878,2354316.0,7.0,,,,1.0,,
+pr omp wiki-Talk T1,0,pr,omp,wiki-Talk,1,1,-,1.013377,,83.0,0.012209,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T1,1,pr,omp,wiki-Talk,1,1,-,1.021308,,83.0,0.012305,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T1,2,pr,omp,wiki-Talk,1,1,-,1.025003,,83.0,0.012349,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T2,0,pr,omp,wiki-Talk,1,2,-,0.709804,,83.0,0.008552,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T2,1,pr,omp,wiki-Talk,1,2,-,0.688659,,83.0,0.008297,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T2,2,pr,omp,wiki-Talk,1,2,-,0.684118,,83.0,0.008242,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T4,0,pr,omp,wiki-Talk,1,4,-,0.499471,,83.0,0.006018,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T4,1,pr,omp,wiki-Talk,1,4,-,0.496411,,83.0,0.005981,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T4,2,pr,omp,wiki-Talk,1,4,-,0.515966,,83.0,0.006216,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T8,0,pr,omp,wiki-Talk,1,8,-,0.449593,,83.0,0.005417,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T8,1,pr,omp,wiki-Talk,1,8,-,0.451349,,83.0,0.005438,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T8,2,pr,omp,wiki-Talk,1,8,-,0.460316,,83.0,0.005546,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T16,0,pr,omp,wiki-Talk,1,16,-,0.509237,,83.0,0.006135,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T16,1,pr,omp,wiki-Talk,1,16,-,0.503091,,83.0,0.006061,0.0,0,1.0,,,,,,,,
+pr omp wiki-Talk T16,2,pr,omp,wiki-Talk,1,16,-,0.503509,,83.0,0.006066,0.0,0,1.0,,,,,,,,
+pr mpi wiki-Talk P1 vertex,0,pr,mpi,wiki-Talk,1,1,vertex,1.194183,,83.0,0.014388,0.00011,0,1.0,,,,,,,0.0,0.0
+pr mpi wiki-Talk P1 vertex,1,pr,mpi,wiki-Talk,1,1,vertex,1.200824,,83.0,0.014468,7.8e-05,0,1.0,,,,,,,0.0,0.0
+pr mpi wiki-Talk P1 vertex,2,pr,mpi,wiki-Talk,1,1,vertex,1.19648,,83.0,0.014415,0.000123,0,1.0,,,,,,,0.0,0.0
+pr mpi wiki-Talk P1 edge,0,pr,mpi,wiki-Talk,1,1,edge,1.198883,,83.0,0.014444,0.000125,0,1.0,,,,,,,0.0,0.0
+pr mpi wiki-Talk P1 edge,1,pr,mpi,wiki-Talk,1,1,edge,1.194138,,83.0,0.014387,9.7e-05,0,1.0,,,,,,,0.0,0.0
+pr mpi wiki-Talk P1 edge,2,pr,mpi,wiki-Talk,1,1,edge,1.196544,,83.0,0.014416,9.6e-05,0,1.0,,,,,,,0.0,0.0
+pr mpi wiki-Talk P2 vertex,0,pr,mpi,wiki-Talk,2,1,vertex,1.070344,,83.0,0.012896,0.530437,1589874312,1.2452,,,,,,,0.0,0.0
+pr mpi wiki-Talk P2 vertex,1,pr,mpi,wiki-Talk,2,1,vertex,1.083609,,83.0,0.013056,0.539889,1589874312,1.2486,,,,,,,0.0,0.0
+pr mpi wiki-Talk P2 vertex,2,pr,mpi,wiki-Talk,2,1,vertex,0.977975,,83.0,0.011783,0.432024,1589874312,1.1899,,,,,,,0.0,0.0
+pr mpi wiki-Talk P2 edge,0,pr,mpi,wiki-Talk,2,1,edge,1.058625,,83.0,0.012755,0.537483,1589874312,1.2175,,,,,,,0.0,0.0
+pr mpi wiki-Talk P2 edge,1,pr,mpi,wiki-Talk,2,1,edge,1.021932,,83.0,0.012312,0.515956,1589874312,1.2319,,,,,,,0.0,0.0
+pr mpi wiki-Talk P2 edge,2,pr,mpi,wiki-Talk,2,1,edge,1.029127,,83.0,0.012399,0.453839,1589874312,1.1671,,,,,,,0.0,0.0
+pr mpi wiki-Talk P4 vertex,0,pr,mpi,wiki-Talk,4,1,vertex,1.157584,,83.0,0.013947,0.782249,4769630952,1.4233,,,,,,,0.0,0.0
+pr mpi wiki-Talk P4 vertex,1,pr,mpi,wiki-Talk,4,1,vertex,1.102939,,83.0,0.013288,0.724153,4769630952,1.2614,,,,,,,0.0,0.0
+pr mpi wiki-Talk P4 vertex,2,pr,mpi,wiki-Talk,4,1,vertex,1.11234,,83.0,0.013402,0.718866,4769630952,1.278,,,,,,,0.0,0.0
+pr mpi wiki-Talk P4 edge,0,pr,mpi,wiki-Talk,4,1,edge,1.133755,,83.0,0.01366,0.872028,4769630952,1.2904,,,,,,,0.0,0.0
+pr mpi wiki-Talk P4 edge,1,pr,mpi,wiki-Talk,4,1,edge,1.126854,,83.0,0.013577,0.926117,4769630952,1.276,,,,,,,0.0,0.0
+pr mpi wiki-Talk P4 edge,2,pr,mpi,wiki-Talk,4,1,edge,1.09778,,83.0,0.013226,0.862275,4769630952,1.2911,,,,,,,0.0,0.0
+pr mpi wiki-Talk P8 vertex,0,pr,mpi,wiki-Talk,8,1,vertex,1.597461,,83.0,0.019247,1.295819,11129176296,1.5263,,,,,,,0.0,0.0
+pr mpi wiki-Talk P8 vertex,1,pr,mpi,wiki-Talk,8,1,vertex,1.643225,,83.0,0.019798,1.264649,11129176296,1.2629,,,,,,,0.0,0.0
+pr mpi wiki-Talk P8 vertex,2,pr,mpi,wiki-Talk,8,1,vertex,1.702706,,83.0,0.020515,1.348609,11129176296,1.2026,,,,,,,0.0,1e-06
+pr mpi wiki-Talk P8 edge,0,pr,mpi,wiki-Talk,8,1,edge,1.562272,,83.0,0.018823,1.362722,11129176296,1.3693,,,,,,,0.0,0.0
+pr mpi wiki-Talk P8 edge,1,pr,mpi,wiki-Talk,8,1,edge,1.610039,,83.0,0.019398,1.437208,11129176296,1.44,,,,,,,0.0,1e-06
+pr mpi wiki-Talk P8 edge,2,pr,mpi,wiki-Talk,8,1,edge,1.590332,,83.0,0.019161,1.3821,11129176296,1.3989,,,,,,,0.0,0.0
+pr mpi wiki-Talk P2 vertex ghost,0,pr,mpi,wiki-Talk,2,1,vertex,0.803857,,83.0,0.009685,0.290519,22026224,1.2187,,,,,,,1.0,0.009244
+pr mpi wiki-Talk P2 vertex ghost,1,pr,mpi,wiki-Talk,2,1,vertex,0.794527,,83.0,0.009573,0.286014,22026224,1.2176,,,,,,,1.0,0.009067
+pr mpi wiki-Talk P2 vertex ghost,2,pr,mpi,wiki-Talk,2,1,vertex,0.794323,,83.0,0.00957,0.289653,22026224,1.2207,,,,,,,1.0,0.009187
+pr mpi wiki-Talk P2 edge ghost,0,pr,mpi,wiki-Talk,2,1,edge,0.780634,,83.0,0.009405,0.297938,37929688,1.233,,,,,,,1.0,0.009622
+pr mpi wiki-Talk P2 edge ghost,1,pr,mpi,wiki-Talk,2,1,edge,0.789681,,83.0,0.009514,0.291068,37929688,1.2232,,,,,,,1.0,0.009618
+pr mpi wiki-Talk P2 edge ghost,2,pr,mpi,wiki-Talk,2,1,edge,0.781057,,83.0,0.00941,0.301687,37929688,1.2368,,,,,,,1.0,0.009365
+pr mpi wiki-Talk P4 vertex ghost,0,pr,mpi,wiki-Talk,4,1,vertex,0.664335,,83.0,0.008004,0.340897,55406248,1.4447,,,,,,,1.0,0.009963
+pr mpi wiki-Talk P4 vertex ghost,1,pr,mpi,wiki-Talk,4,1,vertex,0.598268,,83.0,0.007208,0.296327,55406248,1.4205,,,,,,,1.0,0.009941
+pr mpi wiki-Talk P4 vertex ghost,2,pr,mpi,wiki-Talk,4,1,vertex,0.599198,,83.0,0.007219,0.29794,55406248,1.4207,,,,,,,1.0,0.010034
+pr mpi wiki-Talk P4 edge ghost,0,pr,mpi,wiki-Talk,4,1,edge,0.518762,,83.0,0.00625,0.375864,101097416,1.2984,,,,,,,1.0,0.010171
+pr mpi wiki-Talk P4 edge ghost,1,pr,mpi,wiki-Talk,4,1,edge,0.522812,,83.0,0.006299,0.379276,101097416,1.2947,,,,,,,1.0,0.01003
+pr mpi wiki-Talk P4 edge ghost,2,pr,mpi,wiki-Talk,4,1,edge,0.521446,,83.0,0.006282,0.384463,101097416,1.3119,,,,,,,1.0,0.010104
+pr mpi wiki-Talk P8 vertex ghost,0,pr,mpi,wiki-Talk,8,1,vertex,0.584569,,83.0,0.007043,0.293317,95666912,1.4658,,,,,,,1.0,0.014236
+pr mpi wiki-Talk P8 vertex ghost,1,pr,mpi,wiki-Talk,8,1,vertex,0.584319,,83.0,0.00704,0.29923,95666912,1.4684,,,,,,,1.0,0.014128
+pr mpi wiki-Talk P8 vertex ghost,2,pr,mpi,wiki-Talk,8,1,vertex,0.599283,,83.0,0.00722,0.293647,95666912,1.3989,,,,,,,1.0,0.014143
+pr mpi wiki-Talk P8 edge ghost,0,pr,mpi,wiki-Talk,8,1,edge,0.456693,,83.0,0.005502,0.307015,161215000,1.2538,,,,,,,1.0,0.013553
+pr mpi wiki-Talk P8 edge ghost,1,pr,mpi,wiki-Talk,8,1,edge,0.468137,,83.0,0.00564,0.308107,161215000,1.2623,,,,,,,1.0,0.013454
+pr mpi wiki-Talk P8 edge ghost,2,pr,mpi,wiki-Talk,8,1,edge,0.463148,,83.0,0.00558,0.309576,161215000,1.2521,,,,,,,1.0,0.013524
+bfs omp as-skitter T1,0,bfs,omp,as-skitter,1,1,-,0.063594,348910000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T1,1,bfs,omp,as-skitter,1,1,-,0.064521,343890000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T1,2,bfs,omp,as-skitter,1,1,-,0.065305,339770000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T2,0,bfs,omp,as-skitter,1,2,-,0.037373,593700000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T2,1,bfs,omp,as-skitter,1,2,-,0.038132,581890000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T2,2,bfs,omp,as-skitter,1,2,-,0.037405,593200000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T4,0,bfs,omp,as-skitter,1,4,-,0.022338,993290000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T4,1,bfs,omp,as-skitter,1,4,-,0.022394,990810000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T4,2,bfs,omp,as-skitter,1,4,-,0.022612,981290000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T8,0,bfs,omp,as-skitter,1,8,-,0.014222,1560200000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T8,1,bfs,omp,as-skitter,1,8,-,0.013918,1594200000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T8,2,bfs,omp,as-skitter,1,8,-,0.014121,1571300000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T16,0,bfs,omp,as-skitter,1,16,-,0.017697,1253800000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T16,1,bfs,omp,as-skitter,1,16,-,0.011744,1889300000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs omp as-skitter T16,2,bfs,omp,as-skitter,1,16,-,0.013223,1678000000.0,,,0.0,0,1.0,1694616.0,21.0,,,,,,
+bfs mpi as-skitter P1 vertex,0,bfs,mpi,as-skitter,1,1,vertex,0.069371,319850000.0,,,7e-06,89,1.0,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P1 vertex,1,bfs,mpi,as-skitter,1,1,vertex,0.068235,325180000.0,,,7e-06,89,1.0,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P1 vertex,2,bfs,mpi,as-skitter,1,1,vertex,0.067851,327020000.0,,,7e-06,89,1.0,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P1 edge,0,bfs,mpi,as-skitter,1,1,edge,0.067606,328200000.0,,,7e-06,89,1.0,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P1 edge,1,bfs,mpi,as-skitter,1,1,edge,0.067183,330270000.0,,,7e-06,89,1.0,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P1 edge,2,bfs,mpi,as-skitter,1,1,edge,0.070483,314810000.0,,,9e-06,89,1.0,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P2 vertex,0,bfs,mpi,as-skitter,2,1,vertex,0.06557,338390000.0,,,0.035131,4059328,1.2676,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P2 vertex,1,bfs,mpi,as-skitter,2,1,vertex,0.066786,332230000.0,,,0.03655,4059328,1.2798,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P2 vertex,2,bfs,mpi,as-skitter,2,1,vertex,0.066941,331460000.0,,,0.036281,4059328,1.2708,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P2 edge,0,bfs,mpi,as-skitter,2,1,edge,0.07337,302420000.0,,,0.047278,4368364,1.4399,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P2 edge,1,bfs,mpi,as-skitter,2,1,edge,0.073654,301250000.0,,,0.04735,4368364,1.4378,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P2 edge,2,bfs,mpi,as-skitter,2,1,edge,0.073177,303220000.0,,,0.047682,4368364,1.4495,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P4 vertex,0,bfs,mpi,as-skitter,4,1,vertex,0.056444,393100000.0,,,0.042509,9221376,1.3385,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P4 vertex,1,bfs,mpi,as-skitter,4,1,vertex,0.056168,395040000.0,,,0.042236,9221376,1.3325,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P4 vertex,2,bfs,mpi,as-skitter,4,1,vertex,0.056183,394930000.0,,,0.042185,9221376,1.3483,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P4 edge,0,bfs,mpi,as-skitter,4,1,edge,0.057772,384070000.0,,,0.044135,10063796,1.6061,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P4 edge,1,bfs,mpi,as-skitter,4,1,edge,0.057722,384400000.0,,,0.044181,10063796,1.5998,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P4 edge,2,bfs,mpi,as-skitter,4,1,edge,0.057849,383560000.0,,,0.04437,10063796,1.5979,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P8 vertex,0,bfs,mpi,as-skitter,8,1,vertex,0.04017,552360000.0,,,0.03357,14379940,1.455,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P8 vertex,1,bfs,mpi,as-skitter,8,1,vertex,0.040328,550190000.0,,,0.033736,14379940,1.4877,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P8 vertex,2,bfs,mpi,as-skitter,8,1,vertex,0.039947,555440000.0,,,0.033319,14379940,1.4814,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P8 edge,0,bfs,mpi,as-skitter,8,1,edge,0.041815,530630000.0,,,0.035387,15986480,1.6775,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P8 edge,1,bfs,mpi,as-skitter,8,1,edge,0.041994,528370000.0,,,0.035529,15986480,1.6687,1694616.0,21.0,,,,1.0,,
+bfs mpi as-skitter P8 edge,2,bfs,mpi,as-skitter,8,1,edge,0.041902,529530000.0,,,0.035473,15986480,1.6753,1694616.0,21.0,,,,1.0,,
+pr omp as-skitter T1,0,pr,omp,as-skitter,1,1,-,2.567121,,100.0,0.025671,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T1,1,pr,omp,as-skitter,1,1,-,2.561928,,100.0,0.025619,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T1,2,pr,omp,as-skitter,1,1,-,2.653785,,100.0,0.026538,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T2,0,pr,omp,as-skitter,1,2,-,1.467518,,100.0,0.014675,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T2,1,pr,omp,as-skitter,1,2,-,1.475506,,100.0,0.014755,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T2,2,pr,omp,as-skitter,1,2,-,1.496023,,100.0,0.01496,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T4,0,pr,omp,as-skitter,1,4,-,0.894689,,100.0,0.008947,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T4,1,pr,omp,as-skitter,1,4,-,0.890031,,100.0,0.0089,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T4,2,pr,omp,as-skitter,1,4,-,0.900124,,100.0,0.009001,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T8,0,pr,omp,as-skitter,1,8,-,0.646988,,100.0,0.00647,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T8,1,pr,omp,as-skitter,1,8,-,0.651437,,100.0,0.006514,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T8,2,pr,omp,as-skitter,1,8,-,0.648618,,100.0,0.006486,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T16,0,pr,omp,as-skitter,1,16,-,0.685018,,100.0,0.00685,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T16,1,pr,omp,as-skitter,1,16,-,0.66932,,100.0,0.006693,0.0,0,1.0,,,,,,,,
+pr omp as-skitter T16,2,pr,omp,as-skitter,1,16,-,0.75008,,100.0,0.007501,0.0,0,1.0,,,,,,,,
+pr mpi as-skitter P1 vertex,0,pr,mpi,as-skitter,1,1,vertex,2.693842,,100.0,0.026938,0.000191,0,1.0,,,,,,,0.0,0.0
+pr mpi as-skitter P1 vertex,1,pr,mpi,as-skitter,1,1,vertex,2.691571,,100.0,0.026916,0.000154,0,1.0,,,,,,,0.0,0.0
+pr mpi as-skitter P1 vertex,2,pr,mpi,as-skitter,1,1,vertex,2.746245,,100.0,0.027462,0.000181,0,1.0,,,,,,,0.0,0.0
+pr mpi as-skitter P1 edge,0,pr,mpi,as-skitter,1,1,edge,2.771481,,100.0,0.027715,0.000158,0,1.0,,,,,,,0.0,0.0
+pr mpi as-skitter P1 edge,1,pr,mpi,as-skitter,1,1,edge,2.713062,,100.0,0.027131,0.000156,0,1.0,,,,,,,0.0,0.0
+pr mpi as-skitter P1 edge,2,pr,mpi,as-skitter,1,1,edge,2.663821,,100.0,0.026638,0.000165,0,1.0,,,,,,,0.0,0.0
+pr mpi as-skitter P2 vertex,0,pr,mpi,as-skitter,2,1,vertex,2.212911,,100.0,0.022129,0.968103,1357135216,1.2485,,,,,,,0.0,0.0
+pr mpi as-skitter P2 vertex,1,pr,mpi,as-skitter,2,1,vertex,2.250831,,100.0,0.022508,0.957381,1357135216,1.2375,,,,,,,0.0,0.0
+pr mpi as-skitter P2 vertex,2,pr,mpi,as-skitter,2,1,vertex,2.297016,,100.0,0.02297,1.091509,1357135216,1.2817,,,,,,,0.0,0.0
+pr mpi as-skitter P2 edge,0,pr,mpi,as-skitter,2,1,edge,2.44738,,100.0,0.024474,1.236969,1357135216,1.3034,,,,,,,0.0,0.0
+pr mpi as-skitter P2 edge,1,pr,mpi,as-skitter,2,1,edge,2.401059,,100.0,0.024011,1.186574,1357135216,1.2941,,,,,,,0.0,0.0
+pr mpi as-skitter P2 edge,2,pr,mpi,as-skitter,2,1,edge,2.530462,,100.0,0.025305,1.41693,1357135216,1.3579,,,,,,,0.0,0.0
+pr mpi as-skitter P4 vertex,0,pr,mpi,as-skitter,4,1,vertex,2.117387,,100.0,0.021174,1.364618,4071415296,1.4338,,,,,,,0.0,0.0
+pr mpi as-skitter P4 vertex,1,pr,mpi,as-skitter,4,1,vertex,2.12187,,100.0,0.021219,1.370492,4071415296,1.4603,,,,,,,0.0,1e-06
+pr mpi as-skitter P4 vertex,2,pr,mpi,as-skitter,4,1,vertex,2.033544,,100.0,0.020335,1.292612,4071415296,1.3586,,,,,,,0.0,0.0
+pr mpi as-skitter P4 edge,0,pr,mpi,as-skitter,4,1,edge,2.264168,,100.0,0.022642,1.504947,4071415296,1.4239,,,,,,,0.0,0.0
+pr mpi as-skitter P4 edge,1,pr,mpi,as-skitter,4,1,edge,2.345525,,100.0,0.023455,1.67875,4071415296,1.533,,,,,,,0.0,0.0
+pr mpi as-skitter P4 edge,2,pr,mpi,as-skitter,4,1,edge,2.245128,,100.0,0.022451,1.562042,4071415296,1.4744,,,,,,,0.0,0.0
+pr mpi as-skitter P8 vertex,0,pr,mpi,as-skitter,8,1,vertex,2.346861,,100.0,0.023469,1.700123,9500014048,1.3927,,,,,,,0.0,1e-06
+pr mpi as-skitter P8 vertex,1,pr,mpi,as-skitter,8,1,vertex,2.443916,,100.0,0.024439,1.783781,9500014048,1.4931,,,,,,,0.0,1e-06
+pr mpi as-skitter P8 vertex,2,pr,mpi,as-skitter,8,1,vertex,2.38606,,100.0,0.023861,1.729999,9500014048,1.3833,,,,,,,0.0,1e-06
+pr mpi as-skitter P8 edge,0,pr,mpi,as-skitter,8,1,edge,2.404407,,100.0,0.024044,1.954513,9500014048,1.6313,,,,,,,0.0,1e-06
+pr mpi as-skitter P8 edge,1,pr,mpi,as-skitter,8,1,edge,2.400384,,100.0,0.024004,1.888496,9500014048,1.5858,,,,,,,0.0,1e-06
+pr mpi as-skitter P8 edge,2,pr,mpi,as-skitter,8,1,edge,2.416545,,100.0,0.024165,1.883324,9500014048,1.5433,,,,,,,0.0,1e-06
+pr mpi as-skitter P2 vertex ghost,0,pr,mpi,as-skitter,2,1,vertex,2.325008,,100.0,0.02325,1.094879,811797616,1.2834,,,,,,,1.0,0.031525
+pr mpi as-skitter P2 vertex ghost,1,pr,mpi,as-skitter,2,1,vertex,2.428267,,100.0,0.024283,1.288758,811797616,1.3382,,,,,,,1.0,0.031856
+pr mpi as-skitter P2 vertex ghost,2,pr,mpi,as-skitter,2,1,vertex,2.517453,,100.0,0.025175,1.391873,811797616,1.3623,,,,,,,1.0,0.031585
+pr mpi as-skitter P2 edge ghost,0,pr,mpi,as-skitter,2,1,edge,2.496461,,100.0,0.024965,1.387621,873604816,1.3666,,,,,,,1.0,0.03149
+pr mpi as-skitter P2 edge ghost,1,pr,mpi,as-skitter,2,1,edge,2.394923,,100.0,0.023949,1.131448,873604816,1.2865,,,,,,,1.0,0.031451
+pr mpi as-skitter P2 edge ghost,2,pr,mpi,as-skitter,2,1,edge,2.53549,,100.0,0.025355,1.409293,873604816,1.3655,,,,,,,1.0,0.031212
+pr mpi as-skitter P4 vertex ghost,0,pr,mpi,as-skitter,4,1,vertex,2.139269,,100.0,0.021393,1.339967,1844009696,1.4617,,,,,,,1.0,0.032625
+pr mpi as-skitter P4 vertex ghost,1,pr,mpi,as-skitter,4,1,vertex,2.092485,,100.0,0.020925,1.32533,1844009696,1.4335,,,,,,,1.0,0.032223
+pr mpi as-skitter P4 vertex ghost,2,pr,mpi,as-skitter,4,1,vertex,2.137737,,100.0,0.021377,1.332525,1844009696,1.4674,,,,,,,1.0,0.032367
+pr mpi as-skitter P4 edge ghost,0,pr,mpi,as-skitter,4,1,edge,2.155013,,100.0,0.02155,1.458277,2012493696,1.6176,,,,,,,1.0,0.029202
+pr mpi as-skitter P4 edge ghost,1,pr,mpi,as-skitter,4,1,edge,2.125986,,100.0,0.02126,1.429703,2012493696,1.5733,,,,,,,1.0,0.029085
+pr mpi as-skitter P4 edge ghost,2,pr,mpi,as-skitter,4,1,edge,2.114854,,100.0,0.021149,1.253332,2012493696,1.527,,,,,,,1.0,0.028684
+pr mpi as-skitter P8 vertex ghost,0,pr,mpi,as-skitter,8,1,vertex,1.973559,,100.0,0.019736,1.22522,2874938848,1.3933,,,,,,,1.0,0.033017
+pr mpi as-skitter P8 vertex ghost,1,pr,mpi,as-skitter,8,1,vertex,1.994421,,100.0,0.019944,1.239194,2874938848,1.3933,,,,,,,1.0,0.0323
+pr mpi as-skitter P8 vertex ghost,2,pr,mpi,as-skitter,8,1,vertex,1.976171,,100.0,0.019762,1.238989,2874938848,1.4277,,,,,,,1.0,0.032986
+pr mpi as-skitter P8 edge ghost,0,pr,mpi,as-skitter,8,1,edge,1.999607,,100.0,0.019996,1.466043,3196246848,1.6376,,,,,,,1.0,0.031488
+pr mpi as-skitter P8 edge ghost,1,pr,mpi,as-skitter,8,1,edge,2.015215,,100.0,0.020152,1.455276,3196246848,1.6172,,,,,,,1.0,0.031366
+pr mpi as-skitter P8 edge ghost,2,pr,mpi,as-skitter,8,1,edge,2.008723,,100.0,0.020087,1.460675,3196246848,1.6307,,,,,,,1.0,0.031779
+bfs mpi as-skitter P2 vertex nofilter,0,bfs,mpi,as-skitter,2,1,vertex,0.073841,300490000.0,,,0.037348,16824732,1.2131,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P2 vertex nofilter,1,bfs,mpi,as-skitter,2,1,vertex,0.07408,299520000.0,,,0.03777,16824732,1.2166,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P2 vertex nofilter,2,bfs,mpi,as-skitter,2,1,vertex,0.074768,296760000.0,,,0.038127,16824732,1.2186,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P4 vertex nofilter,0,bfs,mpi,as-skitter,4,1,vertex,0.07345,302090000.0,,,0.057415,38701728,1.392,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P4 vertex nofilter,1,bfs,mpi,as-skitter,4,1,vertex,0.074272,298750000.0,,,0.058135,38701728,1.3839,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P4 vertex nofilter,2,bfs,mpi,as-skitter,4,1,vertex,0.073315,302640000.0,,,0.05718,38701728,1.4055,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P8 vertex nofilter,0,bfs,mpi,as-skitter,8,1,vertex,0.064747,342700000.0,,,0.057396,56905048,1.6239,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P8 vertex nofilter,1,bfs,mpi,as-skitter,8,1,vertex,0.064995,341380000.0,,,0.057633,56905048,1.647,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter P8 vertex nofilter,2,bfs,mpi,as-skitter,8,1,vertex,0.064778,342530000.0,,,0.057337,56905048,1.6201,1694616.0,21.0,,,,0.0,,
+bfs mpi as-skitter_rand P2 vertex,0,bfs,mpi,as-skitter_rand,2,1,vertex,0.113066,196240000.0,,,0.004532,5925520,1.0166,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P2 vertex,1,bfs,mpi,as-skitter_rand,2,1,vertex,0.115596,191950000.0,,,0.005597,5925520,1.0182,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P2 vertex,2,bfs,mpi,as-skitter_rand,2,1,vertex,0.113355,195740000.0,,,0.00255,5925520,1.0056,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P4 vertex,0,bfs,mpi,as-skitter_rand,4,1,vertex,0.070077,316630000.0,,,0.00453,14195032,1.0239,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P4 vertex,1,bfs,mpi,as-skitter_rand,4,1,vertex,0.069637,318630000.0,,,0.004273,14195032,1.0183,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P4 vertex,2,bfs,mpi,as-skitter_rand,4,1,vertex,0.069658,318530000.0,,,0.004506,14195032,1.0212,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P8 vertex,0,bfs,mpi,as-skitter_rand,8,1,vertex,0.048265,459720000.0,,,0.005593,24148700,1.0415,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P8 vertex,1,bfs,mpi,as-skitter_rand,8,1,vertex,0.048297,459420000.0,,,0.005591,24148700,1.0236,1694616.0,22.0,,,,1.0,,
+bfs mpi as-skitter_rand P8 vertex,2,bfs,mpi,as-skitter_rand,8,1,vertex,0.048424,458210000.0,,,0.005194,24148700,1.0208,1694616.0,22.0,,,,1.0,,
+pr mpi as-skitter_rand P2 vertex,0,pr,mpi,as-skitter_rand,2,1,vertex,4.022868,,100.0,0.040229,0.164925,1357135216,1.0016,,,,,,,0.0,0.0
+pr mpi as-skitter_rand P2 vertex,1,pr,mpi,as-skitter_rand,2,1,vertex,4.145832,,100.0,0.041458,0.192273,1357135216,1.003,,,,,,,0.0,0.0
+pr mpi as-skitter_rand P2 vertex,2,pr,mpi,as-skitter_rand,2,1,vertex,4.148998,,100.0,0.04149,0.370568,1357135216,1.0269,,,,,,,0.0,0.0
+pr mpi as-skitter_rand P2 vertex ghost,0,pr,mpi,as-skitter_rand,2,1,vertex,3.958415,,100.0,0.039584,0.152442,1185792016,1.0023,,,,,,,1.0,0.03779
+pr mpi as-skitter_rand P2 vertex ghost,1,pr,mpi,as-skitter_rand,2,1,vertex,4.212924,,100.0,0.042129,0.535992,1185792016,1.0499,,,,,,,1.0,0.037693
+pr mpi as-skitter_rand P2 vertex ghost,2,pr,mpi,as-skitter_rand,2,1,vertex,4.048826,,100.0,0.040488,0.23051,1185792016,1.0016,,,,,,,1.0,0.03867
+pr mpi as-skitter_rand P4 vertex,0,pr,mpi,as-skitter_rand,4,1,vertex,4.167711,,100.0,0.041677,0.454332,4071415296,1.0041,,,,,,,0.0,0.0
+pr mpi as-skitter_rand P4 vertex,1,pr,mpi,as-skitter_rand,4,1,vertex,4.341537,,100.0,0.043415,0.761591,4071415296,1.0481,,,,,,,0.0,0.0
+pr mpi as-skitter_rand P4 vertex,2,pr,mpi,as-skitter_rand,4,1,vertex,4.32683,,100.0,0.043268,0.768401,4071415296,1.0438,,,,,,,0.0,0.0
+pr mpi as-skitter_rand P4 vertex ghost,0,pr,mpi,as-skitter_rand,4,1,vertex,4.099481,,100.0,0.040995,0.590889,2839932096,1.0452,,,,,,,1.0,0.057948
+pr mpi as-skitter_rand P4 vertex ghost,1,pr,mpi,as-skitter_rand,4,1,vertex,4.028489,,100.0,0.040285,0.639859,2839932096,1.0386,,,,,,,1.0,0.056948
+pr mpi as-skitter_rand P4 vertex ghost,2,pr,mpi,as-skitter_rand,4,1,vertex,4.058144,,100.0,0.040581,0.561432,2839932096,1.0261,,,,,,,1.0,0.057463
+pr mpi as-skitter_rand P8 vertex,0,pr,mpi,as-skitter_rand,8,1,vertex,5.160807,,100.0,0.051608,1.777444,9500014048,1.0595,,,,,,,0.0,1e-06
+pr mpi as-skitter_rand P8 vertex,1,pr,mpi,as-skitter_rand,8,1,vertex,5.321235,,100.0,0.053212,1.406149,9500014048,1.0619,,,,,,,0.0,1e-06
+pr mpi as-skitter_rand P8 vertex,2,pr,mpi,as-skitter_rand,8,1,vertex,5.306551,,100.0,0.053066,1.564027,9500014048,1.0632,,,,,,,0.0,1e-06
+pr mpi as-skitter_rand P8 vertex ghost,0,pr,mpi,as-skitter_rand,8,1,vertex,4.82651,,100.0,0.048265,1.068445,4830166848,1.0322,,,,,,,1.0,0.100542
+pr mpi as-skitter_rand P8 vertex ghost,1,pr,mpi,as-skitter_rand,8,1,vertex,4.778948,,100.0,0.047789,0.975187,4830166848,1.0397,,,,,,,1.0,0.101852
+pr mpi as-skitter_rand P8 vertex ghost,2,pr,mpi,as-skitter_rand,8,1,vertex,4.869757,,100.0,0.048698,1.042631,4830166848,1.0381,,,,,,,1.0,0.100943
+pr hybrid as-skitter 8x1,0,pr,mpi,as-skitter,8,1,edge,2.034853,,100.0,0.020349,1.447961,3196246848,1.5987,,,,,,,1.0,0.031559
+pr hybrid as-skitter 8x1,1,pr,mpi,as-skitter,8,1,edge,2.032027,,100.0,0.02032,1.50477,3196246848,1.6281,,,,,,,1.0,0.031485
+pr hybrid as-skitter 8x1,2,pr,mpi,as-skitter,8,1,edge,2.021679,,100.0,0.020217,1.463848,3196246848,1.6504,,,,,,,1.0,0.031284
+pr hybrid as-skitter 4x2,0,pr,mpi,as-skitter,4,2,edge,1.582035,,100.0,0.01582,1.004242,2012493696,1.4958,,,,,,,1.0,0.028926
+pr hybrid as-skitter 4x2,1,pr,mpi,as-skitter,4,2,edge,1.611594,,100.0,0.016116,1.020798,2012493696,1.5066,,,,,,,1.0,0.029634
+pr hybrid as-skitter 4x2,2,pr,mpi,as-skitter,4,2,edge,1.597002,,100.0,0.01597,1.019589,2012493696,1.4879,,,,,,,1.0,0.029369
+pr hybrid as-skitter 2x4,0,pr,mpi,as-skitter,2,4,edge,1.145791,,100.0,0.011458,0.585428,873604816,1.3018,,,,,,,1.0,0.03179
+pr hybrid as-skitter 2x4,1,pr,mpi,as-skitter,2,4,edge,1.168086,,100.0,0.011681,0.593137,873604816,1.2943,,,,,,,1.0,0.032062
+pr hybrid as-skitter 2x4,2,pr,mpi,as-skitter,2,4,edge,1.161316,,100.0,0.011613,0.597947,873604816,1.3035,,,,,,,1.0,0.03163
+pr hybrid as-skitter 1x8,0,pr,mpi,as-skitter,1,8,edge,0.754811,,100.0,0.007548,0.000242,0,1.0,,,,,,,1.0,0.023834
+pr hybrid as-skitter 1x8,1,pr,mpi,as-skitter,1,8,edge,0.741511,,100.0,0.007415,0.000174,0,1.0,,,,,,,1.0,0.024016
+pr hybrid as-skitter 1x8,2,pr,mpi,as-skitter,1,8,edge,0.761095,,100.0,0.007611,0.000166,0,1.0,,,,,,,1.0,0.024124
+bfs omp roadNet-CA T1,0,bfs,omp,roadNet-CA,1,1,-,0.059731,92428000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T1,1,bfs,omp,roadNet-CA,1,1,-,0.059273,93141000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T1,2,bfs,omp,roadNet-CA,1,1,-,0.056474,97759000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T2,0,bfs,omp,roadNet-CA,1,2,-,0.032045,172280000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T2,1,bfs,omp,roadNet-CA,1,2,-,0.032099,171990000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T2,2,bfs,omp,roadNet-CA,1,2,-,0.031949,172800000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T4,0,bfs,omp,roadNet-CA,1,4,-,0.017492,315630000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T4,1,bfs,omp,roadNet-CA,1,4,-,0.017625,313240000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T4,2,bfs,omp,roadNet-CA,1,4,-,0.017836,309530000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T8,0,bfs,omp,roadNet-CA,1,8,-,0.01029,536520000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T8,1,bfs,omp,roadNet-CA,1,8,-,0.010384,531670000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T8,2,bfs,omp,roadNet-CA,1,8,-,0.01058,521820000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T16,0,bfs,omp,roadNet-CA,1,16,-,0.008395,657630000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T16,1,bfs,omp,roadNet-CA,1,16,-,0.008477,651270000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs omp roadNet-CA T16,2,bfs,omp,roadNet-CA,1,16,-,0.008872,622240000.0,,,0.0,0,1.0,1957027.0,712.0,,,,,,
+bfs mpi roadNet-CA P1 vertex,0,bfs,mpi,roadNet-CA,1,1,vertex,0.054672,100980000.0,,,8.2e-05,2670,1.0,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P1 vertex,1,bfs,mpi,roadNet-CA,1,1,vertex,0.055113,100170000.0,,,8.5e-05,2670,1.0,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P1 vertex,2,bfs,mpi,roadNet-CA,1,1,vertex,0.054385,101510000.0,,,8.9e-05,2670,1.0,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P1 edge,0,bfs,mpi,roadNet-CA,1,1,edge,0.053935,102360000.0,,,7.8e-05,2670,1.0,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P1 edge,1,bfs,mpi,roadNet-CA,1,1,edge,0.054568,101170000.0,,,8.3e-05,2670,1.0,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P1 edge,2,bfs,mpi,roadNet-CA,1,1,edge,0.054453,101390000.0,,,9.7e-05,2670,1.0,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P2 vertex,0,bfs,mpi,roadNet-CA,2,1,vertex,0.035199,156840000.0,,,0.008404,72764,1.0097,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P2 vertex,1,bfs,mpi,roadNet-CA,2,1,vertex,0.035094,157310000.0,,,0.008374,72764,1.0087,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P2 vertex,2,bfs,mpi,roadNet-CA,2,1,vertex,0.036669,150560000.0,,,0.009082,72764,1.0165,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P2 edge,0,bfs,mpi,roadNet-CA,2,1,edge,0.03526,156580000.0,,,0.008282,62828,1.004,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P2 edge,1,bfs,mpi,roadNet-CA,2,1,edge,0.035627,154960000.0,,,0.008284,62828,1.0014,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P2 edge,2,bfs,mpi,roadNet-CA,2,1,edge,0.035312,156340000.0,,,0.00819,62828,1.0009,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P4 vertex,0,bfs,mpi,roadNet-CA,4,1,vertex,0.028467,193940000.0,,,0.014942,124040,1.0312,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P4 vertex,1,bfs,mpi,roadNet-CA,4,1,vertex,0.028317,194960000.0,,,0.01477,124040,1.0129,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P4 vertex,2,bfs,mpi,roadNet-CA,4,1,vertex,0.02847,193920000.0,,,0.014829,124040,1.0371,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P4 edge,0,bfs,mpi,roadNet-CA,4,1,edge,0.028342,194790000.0,,,0.014945,115276,1.0312,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P4 edge,1,bfs,mpi,roadNet-CA,4,1,edge,0.02829,195150000.0,,,0.014914,115276,1.0635,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P4 edge,2,bfs,mpi,roadNet-CA,4,1,edge,0.028373,194580000.0,,,0.014952,115276,1.0469,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P8 vertex,0,bfs,mpi,roadNet-CA,8,1,vertex,0.021264,259630000.0,,,0.014464,310632,1.042,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P8 vertex,1,bfs,mpi,roadNet-CA,8,1,vertex,0.021244,259870000.0,,,0.01439,310632,1.0407,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P8 vertex,2,bfs,mpi,roadNet-CA,8,1,vertex,0.022349,247030000.0,,,0.015232,310632,1.1325,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P8 edge,0,bfs,mpi,roadNet-CA,8,1,edge,0.021167,260820000.0,,,0.014656,293780,1.04,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P8 edge,1,bfs,mpi,roadNet-CA,8,1,edge,0.021115,261460000.0,,,0.014592,293780,1.0401,1957027.0,712.0,,,,1.0,,
+bfs mpi roadNet-CA P8 edge,2,bfs,mpi,roadNet-CA,8,1,edge,0.021067,262050000.0,,,0.014552,293780,1.0547,1957027.0,712.0,,,,1.0,,
+pr omp roadNet-CA T1,0,pr,omp,roadNet-CA,1,1,-,1.270412,,95.0,0.013373,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T1,1,pr,omp,roadNet-CA,1,1,-,1.260294,,95.0,0.013266,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T1,2,pr,omp,roadNet-CA,1,1,-,1.257627,,95.0,0.013238,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T2,0,pr,omp,roadNet-CA,1,2,-,0.824363,,95.0,0.008678,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T2,1,pr,omp,roadNet-CA,1,2,-,0.81592,,95.0,0.008589,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T2,2,pr,omp,roadNet-CA,1,2,-,0.820601,,95.0,0.008638,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T4,0,pr,omp,roadNet-CA,1,4,-,0.555112,,95.0,0.005843,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T4,1,pr,omp,roadNet-CA,1,4,-,0.552361,,95.0,0.005814,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T4,2,pr,omp,roadNet-CA,1,4,-,0.553226,,95.0,0.005823,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T8,0,pr,omp,roadNet-CA,1,8,-,0.486597,,95.0,0.005122,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T8,1,pr,omp,roadNet-CA,1,8,-,0.483285,,95.0,0.005087,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T8,2,pr,omp,roadNet-CA,1,8,-,0.484766,,95.0,0.005103,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T16,0,pr,omp,roadNet-CA,1,16,-,0.538806,,95.0,0.005672,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T16,1,pr,omp,roadNet-CA,1,16,-,0.543452,,95.0,0.005721,0.0,0,1.0,,,,,,,,
+pr omp roadNet-CA T16,2,pr,omp,roadNet-CA,1,16,-,0.541375,,95.0,0.005699,0.0,0,1.0,,,,,,,,
+pr mpi roadNet-CA P1 vertex,0,pr,mpi,roadNet-CA,1,1,vertex,1.359336,,95.0,0.014309,0.000153,0,1.0,,,,,,,0.0,0.0
+pr mpi roadNet-CA P1 vertex,1,pr,mpi,roadNet-CA,1,1,vertex,1.355584,,95.0,0.014269,0.000112,0,1.0,,,,,,,0.0,0.0
+pr mpi roadNet-CA P1 vertex,2,pr,mpi,roadNet-CA,1,1,vertex,1.355313,,95.0,0.014266,0.000121,0,1.0,,,,,,,0.0,0.0
+pr mpi roadNet-CA P1 edge,0,pr,mpi,roadNet-CA,1,1,edge,1.356081,,95.0,0.014275,0.000119,0,1.0,,,,,,,0.0,0.0
+pr mpi roadNet-CA P1 edge,1,pr,mpi,roadNet-CA,1,1,edge,1.3613,,95.0,0.014329,0.000117,0,1.0,,,,,,,0.0,0.0
+pr mpi roadNet-CA P1 edge,2,pr,mpi,roadNet-CA,1,1,edge,1.351591,,95.0,0.014227,0.000109,0,1.0,,,,,,,0.0,0.0
+pr mpi roadNet-CA P2 vertex,0,pr,mpi,roadNet-CA,2,1,vertex,0.946953,,95.0,0.009968,0.185148,1493559616,1.0014,,,,,,,0.0,0.0
+pr mpi roadNet-CA P2 vertex,1,pr,mpi,roadNet-CA,2,1,vertex,0.945732,,95.0,0.009955,0.189467,1493559616,1.001,,,,,,,0.0,0.0
+pr mpi roadNet-CA P2 vertex,2,pr,mpi,roadNet-CA,2,1,vertex,1.038764,,95.0,0.010934,0.304677,1493559616,1.0189,,,,,,,0.0,0.0
+pr mpi roadNet-CA P2 edge,0,pr,mpi,roadNet-CA,2,1,edge,0.938199,,95.0,0.009876,0.196504,1493559616,1.0131,,,,,,,0.0,0.0
+pr mpi roadNet-CA P2 edge,1,pr,mpi,roadNet-CA,2,1,edge,0.94265,,95.0,0.009923,0.194915,1493559616,1.0074,,,,,,,0.0,0.0
+pr mpi roadNet-CA P2 edge,2,pr,mpi,roadNet-CA,2,1,edge,0.919925,,95.0,0.009683,0.189976,1493559616,1.0186,,,,,,,0.0,0.0
+pr mpi roadNet-CA P4 vertex,0,pr,mpi,roadNet-CA,4,1,vertex,1.000719,,95.0,0.010534,0.48711,4480688016,1.0304,,,,,,,0.0,0.0
+pr mpi roadNet-CA P4 vertex,1,pr,mpi,roadNet-CA,4,1,vertex,1.014346,,95.0,0.010677,0.493899,4480688016,1.0292,,,,,,,0.0,0.0
+pr mpi roadNet-CA P4 vertex,2,pr,mpi,roadNet-CA,4,1,vertex,1.021964,,95.0,0.010758,0.501255,4480688016,1.0421,,,,,,,0.0,0.0
+pr mpi roadNet-CA P4 edge,0,pr,mpi,roadNet-CA,4,1,edge,1.034013,,95.0,0.010884,0.510512,4480688016,1.036,,,,,,,0.0,0.0
+pr mpi roadNet-CA P4 edge,1,pr,mpi,roadNet-CA,4,1,edge,1.013029,,95.0,0.010663,0.504378,4480688016,1.0646,,,,,,,0.0,0.0
+pr mpi roadNet-CA P4 edge,2,pr,mpi,roadNet-CA,4,1,edge,1.056923,,95.0,0.011126,0.52719,4480688016,1.0525,,,,,,,0.0,0.0
+pr mpi roadNet-CA P8 vertex,0,pr,mpi,roadNet-CA,8,1,vertex,1.490109,,95.0,0.015685,1.009464,10454981488,1.083,,,,,,,0.0,1e-06
+pr mpi roadNet-CA P8 vertex,1,pr,mpi,roadNet-CA,8,1,vertex,1.530071,,95.0,0.016106,1.03683,10454981488,1.0593,,,,,,,0.0,1e-06
+pr mpi roadNet-CA P8 vertex,2,pr,mpi,roadNet-CA,8,1,vertex,1.534915,,95.0,0.016157,1.040399,10454981488,1.1369,,,,,,,0.0,0.0
+pr mpi roadNet-CA P8 edge,0,pr,mpi,roadNet-CA,8,1,edge,1.511153,,95.0,0.015907,1.010618,10454981488,1.1218,,,,,,,0.0,1e-06
+pr mpi roadNet-CA P8 edge,1,pr,mpi,roadNet-CA,8,1,edge,1.515299,,95.0,0.015951,1.05504,10454981488,1.0928,,,,,,,0.0,1e-06
+pr mpi roadNet-CA P8 edge,2,pr,mpi,roadNet-CA,8,1,edge,1.507017,,95.0,0.015863,1.033547,10454981488,1.0598,,,,,,,0.0,0.0
+pr mpi roadNet-CA P2 vertex ghost,0,pr,mpi,roadNet-CA,2,1,vertex,0.78568,,95.0,0.00827,0.01602,11800536,1.0053,,,,,,,1.0,0.007584
+pr mpi roadNet-CA P2 vertex ghost,1,pr,mpi,roadNet-CA,2,1,vertex,0.764881,,95.0,0.008051,0.010865,11800536,1.0041,,,,,,,1.0,0.007565
+pr mpi roadNet-CA P2 vertex ghost,2,pr,mpi,roadNet-CA,2,1,vertex,0.772493,,95.0,0.008132,0.010912,11800536,1.0014,,,,,,,1.0,0.007585
+pr mpi roadNet-CA P2 edge ghost,0,pr,mpi,roadNet-CA,2,1,edge,0.771213,,95.0,0.008118,0.010494,9912696,1.0013,,,,,,,1.0,0.007467
+pr mpi roadNet-CA P2 edge ghost,1,pr,mpi,roadNet-CA,2,1,edge,0.778062,,95.0,0.00819,0.024065,9912696,1.0123,,,,,,,1.0,0.0076
+pr mpi roadNet-CA P2 edge ghost,2,pr,mpi,roadNet-CA,2,1,edge,0.777051,,95.0,0.008179,0.014559,9912696,1.0047,,,,,,,1.0,0.007567
+pr mpi roadNet-CA P4 vertex ghost,0,pr,mpi,roadNet-CA,4,1,vertex,0.526982,,95.0,0.005547,0.036599,15470656,1.0204,,,,,,,1.0,0.007344
+pr mpi roadNet-CA P4 vertex ghost,1,pr,mpi,roadNet-CA,4,1,vertex,0.525551,,95.0,0.005532,0.030781,15470656,1.0172,,,,,,,1.0,0.007352
+pr mpi roadNet-CA P4 vertex ghost,2,pr,mpi,roadNet-CA,4,1,vertex,0.526636,,95.0,0.005544,0.031047,15470656,1.0184,,,,,,,1.0,0.007236
+pr mpi roadNet-CA P4 edge ghost,0,pr,mpi,roadNet-CA,4,1,edge,0.521479,,95.0,0.005489,0.027273,13805496,1.0201,,,,,,,1.0,0.007261
+pr mpi roadNet-CA P4 edge ghost,1,pr,mpi,roadNet-CA,4,1,edge,0.521637,,95.0,0.005491,0.033156,13805496,1.0158,,,,,,,1.0,0.00718
+pr mpi roadNet-CA P4 edge ghost,2,pr,mpi,roadNet-CA,4,1,edge,0.54603,,95.0,0.005748,0.040627,13805496,1.0219,,,,,,,1.0,0.007202
+pr mpi roadNet-CA P8 vertex ghost,0,pr,mpi,roadNet-CA,8,1,vertex,0.488863,,95.0,0.005146,0.051495,26651368,1.0247,,,,,,,1.0,0.010017
+pr mpi roadNet-CA P8 vertex ghost,1,pr,mpi,roadNet-CA,8,1,vertex,0.493822,,95.0,0.005198,0.045132,26651368,1.0239,,,,,,,1.0,0.010132
+pr mpi roadNet-CA P8 vertex ghost,2,pr,mpi,roadNet-CA,8,1,vertex,0.498511,,95.0,0.005247,0.053927,26651368,1.0336,,,,,,,1.0,0.010048
+pr mpi roadNet-CA P8 edge ghost,0,pr,mpi,roadNet-CA,8,1,edge,0.495367,,95.0,0.005214,0.068365,23446448,1.0287,,,,,,,1.0,0.010184
+pr mpi roadNet-CA P8 edge ghost,1,pr,mpi,roadNet-CA,8,1,edge,0.501351,,95.0,0.005277,0.070945,23446448,1.033,,,,,,,1.0,0.010129
+pr mpi roadNet-CA P8 edge ghost,2,pr,mpi,roadNet-CA,8,1,edge,0.498514,,95.0,0.005248,0.063934,23446448,1.0331,,,,,,,1.0,0.01007
+bfs omp soc-LiveJournal1 T1,0,bfs,omp,soc-LiveJournal1,1,1,-,0.468425,144490000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T1,1,bfs,omp,soc-LiveJournal1,1,1,-,0.463798,145930000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T1,2,bfs,omp,soc-LiveJournal1,1,1,-,0.467116,144890000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T2,0,bfs,omp,soc-LiveJournal1,1,2,-,0.243317,278160000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T2,1,bfs,omp,soc-LiveJournal1,1,2,-,0.240638,281260000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T2,2,bfs,omp,soc-LiveJournal1,1,2,-,0.238996,283190000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T4,0,bfs,omp,soc-LiveJournal1,1,4,-,0.136019,497590000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T4,1,bfs,omp,soc-LiveJournal1,1,4,-,0.134884,501770000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T4,2,bfs,omp,soc-LiveJournal1,1,4,-,0.135195,500620000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T8,0,bfs,omp,soc-LiveJournal1,1,8,-,0.085283,793610000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T8,1,bfs,omp,soc-LiveJournal1,1,8,-,0.088678,763220000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T8,2,bfs,omp,soc-LiveJournal1,1,8,-,0.088051,768650000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T16,0,bfs,omp,soc-LiveJournal1,1,16,-,0.075885,891880000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T16,1,bfs,omp,soc-LiveJournal1,1,16,-,0.069328,976240000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs omp soc-LiveJournal1 T16,2,bfs,omp,soc-LiveJournal1,1,16,-,0.07059,958780000.0,,,0.0,0,1.0,4400347.0,14.0,,,,,,
+bfs mpi soc-LiveJournal1 P1 vertex,0,bfs,mpi,soc-LiveJournal1,1,1,vertex,0.520756,129970000.0,,,1.3e-05,63,1.0,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P1 vertex,1,bfs,mpi,soc-LiveJournal1,1,1,vertex,0.524836,128960000.0,,,1.1e-05,63,1.0,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P1 vertex,2,bfs,mpi,soc-LiveJournal1,1,1,vertex,0.538082,125780000.0,,,1.4e-05,63,1.0,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P1 edge,0,bfs,mpi,soc-LiveJournal1,1,1,edge,0.535656,126350000.0,,,1.3e-05,63,1.0,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P1 edge,1,bfs,mpi,soc-LiveJournal1,1,1,edge,0.528336,128100000.0,,,1.3e-05,63,1.0,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P1 edge,2,bfs,mpi,soc-LiveJournal1,1,1,edge,0.526856,128460000.0,,,1.4e-05,63,1.0,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P2 vertex,0,bfs,mpi,soc-LiveJournal1,2,1,vertex,0.446255,151660000.0,,,0.281884,11393940,1.426,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P2 vertex,1,bfs,mpi,soc-LiveJournal1,2,1,vertex,0.448763,150820000.0,,,0.283081,11393940,1.4239,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P2 vertex,2,bfs,mpi,soc-LiveJournal1,2,1,vertex,0.451496,149900000.0,,,0.287185,11393940,1.4321,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P2 edge,0,bfs,mpi,soc-LiveJournal1,2,1,edge,0.406477,166510000.0,,,0.220906,12056084,1.3389,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P2 edge,1,bfs,mpi,soc-LiveJournal1,2,1,edge,0.41712,162260000.0,,,0.223536,12056084,1.3288,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P2 edge,2,bfs,mpi,soc-LiveJournal1,2,1,edge,0.416315,162570000.0,,,0.231924,12056084,1.3557,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P4 vertex,0,bfs,mpi,soc-LiveJournal1,4,1,vertex,0.315768,214340000.0,,,0.247237,24963160,1.7024,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P4 vertex,1,bfs,mpi,soc-LiveJournal1,4,1,vertex,0.315276,214670000.0,,,0.246353,24963160,1.6913,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P4 vertex,2,bfs,mpi,soc-LiveJournal1,4,1,vertex,0.313444,215930000.0,,,0.244994,24963160,1.6802,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P4 edge,0,bfs,mpi,soc-LiveJournal1,4,1,edge,0.302256,223920000.0,,,0.199082,28353096,1.6019,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P4 edge,1,bfs,mpi,soc-LiveJournal1,4,1,edge,0.298858,226470000.0,,,0.20491,28353096,1.591,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P4 edge,2,bfs,mpi,soc-LiveJournal1,4,1,edge,0.299901,225680000.0,,,0.205474,28353096,1.6226,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P8 vertex,0,bfs,mpi,soc-LiveJournal1,8,1,vertex,0.211848,319480000.0,,,0.17947,41093032,1.813,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P8 vertex,1,bfs,mpi,soc-LiveJournal1,8,1,vertex,0.213636,316800000.0,,,0.181095,41093032,1.8303,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P8 vertex,2,bfs,mpi,soc-LiveJournal1,8,1,vertex,0.214981,314820000.0,,,0.182533,41093032,1.834,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P8 edge,0,bfs,mpi,soc-LiveJournal1,8,1,edge,0.209971,322330000.0,,,0.156186,47932988,1.6102,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P8 edge,1,bfs,mpi,soc-LiveJournal1,8,1,edge,0.20948,323090000.0,,,0.154028,47932988,1.6014,4400347.0,14.0,,,,1.0,,
+bfs mpi soc-LiveJournal1 P8 edge,2,bfs,mpi,soc-LiveJournal1,8,1,edge,0.212827,318010000.0,,,0.157728,47932988,1.5927,4400347.0,14.0,,,,1.0,,
+pr omp soc-LiveJournal1 T1,0,pr,omp,soc-LiveJournal1,1,1,-,13.493462,,90.0,0.149927,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T1,1,pr,omp,soc-LiveJournal1,1,1,-,13.444701,,90.0,0.149386,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T1,2,pr,omp,soc-LiveJournal1,1,1,-,13.422536,,90.0,0.149139,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T2,0,pr,omp,soc-LiveJournal1,1,2,-,7.442311,,90.0,0.082692,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T2,1,pr,omp,soc-LiveJournal1,1,2,-,7.495485,,90.0,0.083283,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T2,2,pr,omp,soc-LiveJournal1,1,2,-,7.41418,,90.0,0.08238,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T4,0,pr,omp,soc-LiveJournal1,1,4,-,4.734886,,90.0,0.05261,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T4,1,pr,omp,soc-LiveJournal1,1,4,-,4.800159,,90.0,0.053335,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T4,2,pr,omp,soc-LiveJournal1,1,4,-,4.782176,,90.0,0.053135,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T8,0,pr,omp,soc-LiveJournal1,1,8,-,3.719225,,90.0,0.041325,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T8,1,pr,omp,soc-LiveJournal1,1,8,-,3.695217,,90.0,0.041058,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T8,2,pr,omp,soc-LiveJournal1,1,8,-,3.670687,,90.0,0.040785,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T16,0,pr,omp,soc-LiveJournal1,1,16,-,3.909657,,90.0,0.043441,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T16,1,pr,omp,soc-LiveJournal1,1,16,-,3.698846,,90.0,0.041098,0.0,0,1.0,,,,,,,,
+pr omp soc-LiveJournal1 T16,2,pr,omp,soc-LiveJournal1,1,16,-,3.649205,,90.0,0.040547,0.0,0,1.0,,,,,,,,
+pr mpi soc-LiveJournal1 P1 vertex,0,pr,mpi,soc-LiveJournal1,1,1,vertex,14.108664,,90.0,0.156763,0.000195,0,1.0,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P1 vertex,1,pr,mpi,soc-LiveJournal1,1,1,vertex,13.93244,,90.0,0.154805,0.000184,0,1.0,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P1 vertex,2,pr,mpi,soc-LiveJournal1,1,1,vertex,13.952011,,90.0,0.155022,0.000213,0,1.0,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P1 edge,0,pr,mpi,soc-LiveJournal1,1,1,edge,14.080106,,90.0,0.156446,0.000245,0,1.0,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P1 edge,1,pr,mpi,soc-LiveJournal1,1,1,edge,14.049242,,90.0,0.156103,0.000223,0,1.0,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P1 edge,2,pr,mpi,soc-LiveJournal1,1,1,edge,14.164399,,90.0,0.157382,0.000237,0,1.0,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P2 vertex,0,pr,mpi,soc-LiveJournal1,2,1,vertex,12.149305,,90.0,0.134992,7.882801,3490254016,1.4656,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P2 vertex,1,pr,mpi,soc-LiveJournal1,2,1,vertex,12.041291,,90.0,0.133792,7.76626,3490254016,1.4609,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P2 vertex,2,pr,mpi,soc-LiveJournal1,2,1,vertex,11.946452,,90.0,0.132738,7.670658,3490254016,1.4579,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P2 edge,0,pr,mpi,soc-LiveJournal1,2,1,edge,10.835772,,90.0,0.120397,3.465387,3490254016,1.1668,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P2 edge,1,pr,mpi,soc-LiveJournal1,2,1,edge,11.036707,,90.0,0.12263,4.062896,3490254016,1.2028,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P2 edge,2,pr,mpi,soc-LiveJournal1,2,1,edge,10.749586,,90.0,0.11944,2.829602,3490254016,1.1268,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P4 vertex,0,pr,mpi,soc-LiveJournal1,4,1,vertex,11.121138,,90.0,0.123568,8.502861,10470770736,1.8277,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P4 vertex,1,pr,mpi,soc-LiveJournal1,4,1,vertex,10.744128,,90.0,0.119379,8.150344,10470770736,1.7664,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P4 vertex,2,pr,mpi,soc-LiveJournal1,4,1,vertex,10.993025,,90.0,0.122145,8.370707,10470770736,1.7987,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P4 edge,0,pr,mpi,soc-LiveJournal1,4,1,edge,9.689368,,90.0,0.10766,3.98702,10470770736,1.2379,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P4 edge,1,pr,mpi,soc-LiveJournal1,4,1,edge,9.786106,,90.0,0.108735,3.975372,10470770736,1.2496,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P4 edge,2,pr,mpi,soc-LiveJournal1,4,1,edge,9.731024,,90.0,0.108122,3.548299,10470770736,1.2031,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P8 vertex,0,pr,mpi,soc-LiveJournal1,8,1,vertex,11.113406,,90.0,0.123482,8.908583,24431838928,1.8687,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P8 vertex,1,pr,mpi,soc-LiveJournal1,8,1,vertex,10.83916,,90.0,0.120435,8.653051,24431838928,1.8685,,,,,,,0.0,1e-06
+pr mpi soc-LiveJournal1 P8 vertex,2,pr,mpi,soc-LiveJournal1,8,1,vertex,11.216892,,90.0,0.124632,8.992874,24431838928,1.8753,,,,,,,0.0,1e-06
+pr mpi soc-LiveJournal1 P8 edge,0,pr,mpi,soc-LiveJournal1,8,1,edge,10.391332,,90.0,0.115459,5.024485,24431838928,1.22,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1 P8 edge,1,pr,mpi,soc-LiveJournal1,8,1,edge,10.366874,,90.0,0.115187,4.498491,24431838928,1.2266,,,,,,,0.0,1e-06
+pr mpi soc-LiveJournal1 P8 edge,2,pr,mpi,soc-LiveJournal1,8,1,edge,10.333706,,90.0,0.114819,4.562066,24431838928,1.2328,,,,,,,0.0,1e-06
+pr mpi soc-LiveJournal1 P2 vertex ghost,0,pr,mpi,soc-LiveJournal1,2,1,vertex,11.93167,,90.0,0.132574,7.650102,2026005856,1.4614,,,,,,,1.0,0.119265
+pr mpi soc-LiveJournal1 P2 vertex ghost,1,pr,mpi,soc-LiveJournal1,2,1,vertex,11.950404,,90.0,0.132782,7.660873,2026005856,1.4601,,,,,,,1.0,0.123528
+pr mpi soc-LiveJournal1 P2 vertex ghost,2,pr,mpi,soc-LiveJournal1,2,1,vertex,11.970606,,90.0,0.133007,7.690023,2026005856,1.4623,,,,,,,1.0,0.123687
+pr mpi soc-LiveJournal1 P2 edge ghost,0,pr,mpi,soc-LiveJournal1,2,1,edge,10.810196,,90.0,0.120113,3.897271,2155893136,1.2081,,,,,,,1.0,0.11835
+pr mpi soc-LiveJournal1 P2 edge ghost,1,pr,mpi,soc-LiveJournal1,2,1,edge,10.841141,,90.0,0.120457,4.011454,2155893136,1.2156,,,,,,,1.0,0.112149
+pr mpi soc-LiveJournal1 P2 edge ghost,2,pr,mpi,soc-LiveJournal1,2,1,edge,10.673546,,90.0,0.118595,3.38236,2155893136,1.1758,,,,,,,1.0,0.11436
+pr mpi soc-LiveJournal1 P4 vertex ghost,0,pr,mpi,soc-LiveJournal1,4,1,vertex,10.641575,,90.0,0.11824,7.851521,4507573776,1.7755,,,,,,,1.0,0.149724
+pr mpi soc-LiveJournal1 P4 vertex ghost,1,pr,mpi,soc-LiveJournal1,4,1,vertex,10.641605,,90.0,0.11824,7.832969,4507573776,1.7769,,,,,,,1.0,0.152968
+pr mpi soc-LiveJournal1 P4 vertex ghost,2,pr,mpi,soc-LiveJournal1,4,1,vertex,10.599096,,90.0,0.117768,7.729462,4507573776,1.762,,,,,,,1.0,0.149057
+pr mpi soc-LiveJournal1 P4 edge ghost,0,pr,mpi,soc-LiveJournal1,4,1,edge,9.109348,,90.0,0.101215,4.072898,5119966896,1.2939,,,,,,,1.0,0.146891
+pr mpi soc-LiveJournal1 P4 edge ghost,1,pr,mpi,soc-LiveJournal1,4,1,edge,9.175258,,90.0,0.101947,3.458248,5119966896,1.2539,,,,,,,1.0,0.146309
+pr mpi soc-LiveJournal1 P4 edge ghost,2,pr,mpi,soc-LiveJournal1,4,1,edge,9.117356,,90.0,0.101304,3.989303,5119966896,1.2836,,,,,,,1.0,0.146157
+pr mpi soc-LiveJournal1 P8 vertex ghost,0,pr,mpi,soc-LiveJournal1,8,1,vertex,10.038775,,90.0,0.111542,7.574769,7471329568,1.7392,,,,,,,1.0,0.188035
+pr mpi soc-LiveJournal1 P8 vertex ghost,1,pr,mpi,soc-LiveJournal1,8,1,vertex,9.696056,,90.0,0.107734,7.158526,7471329568,1.6763,,,,,,,1.0,0.185275
+pr mpi soc-LiveJournal1 P8 vertex ghost,2,pr,mpi,soc-LiveJournal1,8,1,vertex,9.73255,,90.0,0.108139,7.204683,7471329568,1.6726,,,,,,,1.0,0.185193
+pr mpi soc-LiveJournal1 P8 edge ghost,0,pr,mpi,soc-LiveJournal1,8,1,edge,9.633607,,90.0,0.10704,3.967871,8766467008,1.2496,,,,,,,1.0,0.191454
+pr mpi soc-LiveJournal1 P8 edge ghost,1,pr,mpi,soc-LiveJournal1,8,1,edge,9.674684,,90.0,0.107496,3.664694,8766467008,1.2359,,,,,,,1.0,0.192244
+pr mpi soc-LiveJournal1 P8 edge ghost,2,pr,mpi,soc-LiveJournal1,8,1,edge,9.603275,,90.0,0.106703,3.920331,8766467008,1.255,,,,,,,1.0,0.190316
+bfs mpi soc-LiveJournal1 P2 vertex nofilter,0,bfs,mpi,soc-LiveJournal1,2,1,vertex,0.470247,143930000.0,,,0.288445,39919028,1.3961,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P2 vertex nofilter,1,bfs,mpi,soc-LiveJournal1,2,1,vertex,0.469641,144110000.0,,,0.288406,39919028,1.3976,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P2 vertex nofilter,2,bfs,mpi,soc-LiveJournal1,2,1,vertex,0.46668,145030000.0,,,0.284854,39919028,1.3932,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P4 vertex nofilter,0,bfs,mpi,soc-LiveJournal1,4,1,vertex,0.354257,191050000.0,,,0.287542,98061700,1.6406,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P4 vertex nofilter,1,bfs,mpi,soc-LiveJournal1,4,1,vertex,0.366647,184590000.0,,,0.299397,98061700,1.7268,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P4 vertex nofilter,2,bfs,mpi,soc-LiveJournal1,4,1,vertex,0.362154,186880000.0,,,0.296141,98061700,1.678,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P8 vertex nofilter,0,bfs,mpi,soc-LiveJournal1,8,1,vertex,0.26905,251560000.0,,,0.240055,154770877,1.8278,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P8 vertex nofilter,1,bfs,mpi,soc-LiveJournal1,8,1,vertex,0.268544,252030000.0,,,0.238928,154770877,1.8999,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1 P8 vertex nofilter,2,bfs,mpi,soc-LiveJournal1,8,1,vertex,0.26749,253020000.0,,,0.23863,154770877,1.8579,4400347.0,14.0,,,,0.0,,
+bfs mpi soc-LiveJournal1_rand P2 vertex,0,bfs,mpi,soc-LiveJournal1_rand,2,1,vertex,0.414798,163170000.0,,,0.018629,14769330,1.0166,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P2 vertex,1,bfs,mpi,soc-LiveJournal1_rand,2,1,vertex,0.41704,162290000.0,,,0.027958,14769330,1.0321,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P2 vertex,2,bfs,mpi,soc-LiveJournal1_rand,2,1,vertex,0.4099,165120000.0,,,0.011856,14769330,1.0059,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P4 vertex,0,bfs,mpi,soc-LiveJournal1_rand,4,1,vertex,0.252603,267930000.0,,,0.023379,35803168,1.0399,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P4 vertex,1,bfs,mpi,soc-LiveJournal1_rand,4,1,vertex,0.250402,270290000.0,,,0.025085,35803168,1.0391,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P4 vertex,2,bfs,mpi,soc-LiveJournal1_rand,4,1,vertex,0.25215,268420000.0,,,0.026693,35803168,1.0443,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P8 vertex,0,bfs,mpi,soc-LiveJournal1_rand,8,1,vertex,0.17182,393910000.0,,,0.020887,64242340,1.024,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P8 vertex,1,bfs,mpi,soc-LiveJournal1_rand,8,1,vertex,0.170702,396490000.0,,,0.01992,64242340,1.0213,4400347.0,16.0,,,,1.0,,
+bfs mpi soc-LiveJournal1_rand P8 vertex,2,bfs,mpi,soc-LiveJournal1_rand,8,1,vertex,0.173374,390380000.0,,,0.020415,64242340,1.0251,4400347.0,16.0,,,,1.0,,
+pr mpi soc-LiveJournal1_rand P2 vertex,0,pr,mpi,soc-LiveJournal1_rand,2,1,vertex,17.326858,,90.0,0.192521,1.513372,3490254016,1.0343,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P2 vertex,1,pr,mpi,soc-LiveJournal1_rand,2,1,vertex,16.651944,,90.0,0.185022,0.585184,3490254016,1.0058,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P2 vertex,2,pr,mpi,soc-LiveJournal1_rand,2,1,vertex,16.748033,,90.0,0.186089,0.669683,3490254016,1.0073,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P2 vertex ghost,0,pr,mpi,soc-LiveJournal1_rand,2,1,vertex,16.448863,,90.0,0.182765,0.57339,2619466576,1.0079,,,,,,,1.0,0.206488
+pr mpi soc-LiveJournal1_rand P2 vertex ghost,1,pr,mpi,soc-LiveJournal1_rand,2,1,vertex,17.120285,,90.0,0.190225,1.662338,2619466576,1.0408,,,,,,,1.0,0.207527
+pr mpi soc-LiveJournal1_rand P2 vertex ghost,2,pr,mpi,soc-LiveJournal1_rand,2,1,vertex,17.096042,,90.0,0.189956,1.482802,2619466576,1.0352,,,,,,,1.0,0.216048
+pr mpi soc-LiveJournal1_rand P4 vertex,0,pr,mpi,soc-LiveJournal1_rand,4,1,vertex,18.418852,,90.0,0.204654,2.58999,10470770736,1.0502,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P4 vertex,1,pr,mpi,soc-LiveJournal1_rand,4,1,vertex,17.862542,,90.0,0.198473,1.269983,10470770736,1.0042,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P4 vertex,2,pr,mpi,soc-LiveJournal1_rand,4,1,vertex,17.872461,,90.0,0.198583,1.228493,10470770736,1.0038,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P4 vertex ghost,0,pr,mpi,soc-LiveJournal1_rand,4,1,vertex,17.342237,,90.0,0.192692,0.920337,6426895056,1.0092,,,,,,,1.0,0.368262
+pr mpi soc-LiveJournal1_rand P4 vertex ghost,1,pr,mpi,soc-LiveJournal1_rand,4,1,vertex,17.34694,,90.0,0.192744,0.870868,6426895056,1.0061,,,,,,,1.0,0.386894
+pr mpi soc-LiveJournal1_rand P4 vertex ghost,2,pr,mpi,soc-LiveJournal1_rand,4,1,vertex,17.268632,,90.0,0.191874,0.900103,6426895056,1.0115,,,,,,,1.0,0.391468
+pr mpi soc-LiveJournal1_rand P8 vertex,0,pr,mpi,soc-LiveJournal1_rand,8,1,vertex,20.631661,,90.0,0.229241,4.39295,24431838928,1.0478,,,,,,,0.0,1e-06
+pr mpi soc-LiveJournal1_rand P8 vertex,1,pr,mpi,soc-LiveJournal1_rand,8,1,vertex,20.669063,,90.0,0.229656,3.698584,24431838928,1.0386,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P8 vertex,2,pr,mpi,soc-LiveJournal1_rand,8,1,vertex,20.749447,,90.0,0.230549,3.263534,24431838928,1.0343,,,,,,,0.0,0.0
+pr mpi soc-LiveJournal1_rand P8 vertex ghost,0,pr,mpi,soc-LiveJournal1_rand,8,1,vertex,19.650852,,90.0,0.218343,4.652487,11670232048,1.0621,,,,,,,1.0,0.51113
+pr mpi soc-LiveJournal1_rand P8 vertex ghost,1,pr,mpi,soc-LiveJournal1_rand,8,1,vertex,19.534057,,90.0,0.217045,5.767195,11670232048,1.0683,,,,,,,1.0,0.524767
+pr mpi soc-LiveJournal1_rand P8 vertex ghost,2,pr,mpi,soc-LiveJournal1_rand,8,1,vertex,19.895714,,90.0,0.221063,3.190759,11670232048,1.05,,,,,,,1.0,0.524319
+pr hybrid soc-LiveJournal1 8x1,0,pr,mpi,soc-LiveJournal1,8,1,edge,9.797733,,90.0,0.108864,3.405259,8766467008,1.2445,,,,,,,1.0,0.192591
+pr hybrid soc-LiveJournal1 8x1,1,pr,mpi,soc-LiveJournal1,8,1,edge,9.77227,,90.0,0.108581,3.858489,8766467008,1.2451,,,,,,,1.0,0.191428
+pr hybrid soc-LiveJournal1 8x1,2,pr,mpi,soc-LiveJournal1,8,1,edge,9.68267,,90.0,0.107585,4.093368,8766467008,1.2681,,,,,,,1.0,0.192086
+pr hybrid soc-LiveJournal1 4x2,0,pr,mpi,soc-LiveJournal1,4,2,edge,7.863572,,90.0,0.087373,2.486098,5119966896,1.2101,,,,,,,1.0,0.148065
+pr hybrid soc-LiveJournal1 4x2,1,pr,mpi,soc-LiveJournal1,4,2,edge,7.831397,,90.0,0.087016,2.780982,5119966896,1.2417,,,,,,,1.0,0.146897
+pr hybrid soc-LiveJournal1 4x2,2,pr,mpi,soc-LiveJournal1,4,2,edge,7.787034,,90.0,0.086523,2.462004,5119966896,1.2193,,,,,,,1.0,0.165959
+pr hybrid soc-LiveJournal1 2x4,0,pr,mpi,soc-LiveJournal1,2,4,edge,5.902045,,90.0,0.065578,1.794296,2155893136,1.1514,,,,,,,1.0,0.115385
+pr hybrid soc-LiveJournal1 2x4,1,pr,mpi,soc-LiveJournal1,2,4,edge,5.887365,,90.0,0.065415,1.940165,2155893136,1.1716,,,,,,,1.0,0.119626
+pr hybrid soc-LiveJournal1 2x4,2,pr,mpi,soc-LiveJournal1,2,4,edge,5.895652,,90.0,0.065507,1.976898,2155893136,1.1744,,,,,,,1.0,0.13626
+pr hybrid soc-LiveJournal1 1x8,0,pr,mpi,soc-LiveJournal1,1,8,edge,3.792511,,90.0,0.042139,0.000275,0,1.0,,,,,,,1.0,0.075349
+pr hybrid soc-LiveJournal1 1x8,1,pr,mpi,soc-LiveJournal1,1,8,edge,3.854567,,90.0,0.042829,0.000274,0,1.0,,,,,,,1.0,0.075024
+pr hybrid soc-LiveJournal1 1x8,2,pr,mpi,soc-LiveJournal1,1,8,edge,3.93616,,90.0,0.043735,0.00026,0,1.0,,,,,,,1.0,0.076404
+bfs seq wiki-Talk,0,bfs,seq,wiki-Talk,1,1,-,0.026770,1.6177e+08,,,0,0,1,2354316,7,,,,,,
+bfs seq wiki-Talk,1,bfs,seq,wiki-Talk,1,1,-,0.026469,1.6361e+08,,,0,0,1,2354316,7,,,,,,
+bfs seq wiki-Talk,2,bfs,seq,wiki-Talk,1,1,-,0.026513,1.6334e+08,,,0,0,1,2354316,7,,,,,,
+bfs cuda wiki-Talk b64 thread,0,bfs,cuda,wiki-Talk,1,64,-,6.415420e-02,6.750339e+07,,,0,0,1,2354316,7,3.443392e-03,64,thread,,,
+bfs cuda wiki-Talk b64 thread,1,bfs,cuda,wiki-Talk,1,64,-,6.243788e-02,6.935895e+07,,,0,0,1,2354316,7,3.564640e-03,64,thread,,,
+bfs cuda wiki-Talk b64 thread,2,bfs,cuda,wiki-Talk,1,64,-,6.185693e-02,7.001035e+07,,,0,0,1,2354316,7,3.445120e-03,64,thread,,,
+bfs cuda wiki-Talk b64 warp,0,bfs,cuda,wiki-Talk,1,64,-,5.250676e-03,8.247748e+08,,,0,0,1,2354316,7,3.389024e-03,64,warp,,,
+bfs cuda wiki-Talk b64 warp,1,bfs,cuda,wiki-Talk,1,64,-,5.263680e-03,8.227372e+08,,,0,0,1,2354316,7,3.376448e-03,64,warp,,,
+bfs cuda wiki-Talk b64 warp,2,bfs,cuda,wiki-Talk,1,64,-,5.317628e-03,8.143904e+08,,,0,0,1,2354316,7,3.506048e-03,64,warp,,,
+bfs cuda wiki-Talk b128 thread,0,bfs,cuda,wiki-Talk,1,128,-,6.308859e-02,6.864356e+07,,,0,0,1,2354316,7,3.415232e-03,128,thread,,,
+bfs cuda wiki-Talk b128 thread,1,bfs,cuda,wiki-Talk,1,128,-,6.279470e-02,6.896483e+07,,,0,0,1,2354316,7,3.508736e-03,128,thread,,,
+bfs cuda wiki-Talk b128 thread,2,bfs,cuda,wiki-Talk,1,128,-,6.287565e-02,6.887603e+07,,,0,0,1,2354316,7,3.390592e-03,128,thread,,,
+bfs cuda wiki-Talk b128 warp,0,bfs,cuda,wiki-Talk,1,128,-,4.985904e-03,8.685738e+08,,,0,0,1,2354316,7,3.378048e-03,128,warp,,,
+bfs cuda wiki-Talk b128 warp,1,bfs,cuda,wiki-Talk,1,128,-,5.426744e-03,7.980154e+08,,,0,0,1,2354316,7,3.400128e-03,128,warp,,,
+bfs cuda wiki-Talk b128 warp,2,bfs,cuda,wiki-Talk,1,128,-,5.009340e-03,8.645102e+08,,,0,0,1,2354316,7,3.315072e-03,128,warp,,,
+bfs cuda wiki-Talk b256 thread,0,bfs,cuda,wiki-Talk,1,256,-,6.174137e-02,7.014139e+07,,,0,0,1,2354316,7,3.542112e-03,256,thread,,,
+bfs cuda wiki-Talk b256 thread,1,bfs,cuda,wiki-Talk,1,256,-,6.209468e-02,6.974229e+07,,,0,0,1,2354316,7,3.508960e-03,256,thread,,,
+bfs cuda wiki-Talk b256 thread,2,bfs,cuda,wiki-Talk,1,256,-,6.182133e-02,7.005067e+07,,,0,0,1,2354316,7,3.404928e-03,256,thread,,,
+bfs cuda wiki-Talk b256 warp,0,bfs,cuda,wiki-Talk,1,256,-,5.024388e-03,8.619210e+08,,,0,0,1,2354316,7,3.453952e-03,256,warp,,,
+bfs cuda wiki-Talk b256 warp,1,bfs,cuda,wiki-Talk,1,256,-,5.198016e-03,8.331304e+08,,,0,0,1,2354316,7,3.415424e-03,256,warp,,,
+bfs cuda wiki-Talk b256 warp,2,bfs,cuda,wiki-Talk,1,256,-,5.089152e-03,8.509523e+08,,,0,0,1,2354316,7,3.538656e-03,256,warp,,,
+bfs cuda wiki-Talk b512 thread,0,bfs,cuda,wiki-Talk,1,512,-,6.308801e-02,6.864419e+07,,,0,0,1,2354316,7,3.464000e-03,512,thread,,,
+bfs cuda wiki-Talk b512 thread,1,bfs,cuda,wiki-Talk,1,512,-,6.320909e-02,6.851269e+07,,,0,0,1,2354316,7,3.426720e-03,512,thread,,,
+bfs cuda wiki-Talk b512 thread,2,bfs,cuda,wiki-Talk,1,512,-,6.316092e-02,6.856495e+07,,,0,0,1,2354316,7,3.498528e-03,512,thread,,,
+bfs cuda wiki-Talk b512 warp,0,bfs,cuda,wiki-Talk,1,512,-,5.281604e-03,8.199451e+08,,,0,0,1,2354316,7,3.632384e-03,512,warp,,,
+bfs cuda wiki-Talk b512 warp,1,bfs,cuda,wiki-Talk,1,512,-,5.183228e-03,8.355074e+08,,,0,0,1,2354316,7,3.368224e-03,512,warp,,,
+bfs cuda wiki-Talk b512 warp,2,bfs,cuda,wiki-Talk,1,512,-,5.128272e-03,8.444609e+08,,,0,0,1,2354316,7,3.429728e-03,512,warp,,,
+bfs cuda wiki-Talk b1024 thread,0,bfs,cuda,wiki-Talk,1,1024,-,6.318976e-02,6.853366e+07,,,0,0,1,2354316,7,3.488640e-03,1024,thread,,,
+bfs cuda wiki-Talk b1024 thread,1,bfs,cuda,wiki-Talk,1,1024,-,6.330888e-02,6.840471e+07,,,0,0,1,2354316,7,3.424160e-03,1024,thread,,,
+bfs cuda wiki-Talk b1024 thread,2,bfs,cuda,wiki-Talk,1,1024,-,6.358264e-02,6.811018e+07,,,0,0,1,2354316,7,3.526848e-03,1024,thread,,,
+bfs cuda wiki-Talk b1024 warp,0,bfs,cuda,wiki-Talk,1,1024,-,5.693004e-03,7.606925e+08,,,0,0,1,2354316,7,3.417888e-03,1024,warp,,,
+bfs cuda wiki-Talk b1024 warp,1,bfs,cuda,wiki-Talk,1,1024,-,5.747620e-03,7.534641e+08,,,0,0,1,2354316,7,3.483968e-03,1024,warp,,,
+bfs cuda wiki-Talk b1024 warp,2,bfs,cuda,wiki-Talk,1,1024,-,5.817096e-03,7.444652e+08,,,0,0,1,2354316,7,3.425376e-03,1024,warp,,,
+pr seq wiki-Talk,0,pr,seq,wiki-Talk,1,1,-,1.081792,,83,0.013034,0,0,1,,,,,,,,
+pr seq wiki-Talk,1,pr,seq,wiki-Talk,1,1,-,1.081521,,83,0.013030,0,0,1,,,,,,,,
+pr seq wiki-Talk,2,pr,seq,wiki-Talk,1,1,-,1.074327,,83,0.012944,0,0,1,,,,,,,,
+pr cuda wiki-Talk b64 thread,0,pr,cuda,wiki-Talk,1,64,-,8.738422e-02,,83,1.052822e-03,0,0,1,,,5.020192e-03,64,thread,,,
+pr cuda wiki-Talk b64 thread,1,pr,cuda,wiki-Talk,1,64,-,8.087305e-02,,83,9.743742e-04,0,0,1,,,5.004608e-03,64,thread,,,
+pr cuda wiki-Talk b64 thread,2,pr,cuda,wiki-Talk,1,64,-,8.251008e-02,,83,9.940973e-04,0,0,1,,,4.982048e-03,64,thread,,,
+pr cuda wiki-Talk b64 warp,0,pr,cuda,wiki-Talk,1,64,-,7.915876e-01,,83,9.537201e-03,0,0,1,,,4.900480e-03,64,warp,,,
+pr cuda wiki-Talk b64 warp,1,pr,cuda,wiki-Talk,1,64,-,7.938407e-01,,83,9.564346e-03,0,0,1,,,5.055072e-03,64,warp,,,
+pr cuda wiki-Talk b64 warp,2,pr,cuda,wiki-Talk,1,64,-,7.937263e-01,,83,9.562967e-03,0,0,1,,,4.996096e-03,64,warp,,,
+pr cuda wiki-Talk b128 thread,0,pr,cuda,wiki-Talk,1,128,-,7.802960e-02,,83,9.401157e-04,0,0,1,,,5.250144e-03,128,thread,,,
+pr cuda wiki-Talk b128 thread,1,pr,cuda,wiki-Talk,1,128,-,7.995837e-02,,83,9.633538e-04,0,0,1,,,5.210432e-03,128,thread,,,
+pr cuda wiki-Talk b128 thread,2,pr,cuda,wiki-Talk,1,128,-,7.743942e-02,,83,9.330051e-04,0,0,1,,,5.135200e-03,128,thread,,,
+pr cuda wiki-Talk b128 warp,0,pr,cuda,wiki-Talk,1,128,-,7.585318e-01,,83,9.138937e-03,0,0,1,,,4.924384e-03,128,warp,,,
+pr cuda wiki-Talk b128 warp,1,pr,cuda,wiki-Talk,1,128,-,7.603582e-01,,83,9.160942e-03,0,0,1,,,4.984480e-03,128,warp,,,
+pr cuda wiki-Talk b128 warp,2,pr,cuda,wiki-Talk,1,128,-,7.583334e-01,,83,9.136547e-03,0,0,1,,,4.951392e-03,128,warp,,,
+pr cuda wiki-Talk b256 thread,0,pr,cuda,wiki-Talk,1,256,-,8.044515e-02,,83,9.692187e-04,0,0,1,,,5.250304e-03,256,thread,,,
+pr cuda wiki-Talk b256 thread,1,pr,cuda,wiki-Talk,1,256,-,7.887104e-02,,83,9.502535e-04,0,0,1,,,5.005792e-03,256,thread,,,
+pr cuda wiki-Talk b256 thread,2,pr,cuda,wiki-Talk,1,256,-,8.036054e-02,,83,9.681993e-04,0,0,1,,,5.027200e-03,256,thread,,,
+pr cuda wiki-Talk b256 warp,0,pr,cuda,wiki-Talk,1,256,-,7.679276e-01,,83,9.252140e-03,0,0,1,,,4.964000e-03,256,warp,,,
+pr cuda wiki-Talk b256 warp,1,pr,cuda,wiki-Talk,1,256,-,7.618278e-01,,83,9.178648e-03,0,0,1,,,5.011456e-03,256,warp,,,
+pr cuda wiki-Talk b256 warp,2,pr,cuda,wiki-Talk,1,256,-,7.605082e-01,,83,9.162750e-03,0,0,1,,,5.070944e-03,256,warp,,,
+pr cuda wiki-Talk b512 thread,0,pr,cuda,wiki-Talk,1,512,-,8.834093e-02,,83,1.064349e-03,0,0,1,,,4.981056e-03,512,thread,,,
+pr cuda wiki-Talk b512 thread,1,pr,cuda,wiki-Talk,1,512,-,8.677705e-02,,83,1.045507e-03,0,0,1,,,5.113536e-03,512,thread,,,
+pr cuda wiki-Talk b512 thread,2,pr,cuda,wiki-Talk,1,512,-,8.685555e-02,,83,1.046452e-03,0,0,1,,,5.713472e-03,512,thread,,,
+pr cuda wiki-Talk b512 warp,0,pr,cuda,wiki-Talk,1,512,-,7.536132e-01,,83,9.079677e-03,0,0,1,,,5.150880e-03,512,warp,,,
+pr cuda wiki-Talk b512 warp,1,pr,cuda,wiki-Talk,1,512,-,7.543578e-01,,83,9.088648e-03,0,0,1,,,5.052640e-03,512,warp,,,
+pr cuda wiki-Talk b512 warp,2,pr,cuda,wiki-Talk,1,512,-,7.553376e-01,,83,9.100454e-03,0,0,1,,,5.210688e-03,512,warp,,,
+pr cuda wiki-Talk b1024 thread,0,pr,cuda,wiki-Talk,1,1024,-,9.550115e-02,,83,1.150616e-03,0,0,1,,,5.036896e-03,1024,thread,,,
+pr cuda wiki-Talk b1024 thread,1,pr,cuda,wiki-Talk,1,1024,-,9.746809e-02,,83,1.174314e-03,0,0,1,,,4.995712e-03,1024,thread,,,
+pr cuda wiki-Talk b1024 thread,2,pr,cuda,wiki-Talk,1,1024,-,9.701562e-02,,83,1.168863e-03,0,0,1,,,4.984320e-03,1024,thread,,,
+pr cuda wiki-Talk b1024 warp,0,pr,cuda,wiki-Talk,1,1024,-,7.425930e-01,,83,8.946903e-03,0,0,1,,,4.902656e-03,1024,warp,,,
+pr cuda wiki-Talk b1024 warp,1,pr,cuda,wiki-Talk,1,1024,-,7.430447e-01,,83,8.952346e-03,0,0,1,,,4.859264e-03,1024,warp,,,
+pr cuda wiki-Talk b1024 warp,2,pr,cuda,wiki-Talk,1,1024,-,7.442303e-01,,83,8.966631e-03,0,0,1,,,5.124928e-03,1024,warp,,,
+bfs seq as-skitter,0,bfs,seq,as-skitter,1,1,-,0.059479,3.7305e+08,,,0,0,1,1694616,21,,,,,,
+bfs seq as-skitter,1,bfs,seq,as-skitter,1,1,-,0.059088,3.7552e+08,,,0,0,1,1694616,21,,,,,,
+bfs seq as-skitter,2,bfs,seq,as-skitter,1,1,-,0.058214,3.8115e+08,,,0,0,1,1694616,21,,,,,,
+bfs cuda as-skitter b64 thread,0,bfs,cuda,as-skitter,1,64,-,3.319038e-02,6.685196e+08,,,0,0,1,1694616,21,8.393952e-03,64,thread,,,
+bfs cuda as-skitter b64 thread,1,bfs,cuda,as-skitter,1,64,-,3.075678e-02,7.214156e+08,,,0,0,1,1694616,21,8.423008e-03,64,thread,,,
+bfs cuda as-skitter b64 thread,2,bfs,cuda,as-skitter,1,64,-,3.028529e-02,7.326466e+08,,,0,0,1,1694616,21,8.333504e-03,64,thread,,,
+bfs cuda as-skitter b64 warp,0,bfs,cuda,as-skitter,1,64,-,4.555164e-03,4.871047e+09,,,0,0,1,1694616,21,8.364544e-03,64,warp,,,
+bfs cuda as-skitter b64 warp,1,bfs,cuda,as-skitter,1,64,-,4.706540e-03,4.714380e+09,,,0,0,1,1694616,21,8.248160e-03,64,warp,,,
+bfs cuda as-skitter b64 warp,2,bfs,cuda,as-skitter,1,64,-,4.556276e-03,4.869858e+09,,,0,0,1,1694616,21,8.948672e-03,64,warp,,,
+bfs cuda as-skitter b128 thread,0,bfs,cuda,as-skitter,1,128,-,3.219677e-02,6.891504e+08,,,0,0,1,1694616,21,8.362016e-03,128,thread,,,
+bfs cuda as-skitter b128 thread,1,bfs,cuda,as-skitter,1,128,-,3.208883e-02,6.914686e+08,,,0,0,1,1694616,21,8.408384e-03,128,thread,,,
+bfs cuda as-skitter b128 thread,2,bfs,cuda,as-skitter,1,128,-,3.278998e-02,6.766828e+08,,,0,0,1,1694616,21,8.962592e-03,128,thread,,,
+bfs cuda as-skitter b128 warp,0,bfs,cuda,as-skitter,1,128,-,3.871056e-03,5.731877e+09,,,0,0,1,1694616,21,8.395424e-03,128,warp,,,
+bfs cuda as-skitter b128 warp,1,bfs,cuda,as-skitter,1,128,-,3.870136e-03,5.733240e+09,,,0,0,1,1694616,21,8.119520e-03,128,warp,,,
+bfs cuda as-skitter b128 warp,2,bfs,cuda,as-skitter,1,128,-,3.980112e-03,5.574823e+09,,,0,0,1,1694616,21,8.455872e-03,128,warp,,,
+bfs cuda as-skitter b256 thread,0,bfs,cuda,as-skitter,1,256,-,3.108451e-02,7.138094e+08,,,0,0,1,1694616,21,8.554272e-03,256,thread,,,
+bfs cuda as-skitter b256 thread,1,bfs,cuda,as-skitter,1,256,-,3.153509e-02,7.036105e+08,,,0,0,1,1694616,21,8.488800e-03,256,thread,,,
+bfs cuda as-skitter b256 thread,2,bfs,cuda,as-skitter,1,256,-,3.290780e-02,6.742601e+08,,,0,0,1,1694616,21,8.378560e-03,256,thread,,,
+bfs cuda as-skitter b256 warp,0,bfs,cuda,as-skitter,1,256,-,3.945804e-03,5.623295e+09,,,0,0,1,1694616,21,8.254528e-03,256,warp,,,
+bfs cuda as-skitter b256 warp,1,bfs,cuda,as-skitter,1,256,-,4.139372e-03,5.360334e+09,,,0,0,1,1694616,21,8.266080e-03,256,warp,,,
+bfs cuda as-skitter b256 warp,2,bfs,cuda,as-skitter,1,256,-,4.199436e-03,5.283666e+09,,,0,0,1,1694616,21,8.402144e-03,256,warp,,,
+bfs cuda as-skitter b512 thread,0,bfs,cuda,as-skitter,1,512,-,3.137335e-02,7.072377e+08,,,0,0,1,1694616,21,8.109600e-03,512,thread,,,
+bfs cuda as-skitter b512 thread,1,bfs,cuda,as-skitter,1,512,-,3.205132e-02,6.922778e+08,,,0,0,1,1694616,21,8.421760e-03,512,thread,,,
+bfs cuda as-skitter b512 thread,2,bfs,cuda,as-skitter,1,512,-,3.261983e-02,6.802126e+08,,,0,0,1,1694616,21,8.471872e-03,512,thread,,,
+bfs cuda as-skitter b512 warp,0,bfs,cuda,as-skitter,1,512,-,4.317588e-03,5.139077e+09,,,0,0,1,1694616,21,8.350816e-03,512,warp,,,
+bfs cuda as-skitter b512 warp,1,bfs,cuda,as-skitter,1,512,-,4.331776e-03,5.122245e+09,,,0,0,1,1694616,21,8.251232e-03,512,warp,,,
+bfs cuda as-skitter b512 warp,2,bfs,cuda,as-skitter,1,512,-,4.212560e-03,5.267205e+09,,,0,0,1,1694616,21,8.821920e-03,512,warp,,,
+bfs cuda as-skitter b1024 thread,0,bfs,cuda,as-skitter,1,1024,-,3.105470e-02,7.144948e+08,,,0,0,1,1694616,21,8.432128e-03,1024,thread,,,
+bfs cuda as-skitter b1024 thread,1,bfs,cuda,as-skitter,1,1024,-,3.151967e-02,7.039546e+08,,,0,0,1,1694616,21,8.457120e-03,1024,thread,,,
+bfs cuda as-skitter b1024 thread,2,bfs,cuda,as-skitter,1,1024,-,3.139377e-02,7.067778e+08,,,0,0,1,1694616,21,8.471712e-03,1024,thread,,,
+bfs cuda as-skitter b1024 warp,0,bfs,cuda,as-skitter,1,1024,-,5.444364e-03,4.075484e+09,,,0,0,1,1694616,21,8.419808e-03,1024,warp,,,
+bfs cuda as-skitter b1024 warp,1,bfs,cuda,as-skitter,1,1024,-,5.565056e-03,3.987097e+09,,,0,0,1,1694616,21,8.234400e-03,1024,warp,,,
+bfs cuda as-skitter b1024 warp,2,bfs,cuda,as-skitter,1,1024,-,5.428200e-03,4.087620e+09,,,0,0,1,1694616,21,8.268000e-03,1024,warp,,,
+pr seq as-skitter,0,pr,seq,as-skitter,1,1,-,2.735811,,100,0.027358,0,0,1,,,,,,,,
+pr seq as-skitter,1,pr,seq,as-skitter,1,1,-,2.752186,,100,0.027522,0,0,1,,,,,,,,
+pr seq as-skitter,2,pr,seq,as-skitter,1,1,-,2.716768,,100,0.027168,0,0,1,,,,,,,,
+pr cuda as-skitter b64 thread,0,pr,cuda,as-skitter,1,64,-,6.204799e-01,,100,6.204799e-03,0,0,1,,,9.579264e-03,64,thread,,,
+pr cuda as-skitter b64 thread,1,pr,cuda,as-skitter,1,64,-,6.132716e-01,,100,6.132716e-03,0,0,1,,,9.532640e-03,64,thread,,,
+pr cuda as-skitter b64 thread,2,pr,cuda,as-skitter,1,64,-,6.134891e-01,,100,6.134891e-03,0,0,1,,,9.586368e-03,64,thread,,,
+pr cuda as-skitter b64 warp,0,pr,cuda,as-skitter,1,64,-,6.971064e-01,,100,6.971064e-03,0,0,1,,,9.284064e-03,64,warp,,,
+pr cuda as-skitter b64 warp,1,pr,cuda,as-skitter,1,64,-,6.958250e-01,,100,6.958250e-03,0,0,1,,,9.414912e-03,64,warp,,,
+pr cuda as-skitter b64 warp,2,pr,cuda,as-skitter,1,64,-,6.957737e-01,,100,6.957737e-03,0,0,1,,,9.974496e-03,64,warp,,,
+pr cuda as-skitter b128 thread,0,pr,cuda,as-skitter,1,128,-,6.052732e-01,,100,6.052732e-03,0,0,1,,,9.407840e-03,128,thread,,,
+pr cuda as-skitter b128 thread,1,pr,cuda,as-skitter,1,128,-,6.071991e-01,,100,6.071991e-03,0,0,1,,,9.299264e-03,128,thread,,,
+pr cuda as-skitter b128 thread,2,pr,cuda,as-skitter,1,128,-,6.076191e-01,,100,6.076191e-03,0,0,1,,,9.358624e-03,128,thread,,,
+pr cuda as-skitter b128 warp,0,pr,cuda,as-skitter,1,128,-,7.051560e-01,,100,7.051560e-03,0,0,1,,,9.331648e-03,128,warp,,,
+pr cuda as-skitter b128 warp,1,pr,cuda,as-skitter,1,128,-,7.023291e-01,,100,7.023291e-03,0,0,1,,,9.779232e-03,128,warp,,,
+pr cuda as-skitter b128 warp,2,pr,cuda,as-skitter,1,128,-,7.046440e-01,,100,7.046440e-03,0,0,1,,,9.470720e-03,128,warp,,,
+pr cuda as-skitter b256 thread,0,pr,cuda,as-skitter,1,256,-,6.080455e-01,,100,6.080455e-03,0,0,1,,,9.470752e-03,256,thread,,,
+pr cuda as-skitter b256 thread,1,pr,cuda,as-skitter,1,256,-,6.083514e-01,,100,6.083514e-03,0,0,1,,,9.491264e-03,256,thread,,,
+pr cuda as-skitter b256 thread,2,pr,cuda,as-skitter,1,256,-,6.106815e-01,,100,6.106815e-03,0,0,1,,,9.510976e-03,256,thread,,,
+pr cuda as-skitter b256 warp,0,pr,cuda,as-skitter,1,256,-,7.075979e-01,,100,7.075979e-03,0,0,1,,,9.509120e-03,256,warp,,,
+pr cuda as-skitter b256 warp,1,pr,cuda,as-skitter,1,256,-,7.084529e-01,,100,7.084529e-03,0,0,1,,,9.406368e-03,256,warp,,,
+pr cuda as-skitter b256 warp,2,pr,cuda,as-skitter,1,256,-,7.095130e-01,,100,7.095130e-03,0,0,1,,,9.369280e-03,256,warp,,,
+pr cuda as-skitter b512 thread,0,pr,cuda,as-skitter,1,512,-,6.174641e-01,,100,6.174641e-03,0,0,1,,,9.578496e-03,512,thread,,,
+pr cuda as-skitter b512 thread,1,pr,cuda,as-skitter,1,512,-,6.166649e-01,,100,6.166649e-03,0,0,1,,,9.608192e-03,512,thread,,,
+pr cuda as-skitter b512 thread,2,pr,cuda,as-skitter,1,512,-,6.205801e-01,,100,6.205801e-03,0,0,1,,,9.593344e-03,512,thread,,,
+pr cuda as-skitter b512 warp,0,pr,cuda,as-skitter,1,512,-,6.918177e-01,,100,6.918177e-03,0,0,1,,,9.991040e-03,512,warp,,,
+pr cuda as-skitter b512 warp,1,pr,cuda,as-skitter,1,512,-,6.909696e-01,,100,6.909696e-03,0,0,1,,,9.336576e-03,512,warp,,,
+pr cuda as-skitter b512 warp,2,pr,cuda,as-skitter,1,512,-,6.902570e-01,,100,6.902570e-03,0,0,1,,,9.935456e-03,512,warp,,,
+pr cuda as-skitter b1024 thread,0,pr,cuda,as-skitter,1,1024,-,6.187255e-01,,100,6.187255e-03,0,0,1,,,9.532320e-03,1024,thread,,,
+pr cuda as-skitter b1024 thread,1,pr,cuda,as-skitter,1,1024,-,6.185653e-01,,100,6.185653e-03,0,0,1,,,9.400480e-03,1024,thread,,,
+pr cuda as-skitter b1024 thread,2,pr,cuda,as-skitter,1,1024,-,6.196166e-01,,100,6.196166e-03,0,0,1,,,9.529280e-03,1024,thread,,,
+pr cuda as-skitter b1024 warp,0,pr,cuda,as-skitter,1,1024,-,6.848322e-01,,100,6.848322e-03,0,0,1,,,9.491232e-03,1024,warp,,,
+pr cuda as-skitter b1024 warp,1,pr,cuda,as-skitter,1,1024,-,6.831507e-01,,100,6.831507e-03,0,0,1,,,1.005226e-02,1024,warp,,,
+pr cuda as-skitter b1024 warp,2,pr,cuda,as-skitter,1,1024,-,6.848189e-01,,100,6.848189e-03,0,0,1,,,9.329984e-03,1024,warp,,,
+bfs seq roadNet-CA,0,bfs,seq,roadNet-CA,1,1,-,0.045051,1.2254e+08,,,0,0,1,1957027,712,,,,,,
+bfs seq roadNet-CA,1,bfs,seq,roadNet-CA,1,1,-,0.044923,1.2289e+08,,,0,0,1,1957027,712,,,,,,
+bfs seq roadNet-CA,2,bfs,seq,roadNet-CA,1,1,-,0.044921,1.2290e+08,,,0,0,1,1957027,712,,,,,,
+bfs cuda roadNet-CA b64 thread,0,bfs,cuda,roadNet-CA,1,64,-,1.364468e-02,4.046100e+08,,,0,0,1,1957027,712,3.360768e-03,64,thread,,,
+bfs cuda roadNet-CA b64 thread,1,bfs,cuda,roadNet-CA,1,64,-,1.338284e-02,4.125266e+08,,,0,0,1,1957027,712,3.290912e-03,64,thread,,,
+bfs cuda roadNet-CA b64 thread,2,bfs,cuda,roadNet-CA,1,64,-,1.379263e-02,4.002699e+08,,,0,0,1,1957027,712,3.271808e-03,64,thread,,,
+bfs cuda roadNet-CA b64 warp,0,bfs,cuda,roadNet-CA,1,64,-,1.361388e-02,4.055257e+08,,,0,0,1,1957027,712,3.316512e-03,64,warp,,,
+bfs cuda roadNet-CA b64 warp,1,bfs,cuda,roadNet-CA,1,64,-,1.367063e-02,4.038420e+08,,,0,0,1,1957027,712,3.441440e-03,64,warp,,,
+bfs cuda roadNet-CA b64 warp,2,bfs,cuda,roadNet-CA,1,64,-,1.364882e-02,4.044873e+08,,,0,0,1,1957027,712,3.244768e-03,64,warp,,,
+bfs cuda roadNet-CA b128 thread,0,bfs,cuda,roadNet-CA,1,128,-,1.309262e-02,4.216708e+08,,,0,0,1,1957027,712,3.326016e-03,128,thread,,,
+bfs cuda roadNet-CA b128 thread,1,bfs,cuda,roadNet-CA,1,128,-,1.396794e-02,3.952464e+08,,,0,0,1,1957027,712,3.263008e-03,128,thread,,,
+bfs cuda roadNet-CA b128 thread,2,bfs,cuda,roadNet-CA,1,128,-,1.353598e-02,4.078595e+08,,,0,0,1,1957027,712,3.335072e-03,128,thread,,,
+bfs cuda roadNet-CA b128 warp,0,bfs,cuda,roadNet-CA,1,128,-,1.297620e-02,4.254541e+08,,,0,0,1,1957027,712,3.385664e-03,128,warp,,,
+bfs cuda roadNet-CA b128 warp,1,bfs,cuda,roadNet-CA,1,128,-,1.286356e-02,4.291795e+08,,,0,0,1,1957027,712,3.207040e-03,128,warp,,,
+bfs cuda roadNet-CA b128 warp,2,bfs,cuda,roadNet-CA,1,128,-,1.277156e-02,4.322711e+08,,,0,0,1,1957027,712,3.473312e-03,128,warp,,,
+bfs cuda roadNet-CA b256 thread,0,bfs,cuda,roadNet-CA,1,256,-,1.340830e-02,4.117432e+08,,,0,0,1,1957027,712,3.425856e-03,256,thread,,,
+bfs cuda roadNet-CA b256 thread,1,bfs,cuda,roadNet-CA,1,256,-,1.335192e-02,4.134819e+08,,,0,0,1,1957027,712,3.384384e-03,256,thread,,,
+bfs cuda roadNet-CA b256 thread,2,bfs,cuda,roadNet-CA,1,256,-,1.390912e-02,3.969176e+08,,,0,0,1,1957027,712,3.234176e-03,256,thread,,,
+bfs cuda roadNet-CA b256 warp,0,bfs,cuda,roadNet-CA,1,256,-,1.318144e-02,4.188294e+08,,,0,0,1,1957027,712,3.335936e-03,256,warp,,,
+bfs cuda roadNet-CA b256 warp,1,bfs,cuda,roadNet-CA,1,256,-,1.320032e-02,4.182306e+08,,,0,0,1,1957027,712,3.496512e-03,256,warp,,,
+bfs cuda roadNet-CA b256 warp,2,bfs,cuda,roadNet-CA,1,256,-,1.296254e-02,4.259022e+08,,,0,0,1,1957027,712,3.362848e-03,256,warp,,,
+bfs cuda roadNet-CA b512 thread,0,bfs,cuda,roadNet-CA,1,512,-,1.328781e-02,4.154768e+08,,,0,0,1,1957027,712,3.299616e-03,512,thread,,,
+bfs cuda roadNet-CA b512 thread,1,bfs,cuda,roadNet-CA,1,512,-,1.355504e-02,4.072860e+08,,,0,0,1,1957027,712,3.614176e-03,512,thread,,,
+bfs cuda roadNet-CA b512 thread,2,bfs,cuda,roadNet-CA,1,512,-,1.321411e-02,4.177941e+08,,,0,0,1,1957027,712,3.445088e-03,512,thread,,,
+bfs cuda roadNet-CA b512 warp,0,bfs,cuda,roadNet-CA,1,512,-,1.313425e-02,4.203344e+08,,,0,0,1,1957027,712,3.415744e-03,512,warp,,,
+bfs cuda roadNet-CA b512 warp,1,bfs,cuda,roadNet-CA,1,512,-,1.311842e-02,4.208414e+08,,,0,0,1,1957027,712,3.308160e-03,512,warp,,,
+bfs cuda roadNet-CA b512 warp,2,bfs,cuda,roadNet-CA,1,512,-,1.349081e-02,4.092250e+08,,,0,0,1,1957027,712,3.374880e-03,512,warp,,,
+bfs cuda roadNet-CA b1024 thread,0,bfs,cuda,roadNet-CA,1,1024,-,1.397396e-02,3.950761e+08,,,0,0,1,1957027,712,3.342592e-03,1024,thread,,,
+bfs cuda roadNet-CA b1024 thread,1,bfs,cuda,roadNet-CA,1,1024,-,1.382366e-02,3.993716e+08,,,0,0,1,1957027,712,3.502656e-03,1024,thread,,,
+bfs cuda roadNet-CA b1024 thread,2,bfs,cuda,roadNet-CA,1,1024,-,1.387717e-02,3.978315e+08,,,0,0,1,1957027,712,3.317984e-03,1024,thread,,,
+bfs cuda roadNet-CA b1024 warp,0,bfs,cuda,roadNet-CA,1,1024,-,1.393592e-02,3.961545e+08,,,0,0,1,1957027,712,3.480832e-03,1024,warp,,,
+bfs cuda roadNet-CA b1024 warp,1,bfs,cuda,roadNet-CA,1,1024,-,1.428576e-02,3.864532e+08,,,0,0,1,1957027,712,3.325792e-03,1024,warp,,,
+bfs cuda roadNet-CA b1024 warp,2,bfs,cuda,roadNet-CA,1,1024,-,1.375745e-02,4.012936e+08,,,0,0,1,1957027,712,3.466336e-03,1024,warp,,,
+pr seq roadNet-CA,0,pr,seq,roadNet-CA,1,1,-,1.324018,,95,0.013937,0,0,1,,,,,,,,
+pr seq roadNet-CA,1,pr,seq,roadNet-CA,1,1,-,1.324991,,95,0.013947,0,0,1,,,,,,,,
+pr seq roadNet-CA,2,pr,seq,roadNet-CA,1,1,-,1.320848,,95,0.013904,0,0,1,,,,,,,,
+pr cuda roadNet-CA b64 thread,0,pr,cuda,roadNet-CA,1,64,-,5.353776e-02,,95,5.635554e-04,0,0,1,,,4.465440e-03,64,thread,,,
+pr cuda roadNet-CA b64 thread,1,pr,cuda,roadNet-CA,1,64,-,5.344170e-02,,95,5.625442e-04,0,0,1,,,4.459808e-03,64,thread,,,
+pr cuda roadNet-CA b64 thread,2,pr,cuda,roadNet-CA,1,64,-,5.360112e-02,,95,5.642223e-04,0,0,1,,,4.613664e-03,64,thread,,,
+pr cuda roadNet-CA b64 warp,0,pr,cuda,roadNet-CA,1,64,-,7.459647e-01,,95,7.852260e-03,0,0,1,,,4.675328e-03,64,warp,,,
+pr cuda roadNet-CA b64 warp,1,pr,cuda,roadNet-CA,1,64,-,7.351974e-01,,95,7.738920e-03,0,0,1,,,5.171072e-03,64,warp,,,
+pr cuda roadNet-CA b64 warp,2,pr,cuda,roadNet-CA,1,64,-,7.358209e-01,,95,7.745483e-03,0,0,1,,,4.737024e-03,64,warp,,,
+pr cuda roadNet-CA b128 thread,0,pr,cuda,roadNet-CA,1,128,-,5.448506e-02,,95,5.735269e-04,0,0,1,,,4.676256e-03,128,thread,,,
+pr cuda roadNet-CA b128 thread,1,pr,cuda,roadNet-CA,1,128,-,5.477110e-02,,95,5.765379e-04,0,0,1,,,4.617024e-03,128,thread,,,
+pr cuda roadNet-CA b128 thread,2,pr,cuda,roadNet-CA,1,128,-,5.455517e-02,,95,5.742649e-04,0,0,1,,,4.600704e-03,128,thread,,,
+pr cuda roadNet-CA b128 warp,0,pr,cuda,roadNet-CA,1,128,-,7.406681e-01,,95,7.796506e-03,0,0,1,,,4.633152e-03,128,warp,,,
+pr cuda roadNet-CA b128 warp,1,pr,cuda,roadNet-CA,1,128,-,7.421129e-01,,95,7.811715e-03,0,0,1,,,4.593888e-03,128,warp,,,
+pr cuda roadNet-CA b128 warp,2,pr,cuda,roadNet-CA,1,128,-,7.406199e-01,,95,7.795999e-03,0,0,1,,,4.693888e-03,128,warp,,,
+pr cuda roadNet-CA b256 thread,0,pr,cuda,roadNet-CA,1,256,-,5.235466e-02,,95,5.511016e-04,0,0,1,,,4.721600e-03,256,thread,,,
+pr cuda roadNet-CA b256 thread,1,pr,cuda,roadNet-CA,1,256,-,5.372848e-02,,95,5.655630e-04,0,0,1,,,4.565504e-03,256,thread,,,
+pr cuda roadNet-CA b256 thread,2,pr,cuda,roadNet-CA,1,256,-,5.240643e-02,,95,5.516467e-04,0,0,1,,,4.505024e-03,256,thread,,,
+pr cuda roadNet-CA b256 warp,0,pr,cuda,roadNet-CA,1,256,-,7.394516e-01,,95,7.783701e-03,0,0,1,,,4.589440e-03,256,warp,,,
+pr cuda roadNet-CA b256 warp,1,pr,cuda,roadNet-CA,1,256,-,7.356682e-01,,95,7.743876e-03,0,0,1,,,4.591392e-03,256,warp,,,
+pr cuda roadNet-CA b256 warp,2,pr,cuda,roadNet-CA,1,256,-,7.382831e-01,,95,7.771401e-03,0,0,1,,,4.705152e-03,256,warp,,,
+pr cuda roadNet-CA b512 thread,0,pr,cuda,roadNet-CA,1,512,-,5.417693e-02,,95,5.702835e-04,0,0,1,,,4.635360e-03,512,thread,,,
+pr cuda roadNet-CA b512 thread,1,pr,cuda,roadNet-CA,1,512,-,5.273459e-02,,95,5.551010e-04,0,0,1,,,4.599008e-03,512,thread,,,
+pr cuda roadNet-CA b512 thread,2,pr,cuda,roadNet-CA,1,512,-,5.418464e-02,,95,5.703646e-04,0,0,1,,,4.722656e-03,512,thread,,,
+pr cuda roadNet-CA b512 warp,0,pr,cuda,roadNet-CA,1,512,-,7.266385e-01,,95,7.648826e-03,0,0,1,,,4.617856e-03,512,warp,,,
+pr cuda roadNet-CA b512 warp,1,pr,cuda,roadNet-CA,1,512,-,7.224010e-01,,95,7.604221e-03,0,0,1,,,4.677056e-03,512,warp,,,
+pr cuda roadNet-CA b512 warp,2,pr,cuda,roadNet-CA,1,512,-,7.241207e-01,,95,7.622323e-03,0,0,1,,,4.563680e-03,512,warp,,,
+pr cuda roadNet-CA b1024 thread,0,pr,cuda,roadNet-CA,1,1024,-,5.042150e-02,,95,5.307527e-04,0,0,1,,,4.809472e-03,1024,thread,,,
+pr cuda roadNet-CA b1024 thread,1,pr,cuda,roadNet-CA,1,1024,-,4.833968e-02,,95,5.088387e-04,0,0,1,,,4.679008e-03,1024,thread,,,
+pr cuda roadNet-CA b1024 thread,2,pr,cuda,roadNet-CA,1,1024,-,4.706730e-02,,95,4.954452e-04,0,0,1,,,4.579520e-03,1024,thread,,,
+pr cuda roadNet-CA b1024 warp,0,pr,cuda,roadNet-CA,1,1024,-,7.066547e-01,,95,7.438470e-03,0,0,1,,,4.684416e-03,1024,warp,,,
+pr cuda roadNet-CA b1024 warp,1,pr,cuda,roadNet-CA,1,1024,-,7.044505e-01,,95,7.415268e-03,0,0,1,,,4.517056e-03,1024,warp,,,
+pr cuda roadNet-CA b1024 warp,2,pr,cuda,roadNet-CA,1,1024,-,6.967270e-01,,95,7.333968e-03,0,0,1,,,4.697472e-03,1024,warp,,,
+bfs seq soc-LiveJournal1,0,bfs,seq,soc-LiveJournal1,1,1,-,0.445865,1.5180e+08,,,0,0,1,4400347,14,,,,,,
+bfs seq soc-LiveJournal1,1,bfs,seq,soc-LiveJournal1,1,1,-,0.454490,1.4892e+08,,,0,0,1,4400347,14,,,,,,
+bfs seq soc-LiveJournal1,2,bfs,seq,soc-LiveJournal1,1,1,-,0.454131,1.4903e+08,,,0,0,1,4400347,14,,,,,,
+bfs cuda soc-LiveJournal1 b64 thread,0,bfs,cuda,soc-LiveJournal1,1,64,-,3.801454e-02,1.780396e+09,,,0,0,1,4400347,14,2.488691e-02,64,thread,,,
+bfs cuda soc-LiveJournal1 b64 thread,1,bfs,cuda,soc-LiveJournal1,1,64,-,3.818971e-02,1.772229e+09,,,0,0,1,4400347,14,2.445773e-02,64,thread,,,
+bfs cuda soc-LiveJournal1 b64 thread,2,bfs,cuda,soc-LiveJournal1,1,64,-,3.851176e-02,1.757409e+09,,,0,0,1,4400347,14,2.481158e-02,64,thread,,,
+bfs cuda soc-LiveJournal1 b64 warp,0,bfs,cuda,soc-LiveJournal1,1,64,-,1.430080e-02,4.732667e+09,,,0,0,1,4400347,14,2.457018e-02,64,warp,,,
+bfs cuda soc-LiveJournal1 b64 warp,1,bfs,cuda,soc-LiveJournal1,1,64,-,1.455028e-02,4.651519e+09,,,0,0,1,4400347,14,2.453789e-02,64,warp,,,
+bfs cuda soc-LiveJournal1 b64 warp,2,bfs,cuda,soc-LiveJournal1,1,64,-,1.453111e-02,4.657656e+09,,,0,0,1,4400347,14,2.509136e-02,64,warp,,,
+bfs cuda soc-LiveJournal1 b128 thread,0,bfs,cuda,soc-LiveJournal1,1,128,-,5.125312e-02,1.320523e+09,,,0,0,1,4400347,14,2.456518e-02,128,thread,,,
+bfs cuda soc-LiveJournal1 b128 thread,1,bfs,cuda,soc-LiveJournal1,1,128,-,5.088212e-02,1.330152e+09,,,0,0,1,4400347,14,2.439296e-02,128,thread,,,
+bfs cuda soc-LiveJournal1 b128 thread,2,bfs,cuda,soc-LiveJournal1,1,128,-,5.158465e-02,1.312036e+09,,,0,0,1,4400347,14,2.459805e-02,128,thread,,,
+bfs cuda soc-LiveJournal1 b128 warp,0,bfs,cuda,soc-LiveJournal1,1,128,-,1.267685e-02,5.338940e+09,,,0,0,1,4400347,14,2.490842e-02,128,warp,,,
+bfs cuda soc-LiveJournal1 b128 warp,1,bfs,cuda,soc-LiveJournal1,1,128,-,1.269510e-02,5.331265e+09,,,0,0,1,4400347,14,2.479206e-02,128,warp,,,
+bfs cuda soc-LiveJournal1 b128 warp,2,bfs,cuda,soc-LiveJournal1,1,128,-,1.280681e-02,5.284761e+09,,,0,0,1,4400347,14,2.452429e-02,128,warp,,,
+bfs cuda soc-LiveJournal1 b256 thread,0,bfs,cuda,soc-LiveJournal1,1,256,-,4.664337e-02,1.451030e+09,,,0,0,1,4400347,14,2.536851e-02,256,thread,,,
+bfs cuda soc-LiveJournal1 b256 thread,1,bfs,cuda,soc-LiveJournal1,1,256,-,4.665676e-02,1.450614e+09,,,0,0,1,4400347,14,2.442630e-02,256,thread,,,
+bfs cuda soc-LiveJournal1 b256 thread,2,bfs,cuda,soc-LiveJournal1,1,256,-,4.663942e-02,1.451153e+09,,,0,0,1,4400347,14,2.449142e-02,256,thread,,,
+bfs cuda soc-LiveJournal1 b256 warp,0,bfs,cuda,soc-LiveJournal1,1,256,-,1.298708e-02,5.211406e+09,,,0,0,1,4400347,14,2.461722e-02,256,warp,,,
+bfs cuda soc-LiveJournal1 b256 warp,1,bfs,cuda,soc-LiveJournal1,1,256,-,1.311005e-02,5.162522e+09,,,0,0,1,4400347,14,2.510122e-02,256,warp,,,
+bfs cuda soc-LiveJournal1 b256 warp,2,bfs,cuda,soc-LiveJournal1,1,256,-,1.291747e-02,5.239489e+09,,,0,0,1,4400347,14,2.455789e-02,256,warp,,,
+bfs cuda soc-LiveJournal1 b512 thread,0,bfs,cuda,soc-LiveJournal1,1,512,-,4.338124e-02,1.560143e+09,,,0,0,1,4400347,14,2.460598e-02,512,thread,,,
+bfs cuda soc-LiveJournal1 b512 thread,1,bfs,cuda,soc-LiveJournal1,1,512,-,4.273808e-02,1.583621e+09,,,0,0,1,4400347,14,2.431584e-02,512,thread,,,
+bfs cuda soc-LiveJournal1 b512 thread,2,bfs,cuda,soc-LiveJournal1,1,512,-,4.368423e-02,1.549322e+09,,,0,0,1,4400347,14,2.484592e-02,512,thread,,,
+bfs cuda soc-LiveJournal1 b512 warp,0,bfs,cuda,soc-LiveJournal1,1,512,-,1.388504e-02,4.874376e+09,,,0,0,1,4400347,14,2.507622e-02,512,warp,,,
+bfs cuda soc-LiveJournal1 b512 warp,1,bfs,cuda,soc-LiveJournal1,1,512,-,1.371954e-02,4.933176e+09,,,0,0,1,4400347,14,2.538502e-02,512,warp,,,
+bfs cuda soc-LiveJournal1 b512 warp,2,bfs,cuda,soc-LiveJournal1,1,512,-,1.340164e-02,5.050196e+09,,,0,0,1,4400347,14,2.453238e-02,512,warp,,,
+bfs cuda soc-LiveJournal1 b1024 thread,0,bfs,cuda,soc-LiveJournal1,1,1024,-,3.842554e-02,1.761353e+09,,,0,0,1,4400347,14,2.653638e-02,1024,thread,,,
+bfs cuda soc-LiveJournal1 b1024 thread,1,bfs,cuda,soc-LiveJournal1,1,1024,-,3.899944e-02,1.735433e+09,,,0,0,1,4400347,14,2.456003e-02,1024,thread,,,
+bfs cuda soc-LiveJournal1 b1024 thread,2,bfs,cuda,soc-LiveJournal1,1,1024,-,3.834593e-02,1.765009e+09,,,0,0,1,4400347,14,2.442390e-02,1024,thread,,,
+bfs cuda soc-LiveJournal1 b1024 warp,0,bfs,cuda,soc-LiveJournal1,1,1024,-,1.702760e-02,3.974778e+09,,,0,0,1,4400347,14,2.518122e-02,1024,warp,,,
+bfs cuda soc-LiveJournal1 b1024 warp,1,bfs,cuda,soc-LiveJournal1,1,1024,-,1.690318e-02,4.004036e+09,,,0,0,1,4400347,14,2.509130e-02,1024,warp,,,
+bfs cuda soc-LiveJournal1 b1024 warp,2,bfs,cuda,soc-LiveJournal1,1,1024,-,1.701072e-02,3.978723e+09,,,0,0,1,4400347,14,2.506320e-02,1024,warp,,,
+pr seq soc-LiveJournal1,0,pr,seq,soc-LiveJournal1,1,1,-,13.887665,,90,0.154307,0,0,1,,,,,,,,
+pr seq soc-LiveJournal1,1,pr,seq,soc-LiveJournal1,1,1,-,13.844785,,90,0.153831,0,0,1,,,,,,,,
+pr seq soc-LiveJournal1,2,pr,seq,soc-LiveJournal1,1,1,-,13.720884,,90,0.152454,0,0,1,,,,,,,,
+pr cuda soc-LiveJournal1 b64 thread,0,pr,cuda,soc-LiveJournal1,1,64,-,1.440381e+00,,90,1.600423e-02,0,0,1,,,2.784646e-02,64,thread,,,
+pr cuda soc-LiveJournal1 b64 thread,1,pr,cuda,soc-LiveJournal1,1,64,-,1.439798e+00,,90,1.599776e-02,0,0,1,,,3.126893e-02,64,thread,,,
+pr cuda soc-LiveJournal1 b64 thread,2,pr,cuda,soc-LiveJournal1,1,64,-,1.444593e+00,,90,1.605104e-02,0,0,1,,,2.747648e-02,64,thread,,,
+pr cuda soc-LiveJournal1 b64 warp,0,pr,cuda,soc-LiveJournal1,1,64,-,2.064156e+00,,90,2.293506e-02,0,0,1,,,2.747155e-02,64,warp,,,
+pr cuda soc-LiveJournal1 b64 warp,1,pr,cuda,soc-LiveJournal1,1,64,-,2.066882e+00,,90,2.296535e-02,0,0,1,,,2.747731e-02,64,warp,,,
+pr cuda soc-LiveJournal1 b64 warp,2,pr,cuda,soc-LiveJournal1,1,64,-,2.065326e+00,,90,2.294807e-02,0,0,1,,,2.796605e-02,64,warp,,,
+pr cuda soc-LiveJournal1 b128 thread,0,pr,cuda,soc-LiveJournal1,1,128,-,1.527703e+00,,90,1.697448e-02,0,0,1,,,2.750192e-02,128,thread,,,
+pr cuda soc-LiveJournal1 b128 thread,1,pr,cuda,soc-LiveJournal1,1,128,-,1.523464e+00,,90,1.692738e-02,0,0,1,,,2.764394e-02,128,thread,,,
+pr cuda soc-LiveJournal1 b128 thread,2,pr,cuda,soc-LiveJournal1,1,128,-,1.527718e+00,,90,1.697464e-02,0,0,1,,,2.753766e-02,128,thread,,,
+pr cuda soc-LiveJournal1 b128 warp,0,pr,cuda,soc-LiveJournal1,1,128,-,2.108451e+00,,90,2.342724e-02,0,0,1,,,2.789347e-02,128,warp,,,
+pr cuda soc-LiveJournal1 b128 warp,1,pr,cuda,soc-LiveJournal1,1,128,-,2.106366e+00,,90,2.340407e-02,0,0,1,,,2.806896e-02,128,warp,,,
+pr cuda soc-LiveJournal1 b128 warp,2,pr,cuda,soc-LiveJournal1,1,128,-,2.109520e+00,,90,2.343911e-02,0,0,1,,,2.767699e-02,128,warp,,,
+pr cuda soc-LiveJournal1 b256 thread,0,pr,cuda,soc-LiveJournal1,1,256,-,1.528244e+00,,90,1.698049e-02,0,0,1,,,2.769379e-02,256,thread,,,
+pr cuda soc-LiveJournal1 b256 thread,1,pr,cuda,soc-LiveJournal1,1,256,-,1.527757e+00,,90,1.697508e-02,0,0,1,,,2.800522e-02,256,thread,,,
+pr cuda soc-LiveJournal1 b256 thread,2,pr,cuda,soc-LiveJournal1,1,256,-,1.532378e+00,,90,1.702642e-02,0,0,1,,,2.766858e-02,256,thread,,,
+pr cuda soc-LiveJournal1 b256 warp,0,pr,cuda,soc-LiveJournal1,1,256,-,2.086044e+00,,90,2.317827e-02,0,0,1,,,2.749203e-02,256,warp,,,
+pr cuda soc-LiveJournal1 b256 warp,1,pr,cuda,soc-LiveJournal1,1,256,-,2.084649e+00,,90,2.316277e-02,0,0,1,,,2.805158e-02,256,warp,,,
+pr cuda soc-LiveJournal1 b256 warp,2,pr,cuda,soc-LiveJournal1,1,256,-,2.087957e+00,,90,2.319953e-02,0,0,1,,,2.740253e-02,256,warp,,,
+pr cuda soc-LiveJournal1 b512 thread,0,pr,cuda,soc-LiveJournal1,1,512,-,1.531090e+00,,90,1.701212e-02,0,0,1,,,2.780045e-02,512,thread,,,
+pr cuda soc-LiveJournal1 b512 thread,1,pr,cuda,soc-LiveJournal1,1,512,-,1.532959e+00,,90,1.703288e-02,0,0,1,,,2.746803e-02,512,thread,,,
+pr cuda soc-LiveJournal1 b512 thread,2,pr,cuda,soc-LiveJournal1,1,512,-,1.530395e+00,,90,1.700439e-02,0,0,1,,,2.837437e-02,512,thread,,,
+pr cuda soc-LiveJournal1 b512 warp,0,pr,cuda,soc-LiveJournal1,1,512,-,2.064991e+00,,90,2.294435e-02,0,0,1,,,2.828550e-02,512,warp,,,
+pr cuda soc-LiveJournal1 b512 warp,1,pr,cuda,soc-LiveJournal1,1,512,-,2.059764e+00,,90,2.288627e-02,0,0,1,,,2.776160e-02,512,warp,,,
+pr cuda soc-LiveJournal1 b512 warp,2,pr,cuda,soc-LiveJournal1,1,512,-,2.061529e+00,,90,2.290587e-02,0,0,1,,,2.812563e-02,512,warp,,,
+pr cuda soc-LiveJournal1 b1024 thread,0,pr,cuda,soc-LiveJournal1,1,1024,-,1.398451e+00,,90,1.553835e-02,0,0,1,,,2.747814e-02,1024,thread,,,
+pr cuda soc-LiveJournal1 b1024 thread,1,pr,cuda,soc-LiveJournal1,1,1024,-,1.403164e+00,,90,1.559072e-02,0,0,1,,,2.750723e-02,1024,thread,,,
+pr cuda soc-LiveJournal1 b1024 thread,2,pr,cuda,soc-LiveJournal1,1,1024,-,1.401011e+00,,90,1.556679e-02,0,0,1,,,2.747939e-02,1024,thread,,,
+pr cuda soc-LiveJournal1 b1024 warp,0,pr,cuda,soc-LiveJournal1,1,1024,-,2.035016e+00,,90,2.261129e-02,0,0,1,,,2.762176e-02,1024,warp,,,
+pr cuda soc-LiveJournal1 b1024 warp,1,pr,cuda,soc-LiveJournal1,1,1024,-,2.029537e+00,,90,2.255041e-02,0,0,1,,,2.765267e-02,1024,warp,,,
+pr cuda soc-LiveJournal1 b1024 warp,2,pr,cuda,soc-LiveJournal1,1,1024,-,2.032407e+00,,90,2.258230e-02,0,0,1,,,2.780832e-02,1024,warp,,,
