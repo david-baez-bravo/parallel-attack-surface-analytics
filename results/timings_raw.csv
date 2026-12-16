@@ -743,3 +743,165 @@ pr cuda soc-LiveJournal1 b1024 thread,2,pr,cuda,soc-LiveJournal1,1,1024,-,1.4010
 pr cuda soc-LiveJournal1 b1024 warp,0,pr,cuda,soc-LiveJournal1,1,1024,-,2.035016e+00,,90,2.261129e-02,0,0,1,,,2.762176e-02,1024,warp,,,
 pr cuda soc-LiveJournal1 b1024 warp,1,pr,cuda,soc-LiveJournal1,1,1024,-,2.029537e+00,,90,2.255041e-02,0,0,1,,,2.765267e-02,1024,warp,,,
 pr cuda soc-LiveJournal1 b1024 warp,2,pr,cuda,soc-LiveJournal1,1,1024,-,2.032407e+00,,90,2.258230e-02,0,0,1,,,2.780832e-02,1024,warp,,,
+bfs seq email-EuAll,0,bfs,seq,email-EuAll,1,1,-,0.000653,2.0149e+08,,,0,0,1,52104,8,,,,,,
+bfs seq email-EuAll,1,bfs,seq,email-EuAll,1,1,-,0.000632,2.0813e+08,,,0,0,1,52104,8,,,,,,
+bfs seq email-EuAll,2,bfs,seq,email-EuAll,1,1,-,0.000641,2.0507e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T1,0,bfs,omp,email-EuAll,1,1,-,0.000862,1.5253e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T1,1,bfs,omp,email-EuAll,1,1,-,0.000884,1.4875e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T1,2,bfs,omp,email-EuAll,1,1,-,0.000882,1.4905e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T2,0,bfs,omp,email-EuAll,1,2,-,0.000471,2.7911e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T2,1,bfs,omp,email-EuAll,1,2,-,0.000452,2.9074e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T2,2,bfs,omp,email-EuAll,1,2,-,0.000465,2.8306e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T4,0,bfs,omp,email-EuAll,1,4,-,0.000303,4.3457e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T4,1,bfs,omp,email-EuAll,1,4,-,0.000301,4.3690e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T4,2,bfs,omp,email-EuAll,1,4,-,0.000308,4.2765e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T8,0,bfs,omp,email-EuAll,1,8,-,0.000247,5.3335e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T8,1,bfs,omp,email-EuAll,1,8,-,0.000248,5.3070e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T8,2,bfs,omp,email-EuAll,1,8,-,0.000248,5.3117e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T16,0,bfs,omp,email-EuAll,1,16,-,0.000317,4.1473e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T16,1,bfs,omp,email-EuAll,1,16,-,0.000305,4.3168e+08,,,0,0,1,52104,8,,,,,,
+bfs omp email-EuAll T16,2,bfs,omp,email-EuAll,1,16,-,0.000306,4.2913e+08,,,0,0,1,52104,8,,,,,,
+bfs mpi email-EuAll P1 vertex,0,bfs,mpi,email-EuAll,1,1,vertex,0.000939,1.4006e+08,,,0.000001,26,1.0000,52104,8,,,,1,,
+bfs mpi email-EuAll P1 vertex,1,bfs,mpi,email-EuAll,1,1,vertex,0.000912,1.4424e+08,,,0.000001,26,1.0000,52104,8,,,,1,,
+bfs mpi email-EuAll P1 vertex,2,bfs,mpi,email-EuAll,1,1,vertex,0.000906,1.4516e+08,,,0.000001,26,1.0000,52104,8,,,,1,,
+bfs mpi email-EuAll P1 edge,0,bfs,mpi,email-EuAll,1,1,edge,0.000911,1.4433e+08,,,0.000001,26,1.0000,52104,8,,,,1,,
+bfs mpi email-EuAll P1 edge,1,bfs,mpi,email-EuAll,1,1,edge,0.000898,1.4652e+08,,,0.000001,26,1.0000,52104,8,,,,1,,
+bfs mpi email-EuAll P1 edge,2,bfs,mpi,email-EuAll,1,1,edge,0.000899,1.4621e+08,,,0.000001,26,1.0000,52104,8,,,,1,,
+bfs mpi email-EuAll P2 vertex,0,bfs,mpi,email-EuAll,2,1,vertex,0.000749,1.7565e+08,,,0.000508,65275,1.4887,52104,8,,,,1,,
+bfs mpi email-EuAll P2 vertex,1,bfs,mpi,email-EuAll,2,1,vertex,0.000796,1.6522e+08,,,0.000548,65275,1.4984,52104,8,,,,1,,
+bfs mpi email-EuAll P2 vertex,2,bfs,mpi,email-EuAll,2,1,vertex,0.000778,1.6895e+08,,,0.000538,65275,1.5048,52104,8,,,,1,,
+bfs mpi email-EuAll P2 edge,0,bfs,mpi,email-EuAll,2,1,edge,0.000732,1.7978e+08,,,0.000343,94474,1.2167,52104,8,,,,1,,
+bfs mpi email-EuAll P2 edge,1,bfs,mpi,email-EuAll,2,1,edge,0.000759,1.7321e+08,,,0.000367,94474,1.2332,52104,8,,,,1,,
+bfs mpi email-EuAll P2 edge,2,bfs,mpi,email-EuAll,2,1,edge,0.000704,1.8690e+08,,,0.000335,94474,1.2268,52104,8,,,,1,,
+bfs mpi email-EuAll P4 vertex,0,bfs,mpi,email-EuAll,4,1,vertex,0.000613,2.1467e+08,,,0.000507,107995,2.2982,52104,8,,,,1,,
+bfs mpi email-EuAll P4 vertex,1,bfs,mpi,email-EuAll,4,1,vertex,0.000590,2.2298e+08,,,0.000490,107995,2.2971,52104,8,,,,1,,
+bfs mpi email-EuAll P4 vertex,2,bfs,mpi,email-EuAll,4,1,vertex,0.000586,2.2436e+08,,,0.000488,107995,2.3007,52104,8,,,,1,,
+bfs mpi email-EuAll P4 edge,0,bfs,mpi,email-EuAll,4,1,edge,0.000525,2.5045e+08,,,0.000371,155380,1.4357,52104,8,,,,1,,
+bfs mpi email-EuAll P4 edge,1,bfs,mpi,email-EuAll,4,1,edge,0.000501,2.6261e+08,,,0.000352,155380,1.4123,52104,8,,,,1,,
+bfs mpi email-EuAll P4 edge,2,bfs,mpi,email-EuAll,4,1,edge,0.000518,2.5377e+08,,,0.000365,155380,1.4149,52104,8,,,,1,,
+bfs mpi email-EuAll P8 vertex,0,bfs,mpi,email-EuAll,8,1,vertex,0.000604,2.1782e+08,,,0.000546,143956,3.8462,52104,8,,,,1,,
+bfs mpi email-EuAll P8 vertex,1,bfs,mpi,email-EuAll,8,1,vertex,0.000603,2.1825e+08,,,0.000547,143956,3.8413,52104,8,,,,1,,
+bfs mpi email-EuAll P8 vertex,2,bfs,mpi,email-EuAll,8,1,vertex,0.000596,2.2079e+08,,,0.000539,143956,3.7839,52104,8,,,,1,,
+bfs mpi email-EuAll P8 edge,0,bfs,mpi,email-EuAll,8,1,edge,0.000399,3.2973e+08,,,0.000310,190075,1.5628,52104,8,,,,1,,
+bfs mpi email-EuAll P8 edge,1,bfs,mpi,email-EuAll,8,1,edge,0.000403,3.2618e+08,,,0.000311,190075,1.5096,52104,8,,,,1,,
+bfs mpi email-EuAll P8 edge,2,bfs,mpi,email-EuAll,8,1,edge,0.000391,3.3658e+08,,,0.000294,190075,1.4923,52104,8,,,,1,,
+bfs cuda email-EuAll b64 thread,0,bfs,cuda,email-EuAll,1,64,-,1.498156e-03,8.778249e+07,,,0,0,1,52104,8,5.056640e-04,64,thread,,,
+bfs cuda email-EuAll b64 thread,1,bfs,cuda,email-EuAll,1,64,-,1.513072e-03,8.691713e+07,,,0,0,1,52104,8,5.131840e-04,64,thread,,,
+bfs cuda email-EuAll b64 thread,2,bfs,cuda,email-EuAll,1,64,-,1.544940e-03,8.512426e+07,,,0,0,1,52104,8,5.068800e-04,64,thread,,,
+bfs cuda email-EuAll b64 warp,0,bfs,cuda,email-EuAll,1,64,-,2.048960e-04,6.418470e+08,,,0,0,1,52104,8,5.144000e-04,64,warp,,,
+bfs cuda email-EuAll b64 warp,1,bfs,cuda,email-EuAll,1,64,-,2.030720e-04,6.476120e+08,,,0,0,1,52104,8,5.105600e-04,64,warp,,,
+bfs cuda email-EuAll b64 warp,2,bfs,cuda,email-EuAll,1,64,-,2.005000e-04,6.559196e+08,,,0,0,1,52104,8,5.111680e-04,64,warp,,,
+bfs cuda email-EuAll b128 thread,0,bfs,cuda,email-EuAll,1,128,-,1.510524e-03,8.706374e+07,,,0,0,1,52104,8,5.148160e-04,128,thread,,,
+bfs cuda email-EuAll b128 thread,1,bfs,cuda,email-EuAll,1,128,-,1.633208e-03,8.052365e+07,,,0,0,1,52104,8,5.110400e-04,128,thread,,,
+bfs cuda email-EuAll b128 thread,2,bfs,cuda,email-EuAll,1,128,-,1.426040e-03,9.222173e+07,,,0,0,1,52104,8,5.024320e-04,128,thread,,,
+bfs cuda email-EuAll b128 warp,0,bfs,cuda,email-EuAll,1,128,-,2.187080e-04,6.013126e+08,,,0,0,1,52104,8,5.038720e-04,128,warp,,,
+bfs cuda email-EuAll b128 warp,1,bfs,cuda,email-EuAll,1,128,-,1.858320e-04,7.076923e+08,,,0,0,1,52104,8,5.116480e-04,128,warp,,,
+bfs cuda email-EuAll b128 warp,2,bfs,cuda,email-EuAll,1,128,-,1.904640e-04,6.904815e+08,,,0,0,1,52104,8,5.156160e-04,128,warp,,,
+bfs cuda email-EuAll b256 thread,0,bfs,cuda,email-EuAll,1,256,-,1.411644e-03,9.316221e+07,,,0,0,1,52104,8,5.176000e-04,256,thread,,,
+bfs cuda email-EuAll b256 thread,1,bfs,cuda,email-EuAll,1,256,-,1.453808e-03,9.046028e+07,,,0,0,1,52104,8,5.184960e-04,256,thread,,,
+bfs cuda email-EuAll b256 thread,2,bfs,cuda,email-EuAll,1,256,-,1.635616e-03,8.040510e+07,,,0,0,1,52104,8,5.103040e-04,256,thread,,,
+bfs cuda email-EuAll b256 warp,0,bfs,cuda,email-EuAll,1,256,-,1.982360e-04,6.634107e+08,,,0,0,1,52104,8,5.307520e-04,256,warp,,,
+bfs cuda email-EuAll b256 warp,1,bfs,cuda,email-EuAll,1,256,-,2.207280e-04,5.958097e+08,,,0,0,1,52104,8,5.121600e-04,256,warp,,,
+bfs cuda email-EuAll b256 warp,2,bfs,cuda,email-EuAll,1,256,-,1.921200e-04,6.845299e+08,,,0,0,1,52104,8,5.168320e-04,256,warp,,,
+bfs cuda email-EuAll b512 thread,0,bfs,cuda,email-EuAll,1,512,-,1.445556e-03,9.097667e+07,,,0,0,1,52104,8,5.136640e-04,512,thread,,,
+bfs cuda email-EuAll b512 thread,1,bfs,cuda,email-EuAll,1,512,-,1.620460e-03,8.115713e+07,,,0,0,1,52104,8,5.088960e-04,512,thread,,,
+bfs cuda email-EuAll b512 thread,2,bfs,cuda,email-EuAll,1,512,-,1.466728e-03,8.966344e+07,,,0,0,1,52104,8,5.229120e-04,512,thread,,,
+bfs cuda email-EuAll b512 warp,0,bfs,cuda,email-EuAll,1,512,-,2.117040e-04,6.212064e+08,,,0,0,1,52104,8,5.084480e-04,512,warp,,,
+bfs cuda email-EuAll b512 warp,1,bfs,cuda,email-EuAll,1,512,-,2.030640e-04,6.476376e+08,,,0,0,1,52104,8,5.100160e-04,512,warp,,,
+bfs cuda email-EuAll b512 warp,2,bfs,cuda,email-EuAll,1,512,-,1.962200e-04,6.702267e+08,,,0,0,1,52104,8,5.201920e-04,512,warp,,,
+bfs cuda email-EuAll b1024 thread,0,bfs,cuda,email-EuAll,1,1024,-,1.547080e-03,8.500651e+07,,,0,0,1,52104,8,5.014400e-04,1024,thread,,,
+bfs cuda email-EuAll b1024 thread,1,bfs,cuda,email-EuAll,1,1024,-,1.505660e-03,8.734500e+07,,,0,0,1,52104,8,5.071680e-04,1024,thread,,,
+bfs cuda email-EuAll b1024 thread,2,bfs,cuda,email-EuAll,1,1024,-,1.480996e-03,8.879961e+07,,,0,0,1,52104,8,5.077760e-04,1024,thread,,,
+bfs cuda email-EuAll b1024 warp,0,bfs,cuda,email-EuAll,1,1024,-,2.116560e-04,6.213473e+08,,,0,0,1,52104,8,5.123840e-04,1024,warp,,,
+bfs cuda email-EuAll b1024 warp,1,bfs,cuda,email-EuAll,1,1024,-,2.299880e-04,5.718206e+08,,,0,0,1,52104,8,5.144640e-04,1024,warp,,,
+bfs cuda email-EuAll b1024 warp,2,bfs,cuda,email-EuAll,1,1024,-,2.180640e-04,6.030884e+08,,,0,0,1,52104,8,5.089920e-04,1024,warp,,,
+pr seq email-EuAll,0,pr,seq,email-EuAll,1,1,-,0.102176,,76,0.001344,0,0,1,,,,,,,,
+pr seq email-EuAll,1,pr,seq,email-EuAll,1,1,-,0.102029,,76,0.001342,0,0,1,,,,,,,,
+pr seq email-EuAll,2,pr,seq,email-EuAll,1,1,-,0.102723,,76,0.001352,0,0,1,,,,,,,,
+pr omp email-EuAll T1,0,pr,omp,email-EuAll,1,1,-,0.099258,,76,0.001306,0,0,1,,,,,,,,
+pr omp email-EuAll T1,1,pr,omp,email-EuAll,1,1,-,0.099245,,76,0.001306,0,0,1,,,,,,,,
+pr omp email-EuAll T1,2,pr,omp,email-EuAll,1,1,-,0.099380,,76,0.001308,0,0,1,,,,,,,,
+pr omp email-EuAll T2,0,pr,omp,email-EuAll,1,2,-,0.053325,,76,0.000702,0,0,1,,,,,,,,
+pr omp email-EuAll T2,1,pr,omp,email-EuAll,1,2,-,0.053057,,76,0.000698,0,0,1,,,,,,,,
+pr omp email-EuAll T2,2,pr,omp,email-EuAll,1,2,-,0.053068,,76,0.000698,0,0,1,,,,,,,,
+pr omp email-EuAll T4,0,pr,omp,email-EuAll,1,4,-,0.028583,,76,0.000376,0,0,1,,,,,,,,
+pr omp email-EuAll T4,1,pr,omp,email-EuAll,1,4,-,0.028603,,76,0.000376,0,0,1,,,,,,,,
+pr omp email-EuAll T4,2,pr,omp,email-EuAll,1,4,-,0.028402,,76,0.000374,0,0,1,,,,,,,,
+pr omp email-EuAll T8,0,pr,omp,email-EuAll,1,8,-,0.016890,,76,0.000222,0,0,1,,,,,,,,
+pr omp email-EuAll T8,1,pr,omp,email-EuAll,1,8,-,0.022555,,76,0.000297,0,0,1,,,,,,,,
+pr omp email-EuAll T8,2,pr,omp,email-EuAll,1,8,-,0.019153,,76,0.000252,0,0,1,,,,,,,,
+pr omp email-EuAll T16,0,pr,omp,email-EuAll,1,16,-,0.017446,,76,0.000230,0,0,1,,,,,,,,
+pr omp email-EuAll T16,1,pr,omp,email-EuAll,1,16,-,0.017479,,76,0.000230,0,0,1,,,,,,,,
+pr omp email-EuAll T16,2,pr,omp,email-EuAll,1,16,-,0.023191,,76,0.000305,0,0,1,,,,,,,,
+pr mpi email-EuAll P1 vertex,0,pr,mpi,email-EuAll,1,1,vertex,0.112372,,76,0.001479,0.000019,0,1.0000,,,,,,,0,0.000000
+pr mpi email-EuAll P1 vertex,1,pr,mpi,email-EuAll,1,1,vertex,0.114741,,76,0.001510,0.000028,0,1.0000,,,,,,,0,0.000000
+pr mpi email-EuAll P1 vertex,2,pr,mpi,email-EuAll,1,1,vertex,0.112480,,76,0.001480,0.000024,0,1.0000,,,,,,,0,0.000000
+pr mpi email-EuAll P1 edge,0,pr,mpi,email-EuAll,1,1,edge,0.113003,,76,0.001487,0.000031,0,1.0000,,,,,,,0,0.000000
+pr mpi email-EuAll P1 edge,1,pr,mpi,email-EuAll,1,1,edge,0.111907,,76,0.001472,0.000020,0,1.0000,,,,,,,0,0.000000
+pr mpi email-EuAll P1 edge,2,pr,mpi,email-EuAll,1,1,edge,0.112774,,76,0.001484,0.000027,0,1.0000,,,,,,,0,0.000000
+pr mpi email-EuAll P2 vertex,0,pr,mpi,email-EuAll,2,1,vertex,0.083192,,76,0.001095,0.039383,161252560,1.2573,,,,,,,0,0.000000
+pr mpi email-EuAll P2 vertex,1,pr,mpi,email-EuAll,2,1,vertex,0.083024,,76,0.001092,0.039729,161252560,1.2639,,,,,,,0,0.000000
+pr mpi email-EuAll P2 vertex,2,pr,mpi,email-EuAll,2,1,vertex,0.085264,,76,0.001122,0.037707,161252560,1.2262,,,,,,,0,0.000000
+pr mpi email-EuAll P2 edge,0,pr,mpi,email-EuAll,2,1,edge,0.134310,,76,0.001767,0.119292,161252560,1.7733,,,,,,,0,0.000001
+pr mpi email-EuAll P2 edge,1,pr,mpi,email-EuAll,2,1,edge,0.120801,,76,0.001589,0.104492,161252560,1.7329,,,,,,,0,0.000000
+pr mpi email-EuAll P2 edge,2,pr,mpi,email-EuAll,2,1,edge,0.127777,,76,0.001681,0.113254,161252560,1.7705,,,,,,,0,0.000000
+pr mpi email-EuAll P4 vertex,0,pr,mpi,email-EuAll,4,1,vertex,0.078098,,76,0.001028,0.055548,483765024,1.6973,,,,,,,0,0.000000
+pr mpi email-EuAll P4 vertex,1,pr,mpi,email-EuAll,4,1,vertex,0.079652,,76,0.001048,0.059174,483765024,1.7080,,,,,,,0,0.000000
+pr mpi email-EuAll P4 vertex,2,pr,mpi,email-EuAll,4,1,vertex,0.076423,,76,0.001006,0.055676,483765024,1.6898,,,,,,,0,0.000000
+pr mpi email-EuAll P4 edge,0,pr,mpi,email-EuAll,4,1,edge,0.126396,,76,0.001663,0.115685,483765024,2.5300,,,,,,,0,0.000000
+pr mpi email-EuAll P4 edge,1,pr,mpi,email-EuAll,4,1,edge,0.123736,,76,0.001628,0.112360,483765024,2.5832,,,,,,,0,0.000000
+pr mpi email-EuAll P4 edge,2,pr,mpi,email-EuAll,4,1,edge,0.130011,,76,0.001711,0.118755,483765024,2.4539,,,,,,,0,0.000001
+pr mpi email-EuAll P8 vertex,0,pr,mpi,email-EuAll,8,1,vertex,0.133710,,76,0.001759,0.110007,1128819328,2.3334,,,,,,,0,0.000001
+pr mpi email-EuAll P8 vertex,1,pr,mpi,email-EuAll,8,1,vertex,0.130962,,76,0.001723,0.105770,1128819328,2.3490,,,,,,,0,0.000001
+pr mpi email-EuAll P8 vertex,2,pr,mpi,email-EuAll,8,1,vertex,0.133975,,76,0.001763,0.106101,1128819328,2.1393,,,,,,,0,0.000001
+pr mpi email-EuAll P8 edge,0,pr,mpi,email-EuAll,8,1,edge,0.121698,,76,0.001601,0.108499,1128819328,2.2717,,,,,,,0,0.000001
+pr mpi email-EuAll P8 edge,1,pr,mpi,email-EuAll,8,1,edge,0.132180,,76,0.001739,0.115374,1128819328,2.1956,,,,,,,0,0.000001
+pr mpi email-EuAll P8 edge,2,pr,mpi,email-EuAll,8,1,edge,0.130375,,76,0.001715,0.117389,1128819328,2.3612,,,,,,,0,0.000001
+pr mpi email-EuAll P2 vertex ghost,0,pr,mpi,email-EuAll,2,1,vertex,0.080075,,76,0.001054,0.033516,59370608,1.2115,,,,,,,1,0.001714
+pr mpi email-EuAll P2 vertex ghost,1,pr,mpi,email-EuAll,2,1,vertex,0.080264,,76,0.001056,0.033752,59370608,1.2130,,,,,,,1,0.001916
+pr mpi email-EuAll P2 vertex ghost,2,pr,mpi,email-EuAll,2,1,vertex,0.079815,,76,0.001050,0.033792,59370608,1.2194,,,,,,,1,0.001896
+pr mpi email-EuAll P2 edge ghost,0,pr,mpi,email-EuAll,2,1,edge,0.117866,,76,0.001551,0.103840,88723632,1.7718,,,,,,,1,0.002332
+pr mpi email-EuAll P2 edge ghost,1,pr,mpi,email-EuAll,2,1,edge,0.119464,,76,0.001572,0.104754,88723632,1.7639,,,,,,,1,0.002226
+pr mpi email-EuAll P2 edge ghost,2,pr,mpi,email-EuAll,2,1,edge,0.117605,,76,0.001547,0.102889,88723632,1.7612,,,,,,,1,0.002309
+pr mpi email-EuAll P4 vertex ghost,0,pr,mpi,email-EuAll,4,1,vertex,0.060227,,76,0.000792,0.038448,94907680,1.5518,,,,,,,1,0.002016
+pr mpi email-EuAll P4 vertex ghost,1,pr,mpi,email-EuAll,4,1,vertex,0.059683,,76,0.000785,0.037769,94907680,1.5351,,,,,,,1,0.002112
+pr mpi email-EuAll P4 vertex ghost,2,pr,mpi,email-EuAll,4,1,vertex,0.058372,,76,0.000768,0.036822,94907680,1.5283,,,,,,,1,0.001989
+pr mpi email-EuAll P4 edge ghost,0,pr,mpi,email-EuAll,4,1,edge,0.105218,,76,0.001384,0.098266,128395104,3.0510,,,,,,,1,0.001823
+pr mpi email-EuAll P4 edge ghost,1,pr,mpi,email-EuAll,4,1,edge,0.107139,,76,0.001410,0.100060,128395104,3.0419,,,,,,,1,0.001850
+pr mpi email-EuAll P4 edge ghost,2,pr,mpi,email-EuAll,4,1,edge,0.105094,,76,0.001383,0.097787,128395104,3.0357,,,,,,,1,0.001757
+pr mpi email-EuAll P8 vertex ghost,0,pr,mpi,email-EuAll,8,1,vertex,0.054101,,76,0.000712,0.039221,115090592,1.9988,,,,,,,1,0.002607
+pr mpi email-EuAll P8 vertex ghost,1,pr,mpi,email-EuAll,8,1,vertex,0.049400,,76,0.000650,0.036610,115090592,2.0247,,,,,,,1,0.002697
+pr mpi email-EuAll P8 vertex ghost,2,pr,mpi,email-EuAll,8,1,vertex,0.052292,,76,0.000688,0.037277,115090592,1.9773,,,,,,,1,0.002587
+pr mpi email-EuAll P8 edge ghost,0,pr,mpi,email-EuAll,8,1,edge,0.064337,,76,0.000847,0.060097,143572352,3.1417,,,,,,,1,0.001574
+pr mpi email-EuAll P8 edge ghost,1,pr,mpi,email-EuAll,8,1,edge,0.073129,,76,0.000962,0.068474,143572352,3.2445,,,,,,,1,0.001627
+pr mpi email-EuAll P8 edge ghost,2,pr,mpi,email-EuAll,8,1,edge,0.064813,,76,0.000853,0.060185,143572352,3.1209,,,,,,,1,0.001579
+pr cuda email-EuAll b64 thread,0,pr,cuda,email-EuAll,1,64,-,5.176329e-02,,76,6.810960e-04,0,0,1,,,7.775680e-04,64,thread,,,
+pr cuda email-EuAll b64 thread,1,pr,cuda,email-EuAll,1,64,-,5.328070e-02,,76,7.010619e-04,0,0,1,,,7.929920e-04,64,thread,,,
+pr cuda email-EuAll b64 thread,2,pr,cuda,email-EuAll,1,64,-,5.156880e-02,,76,6.785369e-04,0,0,1,,,7.848000e-04,64,thread,,,
+pr cuda email-EuAll b64 warp,0,pr,cuda,email-EuAll,1,64,-,8.456304e-02,,76,1.112672e-03,0,0,1,,,7.916160e-04,64,warp,,,
+pr cuda email-EuAll b64 warp,1,pr,cuda,email-EuAll,1,64,-,8.444566e-02,,76,1.111127e-03,0,0,1,,,7.819200e-04,64,warp,,,
+pr cuda email-EuAll b64 warp,2,pr,cuda,email-EuAll,1,64,-,7.759306e-02,,76,1.020961e-03,0,0,1,,,7.899840e-04,64,warp,,,
+pr cuda email-EuAll b128 thread,0,pr,cuda,email-EuAll,1,128,-,4.962025e-02,,76,6.528981e-04,0,0,1,,,7.713600e-04,128,thread,,,
+pr cuda email-EuAll b128 thread,1,pr,cuda,email-EuAll,1,128,-,4.899203e-02,,76,6.446320e-04,0,0,1,,,8.802240e-04,128,thread,,,
+pr cuda email-EuAll b128 thread,2,pr,cuda,email-EuAll,1,128,-,5.000102e-02,,76,6.579082e-04,0,0,1,,,7.846080e-04,128,thread,,,
+pr cuda email-EuAll b128 warp,0,pr,cuda,email-EuAll,1,128,-,7.332314e-02,,76,9.647781e-04,0,0,1,,,7.834880e-04,128,warp,,,
+pr cuda email-EuAll b128 warp,1,pr,cuda,email-EuAll,1,128,-,7.177002e-02,,76,9.443424e-04,0,0,1,,,7.715840e-04,128,warp,,,
+pr cuda email-EuAll b128 warp,2,pr,cuda,email-EuAll,1,128,-,7.185529e-02,,76,9.454644e-04,0,0,1,,,8.877440e-04,128,warp,,,
+pr cuda email-EuAll b256 thread,0,pr,cuda,email-EuAll,1,256,-,4.979805e-02,,76,6.552374e-04,0,0,1,,,7.873280e-04,256,thread,,,
+pr cuda email-EuAll b256 thread,1,pr,cuda,email-EuAll,1,256,-,4.970797e-02,,76,6.540522e-04,0,0,1,,,7.888320e-04,256,thread,,,
+pr cuda email-EuAll b256 thread,2,pr,cuda,email-EuAll,1,256,-,4.999389e-02,,76,6.578143e-04,0,0,1,,,7.687680e-04,256,thread,,,
+pr cuda email-EuAll b256 warp,0,pr,cuda,email-EuAll,1,256,-,7.310669e-02,,76,9.619301e-04,0,0,1,,,7.679360e-04,256,warp,,,
+pr cuda email-EuAll b256 warp,1,pr,cuda,email-EuAll,1,256,-,7.358620e-02,,76,9.682395e-04,0,0,1,,,7.586240e-04,256,warp,,,
+pr cuda email-EuAll b256 warp,2,pr,cuda,email-EuAll,1,256,-,7.303478e-02,,76,9.609840e-04,0,0,1,,,7.826240e-04,256,warp,,,
+pr cuda email-EuAll b512 thread,0,pr,cuda,email-EuAll,1,512,-,6.420790e-02,,76,8.448408e-04,0,0,1,,,7.894720e-04,512,thread,,,
+pr cuda email-EuAll b512 thread,1,pr,cuda,email-EuAll,1,512,-,6.615910e-02,,76,8.705145e-04,0,0,1,,,8.179200e-04,512,thread,,,
+pr cuda email-EuAll b512 thread,2,pr,cuda,email-EuAll,1,512,-,6.576154e-02,,76,8.652834e-04,0,0,1,,,7.898240e-04,512,thread,,,
+pr cuda email-EuAll b512 warp,0,pr,cuda,email-EuAll,1,512,-,7.143824e-02,,76,9.399768e-04,0,0,1,,,7.771840e-04,512,warp,,,
+pr cuda email-EuAll b512 warp,1,pr,cuda,email-EuAll,1,512,-,8.006656e-02,,76,1.053507e-03,0,0,1,,,7.634560e-04,512,warp,,,
+pr cuda email-EuAll b512 warp,2,pr,cuda,email-EuAll,1,512,-,7.322938e-02,,76,9.635444e-04,0,0,1,,,7.883520e-04,512,warp,,,
+pr cuda email-EuAll b1024 thread,0,pr,cuda,email-EuAll,1,1024,-,6.521120e-02,,76,8.580421e-04,0,0,1,,,7.832320e-04,1024,thread,,,
+pr cuda email-EuAll b1024 thread,1,pr,cuda,email-EuAll,1,1024,-,6.414448e-02,,76,8.440063e-04,0,0,1,,,7.574720e-04,1024,thread,,,
+pr cuda email-EuAll b1024 thread,2,pr,cuda,email-EuAll,1,1024,-,6.390397e-02,,76,8.408417e-04,0,0,1,,,7.824320e-04,1024,thread,,,
+pr cuda email-EuAll b1024 warp,0,pr,cuda,email-EuAll,1,1024,-,7.275484e-02,,76,9.573006e-04,0,0,1,,,7.829120e-04,1024,warp,,,
+pr cuda email-EuAll b1024 warp,1,pr,cuda,email-EuAll,1,1024,-,7.271658e-02,,76,9.567970e-04,0,0,1,,,7.618880e-04,1024,warp,,,
+pr cuda email-EuAll b1024 warp,2,pr,cuda,email-EuAll,1,1024,-,7.297773e-02,,76,9.602333e-04,0,0,1,,,8.095040e-04,1024,warp,,,

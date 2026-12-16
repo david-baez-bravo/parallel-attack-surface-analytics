@@ -16,7 +16,7 @@ RAW = RES / "timings_raw.csv"
 REPS = 3
 QUICK = "--quick" in sys.argv
 
-GRAPHS = ["wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
+GRAPHS = ["email-EuAll", "wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
 RAND = {"as-skitter": "as-skitter_rand", "soc-LiveJournal1": "soc-LiveJournal1_rand"}
 THREADS = [1, 2, 4, 8, 16]
 PROCS = [1, 2, 4, 8]

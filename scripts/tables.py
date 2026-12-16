@@ -3,8 +3,9 @@
 import pandas as pd
 
 s = pd.read_csv("results/timings_summary.csv")
-G = ["wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
+G = ["email-EuAll", "wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
 SHORT = {
+    "email-EuAll": "email-EuAll",
     "wiki-Talk": "wiki-Talk",
     "as-skitter": "as-skitter",
     "roadNet-CA": "roadNet-CA",

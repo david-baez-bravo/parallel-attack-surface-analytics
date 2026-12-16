@@ -11,7 +11,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 RES, PLOTS = ROOT / "results", ROOT / "plots"
-GRAPHS = ["wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
+GRAPHS = ["email-EuAll", "wiki-Talk", "as-skitter", "roadNet-CA", "soc-LiveJournal1"]
 ALGS = {"bfs": "BFS", "pr": "PageRank"}
 C = {
     "omp": "#1f77b4",
@@ -47,7 +47,7 @@ def sel(s, **kw):
 
 def scaling(s):
     for alg, title in ALGS.items():
-        fig, axs = plt.subplots(1, 4, figsize=(11, 2.8), sharey=False)
+        fig, axs = plt.subplots(1, len(GRAPHS), figsize=(13.5, 2.8), sharey=False)
         for ax, g in zip(axs, GRAPHS, strict=True):
             o = sel(s, alg=alg, variant="omp", graph=g).sort_values("T")
             ax.plot(o["T"], o.speedup, "o-", c=C["omp"], label="OpenMP (T threads)")
@@ -94,7 +94,7 @@ def comm_breakdown(s):
         tot = comp + comm
         ax.bar(x, comp / tot, color="#1f77b4", label="compute")
         ax.bar(x, comm / tot, bottom=comp / tot, color="#d62728", label="MPI (incl. waiting)")
-        ax.set_xticks(x, labels, rotation=15)
+        ax.set_xticks(x, labels, rotation=20)
         ax.set_title(f"{ALGS[alg]}, P = 8, edge partition" + (", ghost" if alg == "pr" else ""))
         ax.set_ylabel("fraction of time")
     axs[0].legend(fontsize=7)
@@ -148,14 +148,14 @@ def cuda(s):
         for i, mp in enumerate(["thread", "warp"]):
             y = [sel(s, alg=alg, variant="cuda", graph=g, map=mp).speedup.max() for g in GRAPHS]
             bars = ax.bar(
-                np.arange(4) + (i - 0.5) * w,
+                np.arange(len(GRAPHS)) + (i - 0.5) * w,
                 y,
                 w,
                 label=f"{mp} per vertex",
                 color="#8c564b" if mp == "thread" else C["cuda"],
             )
             ax.bar_label(bars, fmt="%.1f", fontsize=6)
-        ax.set_xticks(range(4), GRAPHS, rotation=12)
+        ax.set_xticks(range(len(GRAPHS)), GRAPHS, rotation=20)
         ax.set_yscale("log")
         ax.set_ylabel("speedup vs sequential")
         ax.set_title(f"CUDA {ALGS[alg]} (best block size, no transfer)")
