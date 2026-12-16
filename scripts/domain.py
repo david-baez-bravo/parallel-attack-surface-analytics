@@ -29,6 +29,22 @@ def load(path):
     return n, out_off, out_adj, np.diff(out_off) + np.diff(in_off)
 
 
+def reverse_pagerank(n, off, adj, d=0.85, tol=1e-9):
+    """PageRank on the reversed graph (same formula as the C code): scores vertices that can reach many."""
+    import scipy.sparse as sp
+    A = sp.csr_matrix((np.ones(len(adj)), adj, off), shape=(n, n))  # A[u, v] = 1 for u -> v
+    indeg = np.asarray(A.sum(axis=0)).ravel()  # out-degree in the reversed graph
+    r = np.full(n, 1.0 / n)
+    for _ in range(200):
+        c = np.divide(r, indeg, out=np.zeros(n), where=indeg > 0)
+        rn = (1 - d) / n + d * (A @ c + r[indeg == 0].sum() / n)  # pull over reversed in-edges = out-edges
+        err = np.abs(rn - r).sum()
+        r = rn
+        if err < tol:
+            break
+    return r
+
+
 def bfs(off, adj, s, blocked):
     """Numpy frontier BFS; returns hop level per vertex (-1 = unreached)."""
     level = np.full(len(off) - 1, -1, np.int32)
@@ -59,6 +75,7 @@ def main():
         pr = np.fromfile(rfile, np.float64)
         rng = np.random.default_rng(2026)
         order = {"pagerank": np.argsort(-pr, kind="stable"), "degree": np.argsort(-deg, kind="stable"),
+                 "reverse_pagerank": np.argsort(-reverse_pagerank(n, off, adj), kind="stable"),
                  "random": rng.permutation(n)}
         # seeds: vertices with out-edges that no strategy ever hardens
         excluded = np.zeros(n, bool)

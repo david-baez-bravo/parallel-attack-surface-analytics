@@ -52,7 +52,7 @@ int main(int argc, char **argv) {
         fwrite(r, sizeof(double), n, f);
         fclose(f);
     }
-    printf("RESULT alg=pr variant=omp graph=%s P=1 T=%d part=- iters=%d time=%.6f time_iter=%.6f comm=0 bytes=0 imb=1\n",
-           base_name(path), omp_get_max_threads(), it, time, time / it);
+    printf("RESULT alg=pr variant=omp graph=%.*s P=1 T=%d part=- iters=%d time=%.6f time_iter=%.6f comm=0 bytes=0 imb=1\n",
+           (int)strlen(base_name(path)) - 4, base_name(path), omp_get_max_threads(), it, time, time / it);
     return 0;
 }

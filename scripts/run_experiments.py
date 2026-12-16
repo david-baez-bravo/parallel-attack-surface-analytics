@@ -43,6 +43,11 @@ def configs():
                 for part in ["vertex", "edge"]:
                     cmd = ["mpirun", "-np", p, "--bind-to", "core", BIN / f"{alg}_mpi", gp, "-p", part]
                     yield f"{alg} mpi {g} P{p} {part}", cmd, omp_env(1)
+            if alg == "pr":
+                for p in PROCS[1:]:
+                    for part in ["vertex", "edge"]:
+                        cmd = ["mpirun", "-np", p, "--bind-to", "core", BIN / "pr_mpi", gp, "-p", part, "-g"]
+                        yield f"pr mpi {g} P{p} {part} ghost", cmd, omp_env(1)
             for b in BLOCKS:
                 for mp in ["thread", "warp"]:
                     yield f"{alg} cuda {g} b{b} {mp}", [BIN / f"{alg}_cuda", gp, "-b", b, "-m", mp], None
@@ -57,16 +62,20 @@ def configs():
                 for p in PROCS[1:]:
                     cmd = ["mpirun", "-np", p, "--bind-to", "core", BIN / f"{alg}_mpi", rp, "-p", "vertex"]
                     yield f"{alg} mpi {RAND[g]} P{p} vertex", cmd, omp_env(1)
+                    if alg == "pr":
+                        yield f"pr mpi {RAND[g]} P{p} vertex ghost", cmd + ["-g"], omp_env(1)
             # hybrid MPI+OpenMP PageRank, P x T = 8
             for p, t in HYBRID:
                 cmd = ["mpirun", "-np", p, "--map-by", f"slot:PE={t}", "--bind-to", "core",
-                       BIN / "pr_mpi", gp, "-p", "edge"]
+                       BIN / "pr_mpi", gp, "-p", "edge", "-g"]
                 yield f"pr hybrid {g} {p}x{t}", cmd, omp_env(t)
 
 
 def parse(out):
     line = next(l for l in out.splitlines() if l.startswith("RESULT"))
-    return dict(kv.split("=", 1) for kv in line.split()[1:])
+    row = dict(kv.split("=", 1) for kv in line.split()[1:])
+    row["graph"] = row["graph"].removesuffix(".bin")
+    return row
 
 
 def main():
@@ -76,7 +85,7 @@ def main():
         with open(RAW) as f:
             done = {(r["name"], r["rep"]) for r in csv.DictReader(f)}
     fields = ["name", "rep", "alg", "variant", "graph", "P", "T", "part", "time", "teps", "iters",
-              "time_iter", "comm", "bytes", "imb", "reached", "depth", "h2d", "block", "map", "filter"]
+              "time_iter", "comm", "bytes", "imb", "reached", "depth", "h2d", "block", "map", "filter", "ghost", "setup"]
     new = not RAW.exists()
     with open(RAW, "a", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")

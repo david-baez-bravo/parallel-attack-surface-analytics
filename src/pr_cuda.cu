@@ -52,11 +52,11 @@ __global__ void contrib_kernel(const int64_t *out_off, const double *r, double *
 // Thread per vertex: r_new[v] = (1-d)/n + d*(sum contrib over in-edges + dangling/n); sums[1] += |r_new-r|.
 __global__ void pull_thread(const int64_t *in_off, const int32_t *in_adj, const double *contrib,
                             const double *r, double *rn, int n, double *sums) {
-    double err = 0.0;
+    double err = 0.0, c1 = (1.0 - D) / n, dn = sums[0] / n;  // FP64 division is slow on GeForce: hoist
     for (int v = blockIdx.x * blockDim.x + threadIdx.x; v < n; v += gridDim.x * blockDim.x) {
         double s = 0.0;
         for (int64_t e = in_off[v]; e < in_off[v + 1]; e++) s += contrib[in_adj[e]];
-        double x = (1.0 - D) / n + D * (s + sums[0] / n);
+        double x = c1 + D * (s + dn);
         rn[v] = x;
         err += fabs(x - r[v]);
     }
@@ -67,13 +67,13 @@ __global__ void pull_thread(const int64_t *in_off, const int32_t *in_adj, const 
 __global__ void pull_warp(const int64_t *in_off, const int32_t *in_adj, const double *contrib,
                           const double *r, double *rn, int n, double *sums) {
     int lane = threadIdx.x & 31, nw = gridDim.x * blockDim.x / 32;
-    double err = 0.0;
+    double err = 0.0, c1 = (1.0 - D) / n, dn = sums[0] / n;  // FP64 division is slow on GeForce: hoist
     for (int v = (blockIdx.x * blockDim.x + threadIdx.x) / 32; v < n; v += nw) {  // whole warp together
         double s = 0.0;
         for (int64_t e = in_off[v] + lane; e < in_off[v + 1]; e += 32) s += contrib[in_adj[e]];
         s = warp_sum(s);
         if (lane == 0) {
-            double x = (1.0 - D) / n + D * (s + sums[0] / n);
+            double x = c1 + D * (s + dn);
             rn[v] = x;
             err += fabs(x - r[v]);
         }

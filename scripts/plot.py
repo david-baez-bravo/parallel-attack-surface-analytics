@@ -167,7 +167,8 @@ def domain():
     axs[0].set_title("Blast radius (mean of 50 seeds)")
     axs[0].legend(fontsize=7)
     for ax, g in zip(axs[1:], gs):
-        for strat, c in [("pagerank", "#d62728"), ("degree", "#1f77b4"), ("random", "#7f7f7f")]:
+        for strat, c in [("pagerank", "#d62728"), ("reverse_pagerank", "#ff7f0e"), ("degree", "#1f77b4"),
+                         ("random", "#7f7f7f")]:
             r = h[(h.graph == g) & (h.strategy == strat)]
             ax.plot(r.k.replace(0, 3), r.mean_frac * 100, "o-", ms=3, c=c, label=strat)
         ax.set_xscale("log")
