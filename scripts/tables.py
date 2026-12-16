@@ -25,13 +25,10 @@ for alg in ["bfs", "pr"]:
         m = best(alg, g, s.variant.isin(["mpi", "hybrid"]) & (s.P > 1))
         c = best(alg, g, s.variant == "cuda")
         cs = seq / (c.time + c.h2d) if alg == "pr" else seq / (c.time + c.h2d / 8)
-        unit = 1e3
-        mlab = m["name"].split(g)[1].strip().replace("vertex", "v").replace("edge", "e").replace("ghost", "g")
-        name = "BFS" if alg == "bfs" else "PR"
-        omp = f"{o.speedup:.2f} ({int(o['T'])})"
-        mpi = f"{m.speedup:.2f} ({mlab})"
-        gpu = f"{c.speedup:.1f} ({c['map'][0]})"
-        print(f"{name} & {SHORT[g]} & {seq * unit:.1f} & {omp} & {mpi} & {gpu} & {cs:.1f} \\\\")
+        ghost = "ghost" in m["name"] or "hybrid" in m["name"]  # hybrid runs use the ghost exchange
+        setup = f"{int(m.P)} $\\times$ {int(m['T'])}, {m.part}" + (", ghost" if ghost else "")
+        speedups = f"{o.speedup:.2f} & {m.speedup:.2f} & {setup} & {c.speedup:.1f} & {cs:.1f}"
+        print(f"{SHORT[g]} & {seq * 1e3:.1f} & {speedups} \\\\")
 
 print("% PR communication at P=8, edge partition")
 for g in G + ["as-skitter_rand", "soc-LiveJournal1_rand"]:
@@ -40,5 +37,5 @@ for g in G + ["as-skitter_rand", "soc-LiveJournal1_rand"]:
     a = x[~x.name.str.contains("ghost")].iloc[0]
     gh = x[x.name.str.contains("ghost")].iloc[0]
     it = a.iters
-    mb = f"{a.bytes / it / 1e6:.1f} & {gh.bytes / it / 1e6:.2f} & {a.bytes / gh.bytes:.0f}$\\times$"
+    mb = f"{a.bytes / it / 1e6:.1f} & {gh.bytes / it / 1e6:.2f} & {a.bytes / gh.bytes:.0f}"
     print(f"{g} & {mb} & {a.time:.2f} & {gh.time:.2f} & {gh.imb:.2f} \\\\")
